@@ -77,3 +77,13 @@ Will count the commits of each author in the current branch of the git repositor
 ./gradlew run --args='--help'
 ```
 will show the manuel with all the plugins and their specific syntaxe
+
+### Pictures
+
+![image](./screenshots/screenshot_1.png)
+
+
+![image](./screenshots/screenshot_2.png)
+
+
+![image](./screenshots/screenshot_3.png)

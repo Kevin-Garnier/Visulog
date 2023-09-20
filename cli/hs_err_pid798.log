@@ -1,0 +1,1944 @@
+#
+# A fatal error has been detected by the Java Runtime Environment:
+#
+#  SIGSEGV (0xb) at pc=0x00007fbad0532a26, pid=798, tid=832
+#
+# JRE version: OpenJDK Runtime Environment (17.0.8+7) (build 17.0.8+7-Ubuntu-120.04.2)
+# Java VM: OpenJDK 64-Bit Server VM (17.0.8+7-Ubuntu-120.04.2, mixed mode, sharing, tiered, compressed oops, compressed class ptrs, g1 gc, linux-amd64)
+# Problematic frame:
+# C  [libnvwgf2umx.so+0x2c9fa26]
+#
+# No core dump will be written. Core dumps have been disabled. To enable core dumping, try "ulimit -c unlimited" before starting Java again
+#
+# If you would like to submit a bug report, please visit:
+#   Unknown
+#
+
+---------------  S U M M A R Y ------------
+
+Command Line: --add-modules=javafx.controls,javafx.fxml,javafx.web --module-path=/home/kevin/.gradle/caches/modules-2/files-2.1/org.openjfx/javafx-fxml/17/a6f029f4fab0f01f00a838de1e65e20c6a92f02/javafx-fxml-17-linux.jar:/home/kevin/.gradle/caches/modules-2/files-2.1/org.openjfx/javafx-web/17/bbd71beaf561b72f0d3eb6268d3114573b7799c3/javafx-web-17-linux.jar:/home/kevin/.gradle/caches/modules-2/files-2.1/org.openjfx/javafx-controls/17/851a1896fbd8548fb3671aa689b305b2cfad956a/javafx-controls-17-linux.jar:/home/kevin/.gradle/caches/modules-2/files-2.1/org.openjfx/javafx-media/17/e3bb829ce1447a37a8b0b669a446e0414e54e5c7/javafx-media-17-linux.jar:/home/kevin/.gradle/caches/modules-2/files-2.1/org.openjfx/javafx-graphics/17/88dc59568c14ec37ea1c42b3ba472d78b4b1030a/javafx-graphics-17-linux.jar:/home/kevin/.gradle/caches/modules-2/files-2.1/org.openjfx/javafx-base/17/476c7640c2320244d3156edbbc19a7eda275c1ed/javafx-base-17-linux.jar -Dfile.encoding=UTF-8 -Duser.country -Duser.language=en -Duser.variant up.visulog.cli.CLILauncher
+
+Host: AMD Ryzen 7 5800H with Radeon Graphics, 16 cores, 15G, Ubuntu 20.04.6 LTS
+Time: Wed Sep 20 23:00:11 2023 CEST elapsed time: 214.788367 seconds (0d 0h 3m 34s)
+
+---------------  T H R E A D  ---------------
+
+Current thread is native thread
+
+Stack: [0x00007fbb3c560000,0x00007fbb3cd5f000],  sp=0x00007fbb3cd5de40,  free space=8183k
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+C  [libnvwgf2umx.so+0x2c9fa26]
+
+
+siginfo: si_signo: 11 (SIGSEGV), si_code: 1 (SEGV_MAPERR), si_addr: 0x00007fbb8c0d8000
+
+Registers:
+RAX=0x0000000000000028, RBX=0x00007fbadc1cfee0, RCX=0x00007fbadc1d2001, RDX=0x00007fbb3cd5de50
+RSP=0x00007fbb3cd5de40, RBP=0x0000000000000000, RSI=0x00007fbadc1cfee0, RDI=0x00007fbadc151140
+R8 =0x00007fbadc151140, R9 =0x00007ffe147f0080, R10=0x0000000000011b0c, R11=0x0000000000000000
+R12=0x00007fbb3cd5dea7, R13=0x0000000000000000, R14=0x00007fbb8c0d8000, R15=0x0000000000000000
+RIP=0x00007fbad0532a26, EFLAGS=0x0000000000010246, CSGSFS=0x002b000000000033, ERR=0x0000000000000004
+  TRAPNO=0x000000000000000e
+
+Top of Stack: (sp=0x00007fbb3cd5de40)
+0x00007fbb3cd5de40:   00007fbadc151140 dc1d200100043b28
+0x00007fbb3cd5de50:   00007fbadc151248 00007fbb3cd5de50
+0x00007fbb3cd5de60:   00007fbb3cd5dea7 00007fbadc151140
+0x00007fbb3cd5de70:   00007fbadc1cfee0 00007fbb3cd5dea7 
+
+Instructions: (pc=0x00007fbad0532a26)
+0x00007fbad0532926:   8d 7c 24 30 e8 91 db 8b fe 4c 89 ff e8 89 db 8b
+0x00007fbad0532936:   fe 48 8b 44 24 38 48 81 c4 88 00 00 00 5b 41 5c
+0x00007fbad0532946:   41 5d 41 5e 41 5f 5d c3 eb 0a eb 37 eb 35 eb 44
+0x00007fbad0532956:   eb 02 eb 2f 48 89 c3 48 8d 7c 24 30 e8 59 db 8b
+0x00007fbad0532966:   fe eb 23 eb 1e 48 89 c3 48 8d 7c 24 30 e8 48 db
+0x00007fbad0532976:   8b fe eb 03 48 89 c3 48 8d 7c 24 48 e8 39 db 8b
+0x00007fbad0532986:   fe eb 03 48 89 c3 48 8d 7c 24 40 e8 2a db 8b fe
+0x00007fbad0532996:   eb 05 eb 00 48 89 c3 48 8b 7c 24 38 e8 19 db 8b
+0x00007fbad05329a6:   fe 48 89 df e8 c1 0f 75 fe cc 55 41 57 41 56 41
+0x00007fbad05329b6:   55 41 54 53 48 83 ec 28 f6 47 28 10 0f 84 53 01
+0x00007fbad05329c6:   00 00 48 89 f3 8b 46 10 85 c0 0f 84 45 01 00 00
+0x00007fbad05329d6:   49 89 d4 49 89 f8 4c 8b 73 28 b1 01 89 4c 24 0c
+0x00007fbad05329e6:   45 31 ff 48 8d 54 24 10 45 31 ed 4c 89 64 24 20
+0x00007fbad05329f6:   48 89 3c 24 48 89 54 24 18 eb 25 90 90 90 90 90
+0x00007fbad0532a06:   90 90 90 90 90 90 90 90 90 90 8b 43 10 49 83 c5
+0x00007fbad0532a16:   01 89 c1 41 83 c7 01 49 39 cd 0f 83 f5 00 00 00
+0x00007fbad0532a26:   43 8b 0c ae 0f b7 c9 42 3b 8c ab 4c 04 00 00 74
+0x00007fbad0532a36:   dc 42 89 8c ab 4c 04 00 00 8b 4b 0c 85 c9 74 cd
+0x00007fbad0532a46:   31 ed eb 1e 8b 73 04 4c 89 c7 44 89 ea 89 e9 e8
+0x00007fbad0532a56:   96 3b 03 00 4c 8b 04 24 83 c5 01 8b 4b 0c 39 cd
+0x00007fbad0532a66:   73 a8 41 0f af cf 01 e9 41 0f b6 84 0e 80 90 00
+0x00007fbad0532a76:   00 24 7f 8d 50 e0 80 fa 14 77 dd 48 8b 93 50 08
+0x00007fbad0532a86:   00 00 3a 04 0a 74 d1 88 04 0a 41 c6 04 24 01 41
+0x00007fbad0532a96:   80 78 2d 00 75 ae f6 44 24 0c 01 75 09 41 f6 40
+0x00007fbad0532aa6:   28 20 75 b4 eb 33 4c 8d 64 24 10 4c 89 e7 4c 89
+0x00007fbad0532ab6:   c6 48 89 da e8 01 2a 03 00 48 8b 3c 24 4c 89 e6
+0x00007fbad0532ac6:   e8 75 e0 ff ff 4c 89 e7 e8 ed d9 8b fe c7 44 24
+0x00007fbad0532ad6:   0c 00 00 00 00 4c 8b 04 24 8b 53 04 45 0f b6 48
+0x00007fbad0532ae6:   2c 4c 8d 64 24 10 4c 89 e7 4c 89 c6 44 89 e9 41
+0x00007fbad0532af6:   89 e8 e8 e3 29 03 00 48 8b 3c 24 4c 89 e6 e8 37
+0x00007fbad0532b06:   e0 ff ff 4c 89 e7 e8 af d9 8b fe 4c 8b 64 24 20
+0x00007fbad0532b16:   e9 3f ff ff ff 48 83 c4 28 5b 41 5c 41 5d 41 5e 
+
+
+
+---------------  P R O C E S S  ---------------
+
+VM state: at safepoint (shutting down)
+
+VM Mutex/Monitor currently owned by a thread:  ([mutex/lock_event])
+[0x00007fbbbc011b60] Threads_lock - owner thread: 0x00007fbbbc18b100
+[0x00007fbbbc012310] Heap_lock - owner thread: 0x00007fbad822b330
+
+Heap address: 0x0000000707200000, size: 3982 MB, Compressed Oops mode: Zero based, Oop shift amount: 3
+
+CDS archive(s) mapped at: [0x00007fbb3f000000-0x00007fbb3fbeb000-0x00007fbb3fbeb000), size 12496896, SharedBaseAddress: 0x00007fbb3f000000, ArchiveRelocationMode: 1.
+Compressed class space mapped at: 0x00007fbb40000000-0x00007fbb80000000, reserved size: 1073741824
+Narrow klass base: 0x00007fbb3f000000, Narrow klass shift: 0, Narrow klass range: 0x100000000
+
+GC Precious Log:
+<Skipped>
+
+Heap:
+ garbage-first heap   total 176128K, used 69304K [0x0000000707200000, 0x0000000800000000)
+  region size 2048K, 10 young (20480K), 1 survivors (2048K)
+ Metaspace       used 23883K, committed 24256K, reserved 1114112K
+  class space    used 3049K, committed 3264K, reserved 1048576K
+
+Heap Regions: E=young(eden), S=young(survivor), O=old, HS=humongous(starts), HC=humongous(continues), CS=collection set, F=free, OA=open archive, CA=closed archive, TAMS=top-at-mark-start (previous, next)
+|   0|0x0000000707200000, 0x0000000707400000, 0x0000000707400000|100%|HS|  |TAMS 0x0000000707400000, 0x0000000707400000| Complete 
+|   1|0x0000000707400000, 0x0000000707600000, 0x0000000707600000|100%|HC|  |TAMS 0x0000000707600000, 0x0000000707600000| Complete 
+|   2|0x0000000707600000, 0x0000000707800000, 0x0000000707800000|100%|HC|  |TAMS 0x0000000707800000, 0x0000000707800000| Complete 
+|   3|0x0000000707800000, 0x0000000707a00000, 0x0000000707a00000|100%|HC|  |TAMS 0x0000000707a00000, 0x0000000707a00000| Complete 
+|   4|0x0000000707a00000, 0x0000000707c00000, 0x0000000707c00000|100%|HC|  |TAMS 0x0000000707c00000, 0x0000000707c00000| Complete 
+|   5|0x0000000707c00000, 0x0000000707e00000, 0x0000000707e00000|100%|HS|  |TAMS 0x0000000707c00000, 0x0000000707c00000| Complete 
+|   6|0x0000000707e00000, 0x0000000708000000, 0x0000000708000000|100%|HS|  |TAMS 0x0000000707e00000, 0x0000000707e00000| Complete 
+|   7|0x0000000708000000, 0x0000000708200000, 0x0000000708200000|100%|HS|  |TAMS 0x0000000708000000, 0x0000000708000000| Complete 
+|   8|0x0000000708200000, 0x0000000708400000, 0x0000000708400000|100%|HS|  |TAMS 0x0000000708200000, 0x0000000708200000| Complete 
+|   9|0x0000000708400000, 0x0000000708600000, 0x0000000708600000|100%|HS|  |TAMS 0x0000000708400000, 0x0000000708600000| Complete 
+|  10|0x0000000708600000, 0x0000000708800000, 0x0000000708800000|100%|HC|  |TAMS 0x0000000708600000, 0x0000000708800000| Complete 
+|  11|0x0000000708800000, 0x0000000708a00000, 0x0000000708a00000|100%|HS|  |TAMS 0x0000000708800000, 0x0000000708a00000| Complete 
+|  12|0x0000000708a00000, 0x0000000708c00000, 0x0000000708c00000|100%|HS|  |TAMS 0x0000000708a00000, 0x0000000708a00000| Complete 
+|  13|0x0000000708c00000, 0x0000000708e00000, 0x0000000708e00000|100%|HS|  |TAMS 0x0000000708c00000, 0x0000000708c00000| Complete 
+|  14|0x0000000708e00000, 0x0000000709000000, 0x0000000709000000|100%|HS|  |TAMS 0x0000000708e00000, 0x0000000708e00000| Complete 
+|  15|0x0000000709000000, 0x0000000709200000, 0x0000000709200000|100%|HS|  |TAMS 0x0000000709000000, 0x0000000709000000| Complete 
+|  16|0x0000000709200000, 0x0000000709200000, 0x0000000709400000|  0%| F|  |TAMS 0x0000000709200000, 0x0000000709200000| Untracked 
+|  17|0x0000000709400000, 0x0000000709400000, 0x0000000709600000|  0%| F|  |TAMS 0x0000000709400000, 0x0000000709400000| Untracked 
+|  18|0x0000000709600000, 0x0000000709600000, 0x0000000709800000|  0%| F|  |TAMS 0x0000000709600000, 0x0000000709600000| Untracked 
+|  19|0x0000000709800000, 0x0000000709800000, 0x0000000709a00000|  0%| F|  |TAMS 0x0000000709800000, 0x0000000709800000| Untracked 
+|  20|0x0000000709a00000, 0x0000000709a00000, 0x0000000709c00000|  0%| F|  |TAMS 0x0000000709a00000, 0x0000000709a00000| Untracked 
+|  21|0x0000000709c00000, 0x0000000709c00000, 0x0000000709e00000|  0%| F|  |TAMS 0x0000000709c00000, 0x0000000709c00000| Untracked 
+|  22|0x0000000709e00000, 0x0000000709e00000, 0x000000070a000000|  0%| F|  |TAMS 0x0000000709e00000, 0x0000000709e00000| Untracked 
+|  23|0x000000070a000000, 0x000000070a000000, 0x000000070a200000|  0%| F|  |TAMS 0x000000070a000000, 0x000000070a000000| Untracked 
+|  24|0x000000070a200000, 0x000000070a3d0400, 0x000000070a400000| 90%| O|  |TAMS 0x000000070a200000, 0x000000070a3cc400| Untracked 
+|  25|0x000000070a400000, 0x000000070a400000, 0x000000070a600000|  0%| F|  |TAMS 0x000000070a400000, 0x000000070a400000| Untracked 
+|  26|0x000000070a600000, 0x000000070a600000, 0x000000070a800000|  0%| F|  |TAMS 0x000000070a600000, 0x000000070a600000| Untracked 
+|  27|0x000000070a800000, 0x000000070a800000, 0x000000070aa00000|  0%| F|  |TAMS 0x000000070a800000, 0x000000070a800000| Untracked 
+|  28|0x000000070aa00000, 0x000000070aa00000, 0x000000070ac00000|  0%| F|  |TAMS 0x000000070aa00000, 0x000000070aa00000| Untracked 
+|  29|0x000000070ac00000, 0x000000070ac00000, 0x000000070ae00000|  0%| F|  |TAMS 0x000000070ac00000, 0x000000070ac00000| Untracked 
+|  30|0x000000070ae00000, 0x000000070b000000, 0x000000070b000000|100%|HS|  |TAMS 0x000000070ae00000, 0x000000070b000000| Complete 
+|  31|0x000000070b000000, 0x000000070b200000, 0x000000070b200000|100%|HC|  |TAMS 0x000000070b000000, 0x000000070b200000| Complete 
+|  32|0x000000070b200000, 0x000000070b400000, 0x000000070b400000|100%| O|  |TAMS 0x000000070b200000, 0x000000070b400000| Untracked 
+|  33|0x000000070b400000, 0x000000070b600000, 0x000000070b600000|100%| O|  |TAMS 0x000000070b400000, 0x000000070b600000| Untracked 
+|  34|0x000000070b600000, 0x000000070b800000, 0x000000070b800000|100%| O|  |TAMS 0x000000070b600000, 0x000000070b800000| Untracked 
+|  35|0x000000070b800000, 0x000000070ba00000, 0x000000070ba00000|100%| O|  |TAMS 0x000000070b800000, 0x000000070ba00000| Untracked 
+|  36|0x000000070ba00000, 0x000000070ba00000, 0x000000070bc00000|  0%| F|  |TAMS 0x000000070ba00000, 0x000000070ba00000| Untracked 
+|  37|0x000000070bc00000, 0x000000070bc00000, 0x000000070be00000|  0%| F|  |TAMS 0x000000070bc00000, 0x000000070bc00000| Untracked 
+|  38|0x000000070be00000, 0x000000070be00000, 0x000000070c000000|  0%| F|  |TAMS 0x000000070be00000, 0x000000070be00000| Untracked 
+|  39|0x000000070c000000, 0x000000070c000000, 0x000000070c200000|  0%| F|  |TAMS 0x000000070c000000, 0x000000070c000000| Untracked 
+|  40|0x000000070c200000, 0x000000070c200000, 0x000000070c400000|  0%| F|  |TAMS 0x000000070c200000, 0x000000070c200000| Untracked 
+|  41|0x000000070c400000, 0x000000070c400000, 0x000000070c600000|  0%| F|  |TAMS 0x000000070c400000, 0x000000070c400000| Untracked 
+|  42|0x000000070c600000, 0x000000070c600000, 0x000000070c800000|  0%| F|  |TAMS 0x000000070c600000, 0x000000070c600000| Untracked 
+|  43|0x000000070c800000, 0x000000070c800000, 0x000000070ca00000|  0%| F|  |TAMS 0x000000070c800000, 0x000000070c800000| Untracked 
+|  44|0x000000070ca00000, 0x000000070ca00000, 0x000000070cc00000|  0%| F|  |TAMS 0x000000070ca00000, 0x000000070ca00000| Untracked 
+|  45|0x000000070cc00000, 0x000000070cc00000, 0x000000070ce00000|  0%| F|  |TAMS 0x000000070cc00000, 0x000000070cc00000| Untracked 
+|  46|0x000000070ce00000, 0x000000070ce00000, 0x000000070d000000|  0%| F|  |TAMS 0x000000070ce00000, 0x000000070ce00000| Untracked 
+|  47|0x000000070d000000, 0x000000070d200000, 0x000000070d200000|100%|HS|  |TAMS 0x000000070d200000, 0x000000070d200000| Complete 
+|  48|0x000000070d200000, 0x000000070d200000, 0x000000070d400000|  0%| F|  |TAMS 0x000000070d200000, 0x000000070d200000| Untracked 
+|  49|0x000000070d400000, 0x000000070d400000, 0x000000070d600000|  0%| F|  |TAMS 0x000000070d400000, 0x000000070d400000| Untracked 
+|  50|0x000000070d600000, 0x000000070d600000, 0x000000070d800000|  0%| F|  |TAMS 0x000000070d600000, 0x000000070d600000| Untracked 
+|  51|0x000000070d800000, 0x000000070d800000, 0x000000070da00000|  0%| F|  |TAMS 0x000000070d800000, 0x000000070d800000| Untracked 
+|  52|0x000000070da00000, 0x000000070da00000, 0x000000070dc00000|  0%| F|  |TAMS 0x000000070da00000, 0x000000070da00000| Untracked 
+|  53|0x000000070dc00000, 0x000000070dc00000, 0x000000070de00000|  0%| F|  |TAMS 0x000000070dc00000, 0x000000070dc00000| Untracked 
+|  54|0x000000070de00000, 0x000000070de00000, 0x000000070e000000|  0%| F|  |TAMS 0x000000070de00000, 0x000000070de00000| Untracked 
+|  55|0x000000070e000000, 0x000000070e000000, 0x000000070e200000|  0%| F|  |TAMS 0x000000070e000000, 0x000000070e000000| Untracked 
+|  56|0x000000070e200000, 0x000000070e200000, 0x000000070e400000|  0%| F|  |TAMS 0x000000070e200000, 0x000000070e200000| Untracked 
+|  57|0x000000070e400000, 0x000000070e400000, 0x000000070e600000|  0%| F|  |TAMS 0x000000070e400000, 0x000000070e400000| Untracked 
+|  58|0x000000070e600000, 0x000000070e600000, 0x000000070e800000|  0%| F|  |TAMS 0x000000070e600000, 0x000000070e600000| Untracked 
+|  59|0x000000070e800000, 0x000000070e800000, 0x000000070ea00000|  0%| F|  |TAMS 0x000000070e800000, 0x000000070e800000| Untracked 
+|  60|0x000000070ea00000, 0x000000070ea00000, 0x000000070ec00000|  0%| F|  |TAMS 0x000000070ea00000, 0x000000070ea00000| Untracked 
+|  61|0x000000070ec00000, 0x000000070ec00000, 0x000000070ee00000|  0%| F|  |TAMS 0x000000070ec00000, 0x000000070ec00000| Untracked 
+|  62|0x000000070ee00000, 0x000000070ee00000, 0x000000070f000000|  0%| F|  |TAMS 0x000000070ee00000, 0x000000070ee00000| Untracked 
+|  63|0x000000070f000000, 0x000000070f000000, 0x000000070f200000|  0%| F|  |TAMS 0x000000070f000000, 0x000000070f000000| Untracked 
+|  64|0x000000070f200000, 0x000000070f200000, 0x000000070f400000|  0%| F|  |TAMS 0x000000070f200000, 0x000000070f200000| Untracked 
+|  65|0x000000070f400000, 0x000000070f400000, 0x000000070f600000|  0%| F|  |TAMS 0x000000070f400000, 0x000000070f400000| Untracked 
+|  66|0x000000070f600000, 0x000000070f600000, 0x000000070f800000|  0%| F|  |TAMS 0x000000070f600000, 0x000000070f600000| Untracked 
+|  67|0x000000070f800000, 0x000000070f800000, 0x000000070fa00000|  0%| F|  |TAMS 0x000000070f800000, 0x000000070f800000| Untracked 
+|  68|0x000000070fa00000, 0x000000070fa00000, 0x000000070fc00000|  0%| F|  |TAMS 0x000000070fa00000, 0x000000070fa00000| Untracked 
+|  69|0x000000070fc00000, 0x000000070fc00000, 0x000000070fe00000|  0%| F|  |TAMS 0x000000070fc00000, 0x000000070fc00000| Untracked 
+|  70|0x000000070fe00000, 0x000000070fe00000, 0x0000000710000000|  0%| F|  |TAMS 0x000000070fe00000, 0x000000070fe00000| Untracked 
+|  71|0x0000000710000000, 0x0000000710000000, 0x0000000710200000|  0%| F|  |TAMS 0x0000000710000000, 0x0000000710000000| Untracked 
+|  72|0x0000000710200000, 0x0000000710200000, 0x0000000710400000|  0%| F|  |TAMS 0x0000000710200000, 0x0000000710200000| Untracked 
+|  73|0x0000000710400000, 0x0000000710400000, 0x0000000710600000|  0%| F|  |TAMS 0x0000000710400000, 0x0000000710400000| Untracked 
+|  74|0x0000000710600000, 0x0000000710800000, 0x0000000710800000|100%| E|  |TAMS 0x0000000710600000, 0x0000000710600000| Complete 
+|  75|0x0000000710800000, 0x0000000710a00000, 0x0000000710a00000|100%| E|CS|TAMS 0x0000000710800000, 0x0000000710800000| Complete 
+|  76|0x0000000710a00000, 0x0000000710c00000, 0x0000000710c00000|100%| E|CS|TAMS 0x0000000710a00000, 0x0000000710a00000| Complete 
+|  77|0x0000000710c00000, 0x0000000710e00000, 0x0000000710e00000|100%| E|CS|TAMS 0x0000000710c00000, 0x0000000710c00000| Complete 
+| 101|0x0000000713c00000, 0x0000000713e00000, 0x0000000713e00000|100%| E|CS|TAMS 0x0000000713c00000, 0x0000000713c00000| Complete 
+| 102|0x0000000713e00000, 0x0000000714000000, 0x0000000714000000|100%| E|CS|TAMS 0x0000000713e00000, 0x0000000713e00000| Complete 
+| 103|0x0000000714000000, 0x0000000714200000, 0x0000000714200000|100%| E|CS|TAMS 0x0000000714000000, 0x0000000714000000| Complete 
+| 104|0x0000000714200000, 0x0000000714400000, 0x0000000714400000|100%| E|CS|TAMS 0x0000000714200000, 0x0000000714200000| Complete 
+| 105|0x0000000714400000, 0x00000007145e3c50, 0x0000000714600000| 94%| S|CS|TAMS 0x0000000714400000, 0x0000000714400000| Complete 
+| 124|0x0000000716a00000, 0x0000000716c00000, 0x0000000716c00000|100%| E|CS|TAMS 0x0000000716a00000, 0x0000000716a00000| Complete 
+|1989|0x00000007ffc00000, 0x00000007ffd77000, 0x00000007ffe00000| 73%|OA|  |TAMS 0x00000007ffd77000, 0x00000007ffd77000| Untracked 
+|1990|0x00000007ffe00000, 0x00000007ffe83000, 0x0000000800000000| 25%|CA|  |TAMS 0x00000007ffe83000, 0x00000007ffe83000| Untracked 
+
+Card table byte_map: [0x00007fbbc18b6000,0x00007fbbc207d000] _byte_map_base: 0x00007fbbbe07d000
+
+Marking Bits (Prev, Next): (CMBitMap*) 0x00007fbbbc0814d0, (CMBitMap*) 0x00007fbbbc081490
+ Prev Bits: [0x00007fbb9d935000, 0x00007fbba176d000)
+ Next Bits: [0x00007fbba176d000, 0x00007fbba55a5000)
+
+Polling page: 0x00007fbbc51e0000
+
+Metaspace:
+
+Usage:
+  Non-class:     20.35 MB used.
+      Class:      2.98 MB used.
+       Both:     23.32 MB used.
+
+Virtual space:
+  Non-class space:       64.00 MB reserved,      20.50 MB ( 32%) committed,  1 nodes.
+      Class space:        1.00 GB reserved,       3.19 MB ( <1%) committed,  1 nodes.
+             Both:        1.06 GB reserved,      23.69 MB (  2%) committed. 
+
+Chunk freelists:
+   Non-Class:  10.75 MB
+       Class:  12.67 MB
+        Both:  23.42 MB
+
+MaxMetaspaceSize: unlimited
+CompressedClassSpaceSize: 1.00 GB
+Initial GC threshold: 21.00 MB
+Current GC threshold: 35.12 MB
+CDS: on
+MetaspaceReclaimPolicy: balanced
+ - commit_granule_bytes: 65536.
+ - commit_granule_words: 8192.
+ - virtual_space_node_default_size: 8388608.
+ - enlarge_chunks_in_place: 1.
+ - new_chunks_are_fully_committed: 0.
+ - uncommit_free_chunks: 1.
+ - use_allocation_guard: 0.
+ - handle_deallocations: 1.
+
+
+Internal statistics:
+
+num_allocs_failed_limit: 3.
+num_arena_births: 450.
+num_arena_deaths: 0.
+num_vsnodes_births: 2.
+num_vsnodes_deaths: 0.
+num_space_committed: 379.
+num_space_uncommitted: 0.
+num_chunks_returned_to_freelist: 3.
+num_chunks_taken_from_freelist: 1194.
+num_chunk_merges: 3.
+num_chunk_splits: 815.
+num_chunks_enlarged: 596.
+num_inconsistent_stats: 0.
+
+CodeHeap 'non-profiled nmethods': size=119168Kb used=4793Kb max_used=5168Kb free=114375Kb
+ bounds [0x00007fbbad145000, 0x00007fbbad675000, 0x00007fbbb45a5000]
+CodeHeap 'profiled nmethods': size=119164Kb used=12300Kb max_used=14351Kb free=106863Kb
+ bounds [0x00007fbba55a5000, 0x00007fbba63b5000, 0x00007fbbaca04000]
+CodeHeap 'non-nmethods': size=7428Kb used=1508Kb max_used=3249Kb free=5919Kb
+ bounds [0x00007fbbaca04000, 0x00007fbbacd44000, 0x00007fbbad145000]
+ total_blobs=7292 nmethods=6391 adapters=814
+ compilation: enabled
+              stopped_count=0, restarted_count=0
+ full_count=0
+
+Compilation events (20 events):
+Event: 212.447 Thread 0x00007fbbbc19c9b0 nmethod 7772 0x00007fbbad199590 code [0x00007fbbad199700, 0x00007fbbad199798]
+Event: 212.447 Thread 0x00007fbb18213c40 nmethod 7780 0x00007fbbad199010 code [0x00007fbbad1991a0, 0x00007fbbad199308]
+Event: 212.448 Thread 0x00007fbbbc1a5ee0 nmethod 7770 0x00007fbba5975e90 code [0x00007fbba59763a0, 0x00007fbba59792a0]
+Event: 212.448 Thread 0x00007fbbbc1a5ee0 7774       2       java.util.regex.Pattern$TreeInfo::<init> (9 bytes)
+Event: 212.448 Thread 0x00007fbbbc1a5ee0 nmethod 7774 0x00007fbba565e390 code [0x00007fbba565e520, 0x00007fbba565e630]
+Event: 212.448 Thread 0x00007fbb181d4a60 nmethod 7781 0x00007fbbad1f2110 code [0x00007fbbad1f22c0, 0x00007fbbad1f2448]
+Event: 212.449 Thread 0x00007fbb181d4a60 7782       4       java.util.regex.Pattern::compile (500 bytes)
+Event: 212.450 Thread 0x00007fbbbc19c9b0 7783       4       java.lang.Integer::parseInt (7 bytes)
+Event: 212.450 Thread 0x00007fbb18213c40 7784       4       java.lang.StringBuilder::append (8 bytes)
+Event: 212.452 Thread 0x00007fbbbc1a5ee0 7786       3       javafx.scene.chart.XYChart$Data::getCurrentX (8 bytes)
+Event: 212.453 Thread 0x00007fbbbc1a5ee0 nmethod 7786 0x00007fbba586a990 code [0x00007fbba586ab40, 0x00007fbba586ad20]
+Event: 212.453 Thread 0x00007fbbbc1a5ee0 7787       3       javafx.scene.chart.XYChart$Data::getCurrentY (8 bytes)
+Event: 212.453 Thread 0x00007fbbbc1a5ee0 nmethod 7787 0x00007fbba592dc10 code [0x00007fbba592ddc0, 0x00007fbba592dfa0]
+Event: 212.455 Thread 0x00007fbbbc19c9b0 nmethod 7783 0x00007fbbad2abe90 code [0x00007fbbad2ac020, 0x00007fbbad2ac3f8]
+Event: 212.455 Thread 0x00007fbbbc19c9b0 7785       4       java.lang.String::contains (19 bytes)
+Event: 212.456 Thread 0x00007fbb18213c40 nmethod 7784 0x00007fbbad311a90 code [0x00007fbbad311c40, 0x00007fbbad312408]
+Event: 212.456 Thread 0x00007fbb18213c40 7788       4       java.lang.Integer::getChars (131 bytes)
+Event: 212.456 Thread 0x00007fbbbc19c9b0 nmethod 7785 0x00007fbbad1f1a10 code [0x00007fbbad1f1ba0, 0x00007fbbad1f1f58]
+Event: 212.462 Thread 0x00007fbb18213c40 nmethod 7788 0x00007fbbad21e290 code [0x00007fbbad21e420, 0x00007fbbad21e8d8]
+Event: 212.477 Thread 0x00007fbb181d4a60 nmethod 7782 0x00007fbbad351710 code [0x00007fbbad3519a0, 0x00007fbbad353050]
+
+GC Heap History (20 events):
+Event: 66.322 GC heap before
+{Heap before GC invocations=16 (full 0):
+ garbage-first heap   total 176128K, used 79684K [0x0000000707200000, 0x0000000800000000)
+  region size 2048K, 3 young (6144K), 1 survivors (2048K)
+ Metaspace       used 22725K, committed 23040K, reserved 1114112K
+  class space    used 3002K, committed 3136K, reserved 1048576K
+}
+Event: 66.324 GC heap after
+{Heap after GC invocations=17 (full 0):
+ garbage-first heap   total 176128K, used 32580K [0x0000000707200000, 0x0000000800000000)
+  region size 2048K, 1 young (2048K), 1 survivors (2048K)
+ Metaspace       used 22725K, committed 23040K, reserved 1114112K
+  class space    used 3002K, committed 3136K, reserved 1048576K
+}
+Event: 190.610 GC heap before
+{Heap before GC invocations=17 (full 0):
+ garbage-first heap   total 176128K, used 141124K [0x0000000707200000, 0x0000000800000000)
+  region size 2048K, 34 young (69632K), 1 survivors (2048K)
+ Metaspace       used 23337K, committed 23616K, reserved 1114112K
+  class space    used 3012K, committed 3136K, reserved 1048576K
+}
+Event: 190.616 GC heap after
+{Heap after GC invocations=18 (full 0):
+ garbage-first heap   total 176128K, used 36224K [0x0000000707200000, 0x0000000800000000)
+  region size 2048K, 1 young (2048K), 1 survivors (2048K)
+ Metaspace       used 23337K, committed 23616K, reserved 1114112K
+  class space    used 3012K, committed 3136K, reserved 1048576K
+}
+Event: 191.687 GC heap before
+{Heap before GC invocations=18 (full 0):
+ garbage-first heap   total 176128K, used 79232K [0x0000000707200000, 0x0000000800000000)
+  region size 2048K, 3 young (6144K), 1 survivors (2048K)
+ Metaspace       used 23337K, committed 23616K, reserved 1114112K
+  class space    used 3012K, committed 3136K, reserved 1048576K
+}
+Event: 191.689 GC heap after
+{Heap after GC invocations=19 (full 0):
+ garbage-first heap   total 176128K, used 36225K [0x0000000707200000, 0x0000000800000000)
+  region size 2048K, 1 young (2048K), 1 survivors (2048K)
+ Metaspace       used 23337K, committed 23616K, reserved 1114112K
+  class space    used 3012K, committed 3136K, reserved 1048576K
+}
+Event: 201.708 GC heap before
+{Heap before GC invocations=19 (full 0):
+ garbage-first heap   total 176128K, used 93569K [0x0000000707200000, 0x0000000800000000)
+  region size 2048K, 10 young (20480K), 1 survivors (2048K)
+ Metaspace       used 23811K, committed 24192K, reserved 1114112K
+  class space    used 3045K, committed 3264K, reserved 1048576K
+}
+Event: 201.711 GC heap after
+{Heap after GC invocations=20 (full 0):
+ garbage-first heap   total 176128K, used 36496K [0x0000000707200000, 0x0000000800000000)
+  region size 2048K, 1 young (2048K), 1 survivors (2048K)
+ Metaspace       used 23811K, committed 24192K, reserved 1114112K
+  class space    used 3045K, committed 3264K, reserved 1048576K
+}
+Event: 202.367 GC heap before
+{Heap before GC invocations=20 (full 0):
+ garbage-first heap   total 176128K, used 79504K [0x0000000707200000, 0x0000000800000000)
+  region size 2048K, 3 young (6144K), 1 survivors (2048K)
+ Metaspace       used 23811K, committed 24192K, reserved 1114112K
+  class space    used 3045K, committed 3264K, reserved 1048576K
+}
+Event: 202.370 GC heap after
+{Heap after GC invocations=21 (full 0):
+ garbage-first heap   total 176128K, used 36510K [0x0000000707200000, 0x0000000800000000)
+  region size 2048K, 1 young (2048K), 1 survivors (2048K)
+ Metaspace       used 23811K, committed 24192K, reserved 1114112K
+  class space    used 3045K, committed 3264K, reserved 1048576K
+}
+Event: 203.388 GC heap before
+{Heap before GC invocations=21 (full 0):
+ garbage-first heap   total 176128K, used 79518K [0x0000000707200000, 0x0000000800000000)
+  region size 2048K, 3 young (6144K), 1 survivors (2048K)
+ Metaspace       used 23813K, committed 24192K, reserved 1114112K
+  class space    used 3045K, committed 3264K, reserved 1048576K
+}
+Event: 203.391 GC heap after
+{Heap after GC invocations=22 (full 0):
+ garbage-first heap   total 176128K, used 36515K [0x0000000707200000, 0x0000000800000000)
+  region size 2048K, 1 young (2048K), 1 survivors (2048K)
+ Metaspace       used 23813K, committed 24192K, reserved 1114112K
+  class space    used 3045K, committed 3264K, reserved 1048576K
+}
+Event: 204.180 GC heap before
+{Heap before GC invocations=22 (full 0):
+ garbage-first heap   total 176128K, used 79523K [0x0000000707200000, 0x0000000800000000)
+  region size 2048K, 3 young (6144K), 1 survivors (2048K)
+ Metaspace       used 23813K, committed 24192K, reserved 1114112K
+  class space    used 3045K, committed 3264K, reserved 1048576K
+}
+Event: 204.183 GC heap after
+{Heap after GC invocations=23 (full 0):
+ garbage-first heap   total 176128K, used 36558K [0x0000000707200000, 0x0000000800000000)
+  region size 2048K, 1 young (2048K), 1 survivors (2048K)
+ Metaspace       used 23813K, committed 24192K, reserved 1114112K
+  class space    used 3045K, committed 3264K, reserved 1048576K
+}
+Event: 204.775 GC heap before
+{Heap before GC invocations=23 (full 0):
+ garbage-first heap   total 176128K, used 77518K [0x0000000707200000, 0x0000000800000000)
+  region size 2048K, 2 young (4096K), 1 survivors (2048K)
+ Metaspace       used 23814K, committed 24192K, reserved 1114112K
+  class space    used 3045K, committed 3264K, reserved 1048576K
+}
+Event: 204.777 GC heap after
+{Heap after GC invocations=24 (full 0):
+ garbage-first heap   total 176128K, used 36555K [0x0000000707200000, 0x0000000800000000)
+  region size 2048K, 1 young (2048K), 1 survivors (2048K)
+ Metaspace       used 23814K, committed 24192K, reserved 1114112K
+  class space    used 3045K, committed 3264K, reserved 1048576K
+}
+Event: 205.417 GC heap before
+{Heap before GC invocations=24 (full 0):
+ garbage-first heap   total 176128K, used 77515K [0x0000000707200000, 0x0000000800000000)
+  region size 2048K, 2 young (4096K), 1 survivors (2048K)
+ Metaspace       used 23815K, committed 24256K, reserved 1114112K
+  class space    used 3045K, committed 3264K, reserved 1048576K
+}
+Event: 205.420 GC heap after
+{Heap after GC invocations=25 (full 0):
+ garbage-first heap   total 176128K, used 36534K [0x0000000707200000, 0x0000000800000000)
+  region size 2048K, 1 young (2048K), 1 survivors (2048K)
+ Metaspace       used 23815K, committed 24256K, reserved 1114112K
+  class space    used 3045K, committed 3264K, reserved 1048576K
+}
+Event: 205.949 GC heap before
+{Heap before GC invocations=25 (full 0):
+ garbage-first heap   total 176128K, used 77494K [0x0000000707200000, 0x0000000800000000)
+  region size 2048K, 2 young (4096K), 1 survivors (2048K)
+ Metaspace       used 23823K, committed 24256K, reserved 1114112K
+  class space    used 3045K, committed 3264K, reserved 1048576K
+}
+Event: 205.951 GC heap after
+{Heap after GC invocations=26 (full 0):
+ garbage-first heap   total 176128K, used 36536K [0x0000000707200000, 0x0000000800000000)
+  region size 2048K, 1 young (2048K), 1 survivors (2048K)
+ Metaspace       used 23823K, committed 24256K, reserved 1114112K
+  class space    used 3045K, committed 3264K, reserved 1048576K
+}
+
+Dll operation events (18 events):
+Event: 0.001 Loaded shared library /usr/lib/jvm/java-17-openjdk-amd64/lib/libjava.so
+Event: 0.009 Loaded shared library /usr/lib/jvm/java-17-openjdk-amd64/lib/libjsvml.so
+Event: 0.015 Loaded shared library /usr/lib/jvm/java-17-openjdk-amd64/lib/libnio.so
+Event: 0.037 Loaded shared library /usr/lib/jvm/java-17-openjdk-amd64/lib/libzip.so
+Event: 0.114 Loaded shared library /usr/lib/jvm/java-17-openjdk-amd64/lib/libjimage.so
+Event: 0.116 Loaded shared library /usr/lib/jvm/java-17-openjdk-amd64/lib/libawt.so
+Event: 0.118 Loaded shared library /usr/lib/jvm/java-17-openjdk-amd64/lib/libawt_xawt.so
+Event: 0.154 Loaded shared library /usr/lib/jvm/java-17-openjdk-amd64/lib/libfontmanager.so
+Event: 0.263 Loaded shared library /home/kevin/.openjfx/cache/17/libprism_es2.so
+Event: 0.611 Loaded shared library /home/kevin/.openjfx/cache/17/libprism_sw.so
+Event: 0.623 Loaded shared library /home/kevin/.openjfx/cache/17/libglass.so
+Event: 0.665 Loaded shared library /home/kevin/.openjfx/cache/17/libglassgtk3.so
+Event: 0.878 Loaded shared library /home/kevin/.openjfx/cache/17/libjavafx_font.so
+Event: 0.943 Loaded shared library /home/kevin/.openjfx/cache/17/libjavafx_font_freetype.so
+Event: 1.923 Loaded shared library /home/kevin/.openjfx/cache/17/libjfxwebkit.so
+Event: 2.284 Loaded shared library /home/kevin/.openjfx/cache/17/libjavafx_font_pango.so
+Event: 24.899 Loaded shared library /usr/lib/jvm/java-17-openjdk-amd64/lib/libnet.so
+Event: 24.941 Loaded shared library /home/kevin/.openjfx/cache/17/libdecora_sse.so
+
+Deoptimization events (20 events):
+Event: 214.696 Thread 0x00007fbad822b330 Uncommon trap: trap_request=0xffffffc6 fr.pc=0x00007fbbad54db14 relative=0x0000000000001054
+Event: 214.696 Thread 0x00007fbad822b330 Uncommon trap: reason=bimorphic_or_optimized_type_check action=maybe_recompile pc=0x00007fbbad54db14 method=com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(Ljavafx/event/Event;)V @ 51 c2
+Event: 214.696 Thread 0x00007fbad822b330 DEOPT PACKING pc=0x00007fbbad54db14 sp=0x00007fbb9c24cb90
+Event: 214.696 Thread 0x00007fbad822b330 DEOPT UNPACKING pc=0x00007fbbaca5a699 sp=0x00007fbb9c24ca70 mode 2
+Event: 214.696 Thread 0x00007fbae400efb0 Uncommon trap: trap_request=0xffffff45 fr.pc=0x00007fbbad4f6350 relative=0x00000000000004d0
+Event: 214.696 Thread 0x00007fbae400efb0 Uncommon trap: reason=unstable_if action=reinterpret pc=0x00007fbbad4f6350 method=com.sun.javafx.tk.quantum.QuantumToolkit.defer(Ljava/lang/Runnable;)V @ 7 c2
+Event: 214.696 Thread 0x00007fbae400efb0 DEOPT PACKING pc=0x00007fbbad4f6350 sp=0x00007fbb8ce3b740
+Event: 214.696 Thread 0x00007fbae400efb0 DEOPT UNPACKING pc=0x00007fbbaca5a699 sp=0x00007fbb8ce3b680 mode 2
+Event: 214.697 Thread 0x00007fbad8050cd0 Uncommon trap: trap_request=0xffffff45 fr.pc=0x00007fbbad650260 relative=0x0000000000000520
+Event: 214.697 Thread 0x00007fbad8050cd0 Uncommon trap: reason=unstable_if action=reinterpret pc=0x00007fbbad650260 method=java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.isReleasable()Z @ 14 c2
+Event: 214.697 Thread 0x00007fbad8050cd0 DEOPT PACKING pc=0x00007fbbad650260 sp=0x00007fbb8cd3a6e0
+Event: 214.697 Thread 0x00007fbad8050cd0 DEOPT UNPACKING pc=0x00007fbbaca5a699 sp=0x00007fbb8cd3a508 mode 2
+Event: 214.697 Thread 0x00007fbad8050cd0 Uncommon trap: trap_request=0xffffff45 fr.pc=0x00007fbbad557448 relative=0x0000000000000048
+Event: 214.697 Thread 0x00007fbad8050cd0 Uncommon trap: reason=unstable_if action=reinterpret pc=0x00007fbbad557448 method=java.lang.Thread.interrupted()Z @ 10 c2
+Event: 214.697 Thread 0x00007fbad8050cd0 DEOPT PACKING pc=0x00007fbbad557448 sp=0x00007fbb8cd3a670
+Event: 214.697 Thread 0x00007fbad8050cd0 DEOPT UNPACKING pc=0x00007fbbaca5a699 sp=0x00007fbb8cd3a620 mode 2
+Event: 214.697 Thread 0x00007fbad8050cd0 Uncommon trap: trap_request=0xffffff45 fr.pc=0x00007fbbad6395c0 relative=0x0000000000001200
+Event: 214.697 Thread 0x00007fbad8050cd0 Uncommon trap: reason=unstable_if action=reinterpret pc=0x00007fbbad6395c0 method=java.util.concurrent.locks.AbstractQueuedSynchronizer.acquire(Ljava/util/concurrent/locks/AbstractQueuedSynchronizer$Node;IZZZJ)I @ 155 c2
+Event: 214.697 Thread 0x00007fbad8050cd0 DEOPT PACKING pc=0x00007fbbad6395c0 sp=0x00007fbb8cd3a5c0
+Event: 214.697 Thread 0x00007fbad8050cd0 DEOPT UNPACKING pc=0x00007fbbaca5a699 sp=0x00007fbb8cd3a5a0 mode 2
+
+Classes unloaded (0 events):
+No events
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (20 events):
+Event: 2.342 Thread 0x00007fbad822b330 Exception <a 'java/lang/NoSuchMethodError'{0x0000000714006190}: 'java.lang.Object java.lang.invoke.DirectMethodHandle$Holder.newInvokeSpecial(java.lang.Object, java.lang.Object, long)'> (0x0000000714006190) 
+thrown [src/hotspot/share/interpreter/linkResolver.cpp, line 758]
+Event: 2.342 Thread 0x00007fbad822b330 Exception <a 'java/lang/NoSuchMethodError'{0x0000000714009d00}: 'java.lang.Object java.lang.invoke.Invokers$Holder.linkToTargetMethod(java.lang.Object, long, java.lang.Object)'> (0x0000000714009d00) 
+thrown [src/hotspot/share/interpreter/linkResolver.cpp, line 758]
+Event: 2.365 Thread 0x00007fbad822b330 Exception <a 'java/lang/NoSuchMethodError'{0x000000071407c458}: 'java.lang.Object java.lang.invoke.Invokers$Holder.linkToTargetMethod(int, int, int, int, java.lang.Object)'> (0x000000071407c458) 
+thrown [src/hotspot/share/interpreter/linkResolver.cpp, line 758]
+Event: 2.375 Thread 0x00007fbad8050cd0 Exception <a 'java/lang/NoSuchMethodError'{0x00000007141a1830}: 'int java.lang.invoke.DirectMethodHandle$Holder.invokeStaticInit(java.lang.Object, java.lang.Object)'> (0x00000007141a1830) 
+thrown [src/hotspot/share/interpreter/linkResolver.cpp, line 758]
+Event: 23.984 Thread 0x00007fbad822b330 Exception <a 'java/lang/NoSuchMethodError'{0x0000000716ae4e60}: 'java.lang.Object java.lang.invoke.DirectMethodHandle$Holder.newInvokeSpecial(java.lang.Object, java.lang.Object, int, int, int, int, int, java.lang.Object)'> (0x0000000716ae4e60) 
+thrown [src/hotspot/share/interpreter/linkResolver.cpp, line 758]
+Event: 23.985 Thread 0x00007fbad822b330 Exception <a 'java/lang/NoSuchMethodError'{0x0000000716af7e40}: 'java.lang.Object java.lang.invoke.DirectMethodHandle$Holder.newInvokeSpecial(java.lang.Object, java.lang.Object, java.lang.Object, int, int, int, int, int)'> (0x0000000716af7e40) 
+thrown [src/hotspot/share/interpreter/linkResolver.cpp, line 758]
+Event: 23.985 Thread 0x00007fbad822b330 Exception <a 'java/lang/NoSuchMethodError'{0x0000000716aff6a0}: 'java.lang.Object java.lang.invoke.Invokers$Holder.linkToTargetMethod(java.lang.Object, java.lang.Object, int, int, int, int, int, java.lang.Object)'> (0x0000000716aff6a0) 
+thrown [src/hotspot/share/interpreter/linkResolver.cpp, line 758]
+Event: 24.074 Thread 0x00007fbb0530c400 Exception <a 'java/lang/NoSuchMethodError'{0x0000000716712e68}: 'java.lang.Object java.lang.invoke.DirectMethodHandle$Holder.invokeStatic(java.lang.Object, java.lang.Object, long, java.lang.Object)'> (0x0000000716712e68) 
+thrown [src/hotspot/share/interpreter/linkResolver.cpp, line 758]
+Event: 24.074 Thread 0x00007fbb0530c400 Exception <a 'java/lang/NoSuchMethodError'{0x0000000716716658}: 'java.lang.Object java.lang.invoke.DirectMethodHandle$Holder.invokeStaticInit(java.lang.Object, java.lang.Object, long, java.lang.Object)'> (0x0000000716716658) 
+thrown [src/hotspot/share/interpreter/linkResolver.cpp, line 758]
+Event: 24.888 Thread 0x00007fbad822b330 Exception <a 'java/lang/NoSuchMethodError'{0x0000000716610630}: 'java.lang.Object java.lang.invoke.DirectMethodHandle$Holder.invokeInterface(java.lang.Object, java.lang.Object)'> (0x0000000716610630) 
+thrown [src/hotspot/share/interpreter/linkResolver.cpp, line 758]
+Event: 24.896 Thread 0x00007fbad822b330 Exception <a 'sun/nio/fs/UnixException'{0x0000000716662ae0}> (0x0000000716662ae0) 
+thrown [src/hotspot/share/prims/jni.cpp, line 516]
+Event: 24.897 Thread 0x00007fbad822b330 Exception <a 'sun/nio/fs/UnixException'{0x0000000716663750}> (0x0000000716663750) 
+thrown [src/hotspot/share/prims/jni.cpp, line 516]
+Event: 24.904 Thread 0x00007fbad822b330 Exception <a 'java/lang/NoSuchMethodError'{0x00000007166ae7f8}: 'java.lang.Object java.lang.invoke.DirectMethodHandle$Holder.invokeSpecial(java.lang.Object, java.lang.Object, long, long, int, java.lang.Object, java.lang.Object, java.lang.Object, int)'> (0x00000007166ae7f8) 
+thrown [src/hotspot/share/interpreter/linkResolver.cpp, line 758]
+Event: 24.905 Thread 0x00007fbad822b330 Exception <a 'java/lang/NoSuchMethodError'{0x00000007166b2810}: 'java.lang.Object java.lang.invoke.DelegatingMethodHandle$Holder.reinvoke_L(java.lang.Object, long, long, int, java.lang.Object, java.lang.Object, java.lang.Object, int)'> (0x00000007166b2810) 
+thrown [src/hotspot/share/interpreter/linkResolver.cpp, line 758]
+Event: 24.916 Thread 0x00007fbad822b330 Exception <a 'java/lang/NoSuchMethodError'{0x000000071611f330}: 'java.lang.Object java.lang.invoke.DirectMethodHandle$Holder.invokeSpecial(java.lang.Object, java.lang.Object, long, long, int, int, java.lang.Object, java.lang.Object, int)'> (0x000000071611f330) 
+thrown [src/hotspot/share/interpreter/linkResolver.cpp, line 758]
+Event: 24.916 Thread 0x00007fbad822b330 Exception <a 'java/lang/NoSuchMethodError'{0x0000000716122ff8}: 'java.lang.Object java.lang.invoke.DelegatingMethodHandle$Holder.reinvoke_L(java.lang.Object, long, long, int, int, java.lang.Object, java.lang.Object, int)'> (0x0000000716122ff8) 
+thrown [src/hotspot/share/interpreter/linkResolver.cpp, line 758]
+Event: 24.927 Thread 0x00007fbad8050cd0 Implicit null exception at 0x00007fbbad277ec0 to 0x00007fbbad2780fa
+Event: 24.935 Thread 0x00007fbad8050cd0 Exception <a 'java/lang/NoSuchMethodError'{0x0000000716b61dc8}: 'java.lang.Object java.lang.invoke.DirectMethodHandle$Holder.invokeStaticInit(java.lang.Object, int)'> (0x0000000716b61dc8) 
+thrown [src/hotspot/share/interpreter/linkResolver.cpp, line 758]
+Event: 25.969 Thread 0x00007fbad822b330 Exception <a 'java/lang/NoSuchMethodError'{0x0000000716184e68}: 'java.lang.Object java.lang.invoke.DirectMethodHandle$Holder.newInvokeSpecial(java.lang.Object, java.lang.Object, java.lang.Object, double, double, double, double, int, int, int, int, int, int, int, int, int)'> (0x0000000716184e68) 
+thrown [src/hotspot/share/interpreter/linkResolver.cpp, line 758]
+Event: 49.595 Thread 0x00007fbad822b330 Exception <a 'java/lang/NoSuchMethodError'{0x00000007148569e8}: 'java.lang.Object java.lang.invoke.DirectMethodHandle$Holder.invokeSpecial(java.lang.Object, java.lang.Object, java.lang.Object, double)'> (0x00000007148569e8) 
+thrown [src/hotspot/share/interpreter/linkResolver.cpp, line 758]
+
+VM Operations (20 events):
+Event: 204.577 Executing VM operation: HandshakeAllThreads done
+Event: 204.775 Executing VM operation: G1TryInitiateConcMark
+Event: 204.777 Executing VM operation: G1TryInitiateConcMark done
+Event: 205.263 Executing VM operation: HandshakeAllThreads
+Event: 205.263 Executing VM operation: HandshakeAllThreads done
+Event: 205.417 Executing VM operation: G1TryInitiateConcMark
+Event: 205.420 Executing VM operation: G1TryInitiateConcMark done
+Event: 205.949 Executing VM operation: G1TryInitiateConcMark
+Event: 205.952 Executing VM operation: G1TryInitiateConcMark done
+Event: 206.952 Executing VM operation: Cleanup
+Event: 206.952 Executing VM operation: Cleanup done
+Event: 209.953 Executing VM operation: Cleanup
+Event: 209.953 Executing VM operation: Cleanup done
+Event: 210.953 Executing VM operation: Cleanup
+Event: 210.953 Executing VM operation: Cleanup done
+Event: 211.953 Executing VM operation: Cleanup
+Event: 211.953 Executing VM operation: Cleanup done
+Event: 212.954 Executing VM operation: Cleanup
+Event: 212.954 Executing VM operation: Cleanup done
+Event: 214.698 Executing VM operation: Exit
+
+Events (20 events):
+Event: 212.443 Protecting memory [0x00007fbb9c552000,0x00007fbb9c556000] with protection modes 0
+Event: 212.444 Thread 0x00007fbb181d4a60 Thread added: 0x00007fbb181d4a60
+Event: 212.444 Protecting memory [0x00007fbabd2ff000,0x00007fbabd303000] with protection modes 0
+Event: 212.451 Thread 0x00007fbb053f1220 Thread exited: 0x00007fbb053f1220
+Event: 214.696 Thread 0x00007fbb053e3c10 Thread added: 0x00007fbb053e3c10
+Event: 214.696 Protecting memory [0x00007fbb9c350000,0x00007fbb9c354000] with protection modes 0
+Event: 214.696 Thread 0x00007fbb053e4190 Thread added: 0x00007fbb053e4190
+Event: 214.696 Protecting memory [0x00007fba4997b000,0x00007fba4997f000] with protection modes 0
+Event: 214.696 Thread 0x00007fbb053ace00 Thread added: 0x00007fbb053ace00
+Event: 214.696 Thread 0x00007fbb053e3c10 Thread exited: 0x00007fbb053e3c10
+Event: 214.696 Protecting memory [0x00007fba293fe000,0x00007fba29402000] with protection modes 0
+Event: 214.696 loading class sun/awt/X11/XSystemTrayPeer
+Event: 214.697 loading class java/awt/peer/SystemTrayPeer
+Event: 214.697 loading class java/awt/peer/SystemTrayPeer done
+Event: 214.697 loading class sun/awt/X11/XMSelectionListener
+Event: 214.697 loading class sun/awt/X11/XMSelectionListener done
+Event: 214.697 loading class sun/awt/X11/XSystemTrayPeer done
+Event: 214.697 Thread 0x00007fbb053e4190 Thread exited: 0x00007fbb053e4190
+Event: 214.697 Thread 0x00007fbad8050cd0 Thread exited: 0x00007fbad8050cd0
+Event: 214.698 Thread 0x00007fbb053ace00 Thread exited: 0x00007fbb053ace00
+
+
+Dynamic libraries:
+707200000-710e00000 rw-p 00000000 00:00 0 
+710e00000-713c00000 ---p 00000000 00:00 0 
+713c00000-714600000 rw-p 00000000 00:00 0 
+714600000-716a00000 ---p 00000000 00:00 0 
+716a00000-716c00000 rw-p 00000000 00:00 0 
+716c00000-7ffc00000 ---p 00000000 00:00 0 
+7ffc00000-7ffd00000 rw-p 00000000 00:00 0 
+7ffd00000-7ffd77000 rw-p 00ca7000 08:20 29428                            /usr/lib/jvm/java-17-openjdk-amd64/lib/server/classes.jsa
+7ffd77000-7ffe00000 rw-p 00000000 00:00 0 
+7ffe00000-7ffe83000 rw-p 00c24000 08:20 29428                            /usr/lib/jvm/java-17-openjdk-amd64/lib/server/classes.jsa
+7ffe83000-800000000 rw-p 00000000 00:00 0 
+559a47564000-559a47565000 r--p 00000000 08:20 29101                      /usr/lib/jvm/java-17-openjdk-amd64/bin/java
+559a47565000-559a47566000 r-xp 00001000 08:20 29101                      /usr/lib/jvm/java-17-openjdk-amd64/bin/java
+559a47566000-559a47567000 r--p 00002000 08:20 29101                      /usr/lib/jvm/java-17-openjdk-amd64/bin/java
+559a47567000-559a47568000 r--p 00002000 08:20 29101                      /usr/lib/jvm/java-17-openjdk-amd64/bin/java
+559a47568000-559a47569000 rw-p 00003000 08:20 29101                      /usr/lib/jvm/java-17-openjdk-amd64/bin/java
+559a47fa9000-559a47ff0000 rw-p 00000000 00:00 0                          [heap]
+7fa000000000-7fa02b200000 rw-p 00000000 00:00 0 
+7fa02b200000-7fa02b203000 rw-p 00000000 00:00 0 
+7fa02b203000-7fa02b2ff000 rw-p 00000000 00:00 0 
+7fa02b2ff000-7fa02b300000 rw-p 00000000 00:00 0 
+7fa02b300000-7fa800000000 rw-p 00000000 00:00 0 
+7fa800000000-7fb000000000 ---p 00000000 00:00 0 
+7fb000000000-7fb018500000 rw-p 00000000 00:00 0 
+7fb018500000-7fb018503000 rw-p 00000000 00:00 0 
+7fb018503000-7fb0185e4000 rw-p 00000000 00:00 0 
+7fb0185e4000-7fb018600000 rw-p 00000000 00:00 0 
+7fb018600000-7fb400000000 rw-p 00000000 00:00 0 
+7fb9e4000000-7fb9e4021000 rw-p 00000000 00:00 0 
+7fb9e4021000-7fb9e8000000 ---p 00000000 00:00 0 
+7fb9ec000000-7fb9ec1d2000 rw-p 00000000 00:00 0 
+7fb9ec1d2000-7fb9f0000000 ---p 00000000 00:00 0 
+7fb9f0000000-7fb9f0021000 rw-p 00000000 00:00 0 
+7fb9f0021000-7fb9f4000000 ---p 00000000 00:00 0 
+7fb9f4000000-7fb9f43c1000 rw-p 00000000 00:00 0 
+7fb9f43c1000-7fb9f8000000 ---p 00000000 00:00 0 
+7fb9f8000000-7fb9f80aa000 rw-p 00000000 00:00 0 
+7fb9f80aa000-7fb9fc000000 ---p 00000000 00:00 0 
+7fb9fc000000-7fb9fc211000 rw-p 00000000 00:00 0 
+7fb9fc211000-7fba00000000 ---p 00000000 00:00 0 
+7fba00000000-7fba00ce5000 rw-p 00000000 00:00 0 
+7fba00ce5000-7fba04000000 ---p 00000000 00:00 0 
+7fba04000000-7fba0c000000 rw-s 00000000 00:01 7                          /SYSV00000000 (deleted)
+7fba0c000000-7fba0c329000 rw-p 00000000 00:00 0 
+7fba0c329000-7fba10000000 ---p 00000000 00:00 0 
+7fba10000000-7fba102a8000 rw-p 00000000 00:00 0 
+7fba102a8000-7fba14000000 ---p 00000000 00:00 0 
+7fba14000000-7fba14021000 rw-p 00000000 00:00 0 
+7fba14021000-7fba18000000 ---p 00000000 00:00 0 
+7fba1c000000-7fba1c021000 rw-p 00000000 00:00 0 
+7fba1c021000-7fba20000000 ---p 00000000 00:00 0 
+7fba20000000-7fba20352000 rw-p 00000000 00:00 0 
+7fba20352000-7fba24000000 ---p 00000000 00:00 0 
+7fba24000000-7fba24021000 rw-p 00000000 00:00 0 
+7fba24021000-7fba28000000 ---p 00000000 00:00 0 
+7fba293fe000-7fba29402000 ---p 00000000 00:00 0 
+7fba29402000-7fba294ff000 rw-p 00000000 00:00 0 
+7fba294ff000-7fba29500000 ---p 00000000 00:00 0 
+7fba29500000-7fba29d00000 rw-p 00000000 00:00 0 
+7fba29d00000-7fba29e00000 rw-p 00000000 00:00 0 
+7fba29efa000-7fba29efb000 ---p 00000000 00:00 0 
+7fba29efb000-7fba29ffc000 rw-p 00000000 00:00 0 
+7fba29ffc000-7fba29ffd000 ---p 00000000 00:00 0 
+7fba29ffd000-7fba2a7fd000 rw-p 00000000 00:00 0 
+7fba2a7fd000-7fba2a7fe000 ---p 00000000 00:00 0 
+7fba2a7fe000-7fba2affe000 rw-p 00000000 00:00 0 
+7fba2affe000-7fba2afff000 ---p 00000000 00:00 0 
+7fba2afff000-7fba2b7ff000 rw-p 00000000 00:00 0 
+7fba2b7ff000-7fba2b800000 ---p 00000000 00:00 0 
+7fba2b800000-7fba2c000000 rw-p 00000000 00:00 0 
+7fba2c000000-7fba2e671000 rw-p 00000000 00:00 0 
+7fba2e671000-7fba30000000 ---p 00000000 00:00 0 
+7fba30000000-7fba30775000 rw-p 00000000 00:00 0 
+7fba30775000-7fba34000000 ---p 00000000 00:00 0 
+7fba34000000-7fba340a5000 rw-p 00000000 00:00 0 
+7fba340a5000-7fba38000000 ---p 00000000 00:00 0 
+7fba38000000-7fba38021000 rw-p 00000000 00:00 0 
+7fba38021000-7fba3c000000 ---p 00000000 00:00 0 
+7fba3c000000-7fba3c021000 rw-p 00000000 00:00 0 
+7fba3c021000-7fba40000000 ---p 00000000 00:00 0 
+7fba40000000-7fba40e95000 rw-p 00000000 00:00 0 
+7fba40e95000-7fba44000000 ---p 00000000 00:00 0 
+7fba44000000-7fba44021000 rw-p 00000000 00:00 0 
+7fba44021000-7fba48000000 ---p 00000000 00:00 0 
+7fba48076000-7fba48077000 ---p 00000000 00:00 0 
+7fba48077000-7fba48178000 rw-p 00000000 00:00 0 
+7fba48178000-7fba48179000 ---p 00000000 00:00 0 
+7fba48179000-7fba4827a000 rw-p 00000000 00:00 0 
+7fba48364000-7fba48365000 ---p 00000000 00:00 0 
+7fba48365000-7fba48466000 rw-p 00000000 00:00 0 
+7fba48466000-7fba48467000 ---p 00000000 00:00 0 
+7fba48467000-7fba48c67000 rw-p 00000000 00:00 0 
+7fba48c67000-7fba48c68000 ---p 00000000 00:00 0 
+7fba48c68000-7fba49468000 rw-p 00000000 00:00 0 
+7fba49468000-7fba49477000 r-xp 00000000 08:20 112434                     /home/kevin/.openjfx/cache/17/libdecora_sse.so
+7fba49477000-7fba49676000 ---p 0000f000 08:20 112434                     /home/kevin/.openjfx/cache/17/libdecora_sse.so
+7fba49676000-7fba49677000 r--p 0000e000 08:20 112434                     /home/kevin/.openjfx/cache/17/libdecora_sse.so
+7fba49677000-7fba49678000 rw-p 0000f000 08:20 112434                     /home/kevin/.openjfx/cache/17/libdecora_sse.so
+7fba496fe000-7fba496ff000 ---p 00000000 00:00 0 
+7fba496ff000-7fba49800000 rw-p 00000000 00:00 0 
+7fba49800000-7fba49803000 rw-p 00000000 00:00 0 
+7fba49803000-7fba498e4000 rw-p 00000000 00:00 0 
+7fba498e4000-7fba498e6000 rw-p 00000000 00:00 0 
+7fba498e6000-7fba498e7000 rw-p 00000000 00:00 0 
+7fba498e7000-7fba498f2000 rw-p 00000000 00:00 0 
+7fba498f2000-7fba498f3000 rw-p 00000000 00:00 0 
+7fba498f3000-7fba498f4000 rw-p 00000000 00:00 0 
+7fba498f4000-7fba498f8000 rw-p 00000000 00:00 0 
+7fba498f8000-7fba498f9000 rw-p 00000000 00:00 0 
+7fba498f9000-7fba498ff000 rw-p 00000000 00:00 0 
+7fba498ff000-7fba49900000 rw-p 00000000 00:00 0 
+7fba4997b000-7fba4997f000 ---p 00000000 00:00 0 
+7fba4997f000-7fba49a7c000 rw-p 00000000 00:00 0 
+7fba49a7c000-7fba49a7d000 ---p 00000000 00:00 0 
+7fba49a7d000-7fba4a27d000 rw-p 00000000 00:00 0 
+7fba4a27d000-7fba4a281000 ---p 00000000 00:00 0 
+7fba4a281000-7fba4a37e000 rw-p 00000000 00:00 0 
+7fba4a37e000-7fba4a382000 r-xp 00000000 08:20 112428                     /home/kevin/.openjfx/cache/17/libjavafx_font_pango.so
+7fba4a382000-7fba4a581000 ---p 00004000 08:20 112428                     /home/kevin/.openjfx/cache/17/libjavafx_font_pango.so
+7fba4a581000-7fba4a582000 r--p 00003000 08:20 112428                     /home/kevin/.openjfx/cache/17/libjavafx_font_pango.so
+7fba4a582000-7fba4a583000 rw-p 00004000 08:20 112428                     /home/kevin/.openjfx/cache/17/libjavafx_font_pango.so
+7fba4a583000-7fba4a584000 ---p 00000000 00:00 0 
+7fba4a584000-7fba4ad84000 rw-p 00000000 00:00 0 
+7fba4ad84000-7fba4ad85000 ---p 00000000 00:00 0 
+7fba4ad85000-7fba4ad86000 rwxp 00000000 00:00 0 
+7fba4ad86000-7fba8ad86000 ---p 00000000 00:00 0 
+7fba8ad86000-7fba8fda7000 r-xp 00000000 08:20 112427                     /home/kevin/.openjfx/cache/17/libjfxwebkit.so
+7fba8fda7000-7fba8ffc3000 r--p 05020000 08:20 112427                     /home/kevin/.openjfx/cache/17/libjfxwebkit.so
+7fba8ffc3000-7fba8ffda000 rw-p 0523c000 08:20 112427                     /home/kevin/.openjfx/cache/17/libjfxwebkit.so
+7fba8ffda000-7fba8fffa000 rw-p 00000000 00:00 0 
+7fba8fffa000-7fba8fffb000 r--p 00000000 00:00 0 
+7fba8fffb000-7fba90000000 rw-p 00000000 00:00 0 
+7fba90000000-7fba90021000 rw-p 00000000 00:00 0 
+7fba90021000-7fba94000000 ---p 00000000 00:00 0 
+7fba94000000-7fba955cd000 rw-p 00000000 00:00 0 
+7fba955cd000-7fba98000000 ---p 00000000 00:00 0 
+7fba98000000-7fba98021000 rw-p 00000000 00:00 0 
+7fba98021000-7fba9c000000 ---p 00000000 00:00 0 
+7fba9c000000-7fba9c021000 rw-p 00000000 00:00 0 
+7fba9c021000-7fbaa0000000 ---p 00000000 00:00 0 
+7fbaa0000000-7fbaa0021000 rw-p 00000000 00:00 0 
+7fbaa0021000-7fbaa4000000 ---p 00000000 00:00 0 
+7fbaa4000000-7fbaa4021000 rw-p 00000000 00:00 0 
+7fbaa4021000-7fbaa8000000 ---p 00000000 00:00 0 
+7fbaa8000000-7fbaa8021000 rw-p 00000000 00:00 0 
+7fbaa8021000-7fbaac000000 ---p 00000000 00:00 0 
+7fbaac000000-7fbaac021000 rw-p 00000000 00:00 0 
+7fbaac021000-7fbab0000000 ---p 00000000 00:00 0 
+7fbab0000000-7fbab0021000 rw-p 00000000 00:00 0 
+7fbab0021000-7fbab4000000 ---p 00000000 00:00 0 
+7fbab4000000-7fbab4021000 rw-p 00000000 00:00 0 
+7fbab4021000-7fbab8000000 ---p 00000000 00:00 0 
+7fbab8000000-7fbab8021000 rw-p 00000000 00:00 0 
+7fbab8021000-7fbabc000000 ---p 00000000 00:00 0 
+7fbabc100000-7fbabc11e000 rw-p 00000000 00:00 0 
+7fbabc11e000-7fbabc127000 rw-p 00000000 00:00 0 
+7fbabc127000-7fbabc200000 rw-p 00000000 00:00 0 
+7fbabc300000-7fbabc303000 rw-p 00000000 00:00 0 
+7fbabc303000-7fbabc3d2000 rw-p 00000000 00:00 0 
+7fbabc3d2000-7fbabc3eb000 rw-p 00000000 00:00 0 
+7fbabc3eb000-7fbabc3f0000 rw-p 00000000 00:00 0 
+7fbabc3f0000-7fbabc3ff000 rw-p 00000000 00:00 0 
+7fbabc3ff000-7fbabc400000 rw-p 00000000 00:00 0 
+7fbabc500000-7fbabc503000 rw-p 00000000 00:00 0 
+7fbabc503000-7fbabc5b4000 rw-p 00000000 00:00 0 
+7fbabc5b4000-7fbabc600000 rw-p 00000000 00:00 0 
+7fbabc700000-7fbabc703000 rw-p 00000000 00:00 0 
+7fbabc703000-7fbabc7cf000 rw-p 00000000 00:00 0 
+7fbabc7cf000-7fbabc7d2000 rw-p 00000000 00:00 0 
+7fbabc7d2000-7fbabc7e7000 rw-p 00000000 00:00 0 
+7fbabc7e7000-7fbabc7ea000 rw-p 00000000 00:00 0 
+7fbabc7ea000-7fbabc7f3000 rw-p 00000000 00:00 0 
+7fbabc7f3000-7fbabc7ff000 rw-p 00000000 00:00 0 
+7fbabc7ff000-7fbabc800000 rw-p 00000000 00:00 0 
+7fbabc847000-7fbabc900000 r--p 00000000 08:20 20023                      /usr/share/fonts/truetype/dejavu/DejaVuSans.ttf
+7fbabc900000-7fbabc919000 rw-p 00000000 00:00 0 
+7fbabc919000-7fbabca00000 rw-p 00000000 00:00 0 
+7fbabca02000-7fbabcaaf000 r--p 00000000 08:20 20022                      /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf
+7fbabcaaf000-7fbabcab0000 ---p 00000000 00:00 0 
+7fbabcab0000-7fbabd2b0000 rw-p 00000000 00:00 0 
+7fbabd2b0000-7fbabd2b5000 r--s 00000000 08:20 453587                     /var/cache/fontconfig/047db5a9-cb01-450b-9247-75b1cc7acf6c-le64.cache-7
+7fbabd2b5000-7fbabd2b9000 r--s 00000000 08:20 453585                     /var/cache/fontconfig/92f3f31c-fa3b-445a-ad20-f50959712daf-le64.cache-7
+7fbabd2b9000-7fbabd2ba000 r--s 00000000 08:20 453583                     /var/cache/fontconfig/6e1ba412-3e04-41d3-9a3b-c6c132425284-le64.cache-7
+7fbabd2ba000-7fbabd2c0000 r--s 00000000 08:20 453581                     /var/cache/fontconfig/0861b09f-2533-4f44-b6dd-e829e12fefca-le64.cache-7
+7fbabd2c0000-7fbabd2cb000 r--s 00000000 08:20 9002                       /var/cache/fontconfig/9503e3f8-dfe3-4249-93c7-33949477114f-le64.cache-7
+7fbabd2cb000-7fbabd2cf000 r--s 00000000 08:20 453580                     /var/cache/fontconfig/a6845dd9-3b14-46f4-a966-253b85173fdf-le64.cache-7
+7fbabd2cf000-7fbabd2d0000 r--s 00000000 08:20 453579                     /var/cache/fontconfig/377a4cbe-96c5-4a58-a751-bc2d49a1f8ae-le64.cache-7
+7fbabd2d0000-7fbabd2d6000 r--s 00000000 08:20 453575                     /var/cache/fontconfig/f1d8818c-4a56-4356-90c5-acb0c0074f6c-le64.cache-7
+7fbabd2e9000-7fbabd2ff000 rw-p 00000000 00:00 0 
+7fbabd2ff000-7fbabd303000 ---p 00000000 00:00 0 
+7fbabd303000-7fbabd400000 rw-p 00000000 00:00 0 
+7fbabd400000-7fbabd403000 rw-p 00000000 00:00 0 
+7fbabd403000-7fbabd4f2000 rw-p 00000000 00:00 0 
+7fbabd4f2000-7fbabd500000 rw-p 00000000 00:00 0 
+7fbabd504000-7fbabd508000 rw-p 00000000 00:00 0 
+7fbabd50c000-7fbabd510000 rw-p 00000000 00:00 0 
+7fbabd514000-7fbabd518000 rw-p 00000000 00:00 0 
+7fbabd51c000-7fbabd520000 rw-p 00000000 00:00 0 
+7fbabd524000-7fbabd528000 rw-p 00000000 00:00 0 
+7fbabd52c000-7fbabd530000 rw-p 00000000 00:00 0 
+7fbabd534000-7fbabd538000 rw-p 00000000 00:00 0 
+7fbabd53c000-7fbabd540000 rw-p 00000000 00:00 0 
+7fbabd544000-7fbabd548000 rw-p 00000000 00:00 0 
+7fbabd54c000-7fbabd550000 rw-p 00000000 00:00 0 
+7fbabd554000-7fbabd558000 rw-p 00000000 00:00 0 
+7fbabd55c000-7fbabd560000 rw-p 00000000 00:00 0 
+7fbabd564000-7fbabd568000 rw-p 00000000 00:00 0 
+7fbabd56c000-7fbabd570000 rw-p 00000000 00:00 0 
+7fbabd574000-7fbabd578000 rw-p 00000000 00:00 0 
+7fbabd57c000-7fbabd580000 rw-p 00000000 00:00 0 
+7fbabd584000-7fbabd588000 rw-p 00000000 00:00 0 
+7fbabd58c000-7fbabd590000 rw-p 00000000 00:00 0 
+7fbabd594000-7fbabd598000 rw-p 00000000 00:00 0 
+7fbabd59c000-7fbabd5a0000 rw-p 00000000 00:00 0 
+7fbabd5a3000-7fbabd600000 r--p 00000000 08:20 20027                      /usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf
+7fbabd600000-7fbabd606000 rw-p 00000000 00:00 0 
+7fbabd606000-7fbabd608000 rw-p 00000000 00:00 0 
+7fbabd608000-7fbabd60c000 rw-p 00000000 00:00 0 
+7fbabd60c000-7fbabd60d000 rw-p 00000000 00:00 0 
+7fbabd60d000-7fbabd60e000 rw-p 00000000 00:00 0 
+7fbabd60e000-7fbabd60f000 rw-p 00000000 00:00 0 
+7fbabd60f000-7fbabd610000 rw-p 00000000 00:00 0 
+7fbabd610000-7fbabd611000 rw-p 00000000 00:00 0 
+7fbabd611000-7fbabd638000 rw-p 00000000 00:00 0 
+7fbabd638000-7fbabd639000 rw-p 00000000 00:00 0 
+7fbabd639000-7fbabd65c000 rw-p 00000000 00:00 0 
+7fbabd65c000-7fbabd65d000 rw-p 00000000 00:00 0 
+7fbabd65d000-7fbabd6d8000 rw-p 00000000 00:00 0 
+7fbabd6d8000-7fbabd6d9000 rw-p 00000000 00:00 0 
+7fbabd6d9000-7fbabd6da000 rw-p 00000000 00:00 0 
+7fbabd6da000-7fbabd6db000 rw-p 00000000 00:00 0 
+7fbabd6db000-7fbabd700000 rw-p 00000000 00:00 0 
+7fbabd707000-7fbabd718000 rw-p 00000000 00:00 0 
+7fbabd71a000-7fbabd71e000 rw-p 00000000 00:00 0 
+7fbabd71f000-7fbabd731000 rw-p 00000000 00:00 0 
+7fbabd731000-7fbabd732000 r--s 00000000 08:20 453573                     /var/cache/fontconfig/94657b4a-fc40-4ba3-a3ed-a84eae4459c3-le64.cache-7
+7fbabd732000-7fbabd788000 r--s 00000000 08:20 453572                     /var/cache/fontconfig/bfc65c05-c6a6-4032-98c4-8fd04acc2445-le64.cache-7
+7fbabd788000-7fbabd78b000 r--s 00000000 08:20 453571                     /var/cache/fontconfig/d1f75452-dc49-4d46-8300-67ed017169e8-le64.cache-7
+7fbabd78b000-7fbabd792000 r--s 00000000 08:20 305739                     /var/cache/fontconfig/3bbef99f-bb77-425f-8a11-ad80314f8b70-le64.cache-7
+7fbabd792000-7fbabd79a000 r--s 00000000 08:20 115492                     /var/cache/fontconfig/3b01f8ef-fd81-409c-9ad3-ac3e53a23ad2-le64.cache-7
+7fbabd79a000-7fbabd79d000 r--s 00000000 08:20 453569                     /var/cache/fontconfig/8879d165-6b84-4b11-81c6-f4751c944d62-le64.cache-7
+7fbabd79d000-7fbabd79f000 r--s 00000000 08:20 453567                     /var/cache/fontconfig/13a3c871-c355-4f05-8db2-c7b845ed471c-le64.cache-7
+7fbabd79f000-7fbabd7a3000 r--s 00000000 08:20 453565                     /var/cache/fontconfig/2a704d1e-5614-4788-a1ee-681c59a627c9-le64.cache-7
+7fbabd7a3000-7fbabd7a5000 r--s 00000000 08:20 453563                     /var/cache/fontconfig/276ad25c-b82d-4fc7-a239-a38543281873-le64.cache-7
+7fbabd7a5000-7fbabd7b8000 r--s 00000000 08:20 453561                     /var/cache/fontconfig/f2c6c2d9-dd0e-44e1-8297-b76350db89aa-le64.cache-7
+7fbabd7b8000-7fbabd7b9000 r--s 00000000 08:20 453559                     /var/cache/fontconfig/0f66d953-0073-4667-946b-51cb838a1b3e-le64.cache-7
+7fbabd7b9000-7fbabd7bf000 r--s 00000000 08:20 453557                     /var/cache/fontconfig/a4c14582-45f4-4d6c-8a5d-f6fea80e28bc-le64.cache-7
+7fbabd7bf000-7fbabd7c0000 r--s 00000000 08:20 453556                     /var/cache/fontconfig/8149ceb4-fe79-42ae-9809-d026275c7699-le64.cache-7
+7fbabd7c0000-7fbabd7c2000 r--s 00000000 08:20 453555                     /var/cache/fontconfig/1196d2db-a3a3-4c5c-9feb-bf6d6193e587-le64.cache-7
+7fbabd7c2000-7fbabd7ce000 r--s 00000000 08:20 118475                     /var/cache/fontconfig/4cbdefa6-b2eb-4657-b6ff-9ae135cdb5f1-le64.cache-7
+7fbabd7ce000-7fbabd7d2000 r--s 00000000 08:20 453553                     /var/cache/fontconfig/4ec9878a-6fd7-48b0-af6f-4f282dff38b2-le64.cache-7
+7fbabd7d2000-7fbabd7e3000 r--s 00000000 08:20 433670                     /var/cache/fontconfig/bba5f467-70cc-4dae-b6f5-51b4b43ad1ff-le64.cache-7
+7fbabd7e3000-7fbabd7e8000 r-xp 00000000 08:20 112426                     /home/kevin/.openjfx/cache/17/libjavafx_font_freetype.so
+7fbabd7e8000-7fbabd9e7000 ---p 00005000 08:20 112426                     /home/kevin/.openjfx/cache/17/libjavafx_font_freetype.so
+7fbabd9e7000-7fbabd9e8000 r--p 00004000 08:20 112426                     /home/kevin/.openjfx/cache/17/libjavafx_font_freetype.so
+7fbabd9e8000-7fbabd9e9000 rw-p 00005000 08:20 112426                     /home/kevin/.openjfx/cache/17/libjavafx_font_freetype.so
+7fbabd9e9000-7fbabd9ec000 r-xp 00000000 08:20 112425                     /home/kevin/.openjfx/cache/17/libjavafx_font.so
+7fbabd9ec000-7fbabdbeb000 ---p 00003000 08:20 112425                     /home/kevin/.openjfx/cache/17/libjavafx_font.so
+7fbabdbeb000-7fbabdbec000 r--p 00002000 08:20 112425                     /home/kevin/.openjfx/cache/17/libjavafx_font.so
+7fbabdbec000-7fbabdbed000 rw-p 00003000 08:20 112425                     /home/kevin/.openjfx/cache/17/libjavafx_font.so
+7fbabdbed000-7fbabdbee000 ---p 00000000 00:00 0 
+7fbabdbee000-7fbabdcef000 rw-p 00000000 00:00 0 
+7fbabdcef000-7fbabdcf0000 ---p 00000000 00:00 0 
+7fbabdcf0000-7fbabddf1000 rw-p 00000000 00:00 0 
+7fbabddf1000-7fbabddf2000 ---p 00000000 00:00 0 
+7fbabddf2000-7fbabdef3000 rw-p 00000000 00:00 0 
+7fbabdef3000-7fbabdef4000 ---p 00000000 00:00 0 
+7fbabdef4000-7fbabdff5000 rw-p 00000000 00:00 0 
+7fbabdff5000-7fbabdff6000 ---p 00000000 00:00 0 
+7fbabdff6000-7fbabe0f7000 rw-p 00000000 00:00 0 
+7fbabe0f7000-7fbabe0f8000 ---p 00000000 00:00 0 
+7fbabe0f8000-7fbabe1f9000 rw-p 00000000 00:00 0 
+7fbabe1f9000-7fbabe1fa000 ---p 00000000 00:00 0 
+7fbabe1fa000-7fbabe2fb000 rw-p 00000000 00:00 0 
+7fbabe2fb000-7fbabe2fc000 ---p 00000000 00:00 0 
+7fbabe2fc000-7fbabe3fd000 rw-p 00000000 00:00 0 
+7fbabe3fd000-7fbabe3fe000 ---p 00000000 00:00 0 
+7fbabe3fe000-7fbabebfe000 rw-p 00000000 00:00 0 
+7fbabebfe000-7fbabebff000 ---p 00000000 00:00 0 
+7fbabebff000-7fbabf3ff000 rw-p 00000000 00:00 0 
+7fbabf3ff000-7fbabf400000 ---p 00000000 00:00 0 
+7fbabf400000-7fbabfc00000 rw-p 00000000 00:00 0 
+7fbac0000000-7fbac0021000 rw-p 00000000 00:00 0 
+7fbac0021000-7fbac4000000 ---p 00000000 00:00 0 
+7fbac4000000-7fbac4005000 r--s 00000000 08:20 453213                     /var/cache/fontconfig/f1ef71ba-b111-4616-b5fb-4b92e79d7839-le64.cache-7
+7fbac4005000-7fbac4006000 r--s 00000000 08:20 438154                     /var/cache/fontconfig/f8f3e106-03f1-4a79-b7a3-2a92e9711105-le64.cache-7
+7fbac4006000-7fbac4008000 r--s 00000000 08:20 433712                     /var/cache/fontconfig/a8bd2fa9-5d2f-49de-8c40-f2bd73576dcd-le64.cache-7
+7fbac4008000-7fbac4009000 r--s 00000000 08:20 433707                     /var/cache/fontconfig/f6ff8fa6-e668-4bcb-8223-9d16dd7f862b-le64.cache-7
+7fbac4009000-7fbac400b000 r--s 00000000 08:20 433686                     /var/cache/fontconfig/49bf8c22-87e2-48dd-be42-b26799c0a744-le64.cache-7
+7fbac400b000-7fbac4019000 r--s 00000000 08:20 428997                     /var/cache/fontconfig/99f365ea-5495-448e-b68e-4de5f181ddd1-le64.cache-7
+7fbac4019000-7fbac401c000 r--s 00000000 08:20 428993                     /var/cache/fontconfig/765fd16b-0034-43ca-af30-07d5f2668223-le64.cache-7
+7fbac401c000-7fbac4028000 r--s 00000000 08:20 428727                     /var/cache/fontconfig/21befd6e-9586-41ea-876b-5f4ade3e6150-le64.cache-7
+7fbac4028000-7fbac402a000 r--s 00000000 08:20 428722                     /var/cache/fontconfig/1ed98220-b256-465f-9e7b-28f86364be39-le64.cache-7
+7fbac402a000-7fbac402b000 r--s 00000000 08:20 428677                     /var/cache/fontconfig/5c61a6ea-a3bb-453c-85df-af805c21d0ff-le64.cache-7
+7fbac402b000-7fbac4032000 r--s 00000000 08:20 280397                     /var/cache/fontconfig/130e7d8b-ed02-41e6-b006-7890e351feac-le64.cache-7
+7fbac4032000-7fbac4034000 r--s 00000000 08:20 271990                     /var/cache/fontconfig/d7e10fd1-1600-436c-86e8-ead4a1bbdba3-le64.cache-7
+7fbac4034000-7fbac4047000 r--s 00000000 08:20 266109                     /var/cache/fontconfig/5cb3b3b9-13cb-4879-936e-607f12ee8bb9-le64.cache-7
+7fbac4047000-7fbac4048000 r--s 00000000 08:20 264852                     /var/cache/fontconfig/99798d03-6a35-46a4-acde-5818ee4b78fe-le64.cache-7
+7fbac4048000-7fbac404e000 r--s 00000000 08:20 263935                     /var/cache/fontconfig/bbb4ab9f-2982-4a65-b817-299bd1eb62c1-le64.cache-7
+7fbac404e000-7fbac4051000 r--s 00000000 08:20 260758                     /var/cache/fontconfig/6df79382-29a6-4da4-8168-e5b13b49f41b-le64.cache-7
+7fbac4051000-7fbac4055000 r--s 00000000 08:20 260754                     /var/cache/fontconfig/56cb83c2-a9ae-40b4-adcb-5a7796629d4d-le64.cache-7
+7fbac4055000-7fbac405a000 r--s 00000000 08:20 251548                     /var/cache/fontconfig/04b04e58-ddc2-4b01-9f59-45d0f6bdb5fd-le64.cache-7
+7fbac405a000-7fbac405d000 r--s 00000000 08:20 251375                     /var/cache/fontconfig/43c37b3d-f5f9-4848-8419-a874fcc05bb1-le64.cache-7
+7fbac405d000-7fbac406b000 r--s 00000000 08:20 251240                     /var/cache/fontconfig/ac77ad8f-e00e-4187-97fd-12461c88fa42-le64.cache-7
+7fbac406b000-7fbac406c000 r--s 00000000 08:20 251235                     /var/cache/fontconfig/04b0a932-185c-4029-827f-a372e103d7af-le64.cache-7
+7fbac406c000-7fbac408e000 r--s 00000000 08:20 250346                     /var/cache/fontconfig/5c059bd2-c029-419a-b4b1-e9c98fc2609c-le64.cache-7
+7fbac408e000-7fbac408f000 ---p 00000000 00:00 0 
+7fbac408f000-7fbac4190000 rw-p 00000000 00:00 0 
+7fbac4190000-7fbac4191000 r--p 00000000 08:20 2095                       /home/kevin/.config/dconf/user
+7fbac4191000-7fbac4192000 r--s 00000000 00:25 46                         /mnt/wslg/runtime-dir/dconf/user
+7fbac4192000-7fbac4196000 r--p 00000000 08:20 10974                      /usr/lib/x86_64-linux-gnu/gio/modules/libdconfsettings.so
+7fbac4196000-7fbac419e000 r-xp 00004000 08:20 10974                      /usr/lib/x86_64-linux-gnu/gio/modules/libdconfsettings.so
+7fbac419e000-7fbac41a1000 r--p 0000c000 08:20 10974                      /usr/lib/x86_64-linux-gnu/gio/modules/libdconfsettings.so
+7fbac41a1000-7fbac41a2000 ---p 0000f000 08:20 10974                      /usr/lib/x86_64-linux-gnu/gio/modules/libdconfsettings.so
+7fbac41a2000-7fbac41a3000 r--p 0000f000 08:20 10974                      /usr/lib/x86_64-linux-gnu/gio/modules/libdconfsettings.so
+7fbac41a3000-7fbac41a4000 rw-p 00010000 08:20 10974                      /usr/lib/x86_64-linux-gnu/gio/modules/libdconfsettings.so
+7fbac41a4000-7fbac41bc000 r--p 00000000 08:20 3851                       /usr/share/glib-2.0/schemas/gschemas.compiled
+7fbac4248000-7fbac4249000 rw-s a04ec7000 00:01 8242                      /dev/zero (deleted)
+7fbac4d00000-7fbac4d01000 r--p 00000000 08:20 10059                      /usr/lib/x86_64-linux-gnu/libgthread-2.0.so.0.6400.6
+7fbac4d01000-7fbac4d02000 r-xp 00001000 08:20 10059                      /usr/lib/x86_64-linux-gnu/libgthread-2.0.so.0.6400.6
+7fbac4d02000-7fbac4d03000 r--p 00002000 08:20 10059                      /usr/lib/x86_64-linux-gnu/libgthread-2.0.so.0.6400.6
+7fbac4d03000-7fbac4d04000 r--p 00002000 08:20 10059                      /usr/lib/x86_64-linux-gnu/libgthread-2.0.so.0.6400.6
+7fbac4d04000-7fbac4d05000 rw-p 00003000 08:20 10059                      /usr/lib/x86_64-linux-gnu/libgthread-2.0.so.0.6400.6
+7fbac4d05000-7fbac4d65000 r-xp 00000000 08:20 112424                     /home/kevin/.openjfx/cache/17/libglassgtk3.so
+7fbac4d65000-7fbac4f64000 ---p 00060000 08:20 112424                     /home/kevin/.openjfx/cache/17/libglassgtk3.so
+7fbac4f64000-7fbac4f67000 r--p 0005f000 08:20 112424                     /home/kevin/.openjfx/cache/17/libglassgtk3.so
+7fbac4f67000-7fbac4f69000 rw-p 00062000 08:20 112424                     /home/kevin/.openjfx/cache/17/libglassgtk3.so
+7fbac4f69000-7fbac4f6d000 r--p 00000000 08:20 11250                      /usr/lib/x86_64-linux-gnu/libgpg-error.so.0.28.0
+7fbac4f6d000-7fbac4f80000 r-xp 00004000 08:20 11250                      /usr/lib/x86_64-linux-gnu/libgpg-error.so.0.28.0
+7fbac4f80000-7fbac4f8a000 r--p 00017000 08:20 11250                      /usr/lib/x86_64-linux-gnu/libgpg-error.so.0.28.0
+7fbac4f8a000-7fbac4f8b000 r--p 00020000 08:20 11250                      /usr/lib/x86_64-linux-gnu/libgpg-error.so.0.28.0
+7fbac4f8b000-7fbac4f8c000 rw-p 00021000 08:20 11250                      /usr/lib/x86_64-linux-gnu/libgpg-error.so.0.28.0
+7fbac4f8c000-7fbac4f98000 r--p 00000000 08:20 10725                      /usr/lib/x86_64-linux-gnu/libgcrypt.so.20.2.5
+7fbac4f98000-7fbac5066000 r-xp 0000c000 08:20 10725                      /usr/lib/x86_64-linux-gnu/libgcrypt.so.20.2.5
+7fbac5066000-7fbac50a3000 r--p 000da000 08:20 10725                      /usr/lib/x86_64-linux-gnu/libgcrypt.so.20.2.5
+7fbac50a3000-7fbac50a5000 r--p 00116000 08:20 10725                      /usr/lib/x86_64-linux-gnu/libgcrypt.so.20.2.5
+7fbac50a5000-7fbac50aa000 rw-p 00118000 08:20 10725                      /usr/lib/x86_64-linux-gnu/libgcrypt.so.20.2.5
+7fbac50aa000-7fbac50ac000 r--p 00000000 08:20 11399                      /usr/lib/x86_64-linux-gnu/liblz4.so.1.9.2
+7fbac50ac000-7fbac50c6000 r-xp 00002000 08:20 11399                      /usr/lib/x86_64-linux-gnu/liblz4.so.1.9.2
+7fbac50c6000-7fbac50c9000 r--p 0001c000 08:20 11399                      /usr/lib/x86_64-linux-gnu/liblz4.so.1.9.2
+7fbac50c9000-7fbac50ca000 r--p 0001e000 08:20 11399                      /usr/lib/x86_64-linux-gnu/liblz4.so.1.9.2
+7fbac50ca000-7fbac50cb000 rw-p 0001f000 08:20 11399                      /usr/lib/x86_64-linux-gnu/liblz4.so.1.9.2
+7fbac50cb000-7fbac50ce000 r--p 00000000 08:20 11347                      /usr/lib/x86_64-linux-gnu/liblzma.so.5.2.4
+7fbac50ce000-7fbac50e6000 r-xp 00003000 08:20 11347                      /usr/lib/x86_64-linux-gnu/liblzma.so.5.2.4
+7fbac50e6000-7fbac50f1000 r--p 0001b000 08:20 11347                      /usr/lib/x86_64-linux-gnu/liblzma.so.5.2.4
+7fbac50f1000-7fbac50f2000 ---p 00026000 08:20 11347                      /usr/lib/x86_64-linux-gnu/liblzma.so.5.2.4
+7fbac50f2000-7fbac50f3000 r--p 00026000 08:20 11347                      /usr/lib/x86_64-linux-gnu/liblzma.so.5.2.4
+7fbac50f3000-7fbac50f4000 rw-p 00027000 08:20 11347                      /usr/lib/x86_64-linux-gnu/liblzma.so.5.2.4
+7fbac50f4000-7fbac50f6000 r--p 00000000 08:20 61019                      /usr/lib/x86_64-linux-gnu/libdatrie.so.1.3.5
+7fbac50f6000-7fbac50fa000 r-xp 00002000 08:20 61019                      /usr/lib/x86_64-linux-gnu/libdatrie.so.1.3.5
+7fbac50fa000-7fbac50fc000 r--p 00006000 08:20 61019                      /usr/lib/x86_64-linux-gnu/libdatrie.so.1.3.5
+7fbac50fc000-7fbac50fd000 r--p 00007000 08:20 61019                      /usr/lib/x86_64-linux-gnu/libdatrie.so.1.3.5
+7fbac50fd000-7fbac50fe000 rw-p 00008000 08:20 61019                      /usr/lib/x86_64-linux-gnu/libdatrie.so.1.3.5
+7fbac50fe000-7fbac5100000 r--p 00000000 08:20 13749                      /usr/lib/x86_64-linux-gnu/libpcre2-8.so.0.9.0
+7fbac5100000-7fbac5165000 r-xp 00002000 08:20 13749                      /usr/lib/x86_64-linux-gnu/libpcre2-8.so.0.9.0
+7fbac5165000-7fbac518d000 r--p 00067000 08:20 13749                      /usr/lib/x86_64-linux-gnu/libpcre2-8.so.0.9.0
+7fbac518d000-7fbac518e000 r--p 0008e000 08:20 13749                      /usr/lib/x86_64-linux-gnu/libpcre2-8.so.0.9.0
+7fbac518e000-7fbac518f000 rw-p 0008f000 08:20 13749                      /usr/lib/x86_64-linux-gnu/libpcre2-8.so.0.9.0
+7fbac518f000-7fbac5199000 r--p 00000000 08:20 11744                      /usr/lib/x86_64-linux-gnu/libblkid.so.1.1.0
+7fbac5199000-7fbac51cf000 r-xp 0000a000 08:20 11744                      /usr/lib/x86_64-linux-gnu/libblkid.so.1.1.0
+7fbac51cf000-7fbac51df000 r--p 00040000 08:20 11744                      /usr/lib/x86_64-linux-gnu/libblkid.so.1.1.0
+7fbac51df000-7fbac51e0000 ---p 00050000 08:20 11744                      /usr/lib/x86_64-linux-gnu/libblkid.so.1.1.0
+7fbac51e0000-7fbac51e5000 r--p 00050000 08:20 11744                      /usr/lib/x86_64-linux-gnu/libblkid.so.1.1.0
+7fbac51e5000-7fbac51e6000 rw-p 00055000 08:20 11744                      /usr/lib/x86_64-linux-gnu/libblkid.so.1.1.0
+7fbac51e6000-7fbac51f6000 r--p 00000000 08:20 93602                      /usr/lib/x86_64-linux-gnu/libsystemd.so.0.28.0
+7fbac51f6000-7fbac526b000 r-xp 00010000 08:20 93602                      /usr/lib/x86_64-linux-gnu/libsystemd.so.0.28.0
+7fbac526b000-7fbac5290000 r--p 00085000 08:20 93602                      /usr/lib/x86_64-linux-gnu/libsystemd.so.0.28.0
+7fbac5290000-7fbac5293000 r--p 000a9000 08:20 93602                      /usr/lib/x86_64-linux-gnu/libsystemd.so.0.28.0
+7fbac5293000-7fbac5294000 rw-p 000ac000 08:20 93602                      /usr/lib/x86_64-linux-gnu/libsystemd.so.0.28.0
+7fbac5294000-7fbac5295000 rw-p 00000000 00:00 0 
+7fbac5295000-7fbac5297000 r--p 00000000 08:20 10518                      /usr/lib/x86_64-linux-gnu/libuuid.so.1.3.0
+7fbac5297000-7fbac529b000 r-xp 00002000 08:20 10518                      /usr/lib/x86_64-linux-gnu/libuuid.so.1.3.0
+7fbac529b000-7fbac529c000 r--p 00006000 08:20 10518                      /usr/lib/x86_64-linux-gnu/libuuid.so.1.3.0
+7fbac529c000-7fbac529d000 r--p 00006000 08:20 10518                      /usr/lib/x86_64-linux-gnu/libuuid.so.1.3.0
+7fbac529d000-7fbac529e000 rw-p 00007000 08:20 10518                      /usr/lib/x86_64-linux-gnu/libuuid.so.1.3.0
+7fbac529e000-7fbac52a0000 r--p 00000000 08:20 61034                      /usr/lib/x86_64-linux-gnu/libthai.so.0.3.1
+7fbac52a0000-7fbac52a4000 r-xp 00002000 08:20 61034                      /usr/lib/x86_64-linux-gnu/libthai.so.0.3.1
+7fbac52a4000-7fbac52a7000 r--p 00006000 08:20 61034                      /usr/lib/x86_64-linux-gnu/libthai.so.0.3.1
+7fbac52a7000-7fbac52a8000 r--p 00008000 08:20 61034                      /usr/lib/x86_64-linux-gnu/libthai.so.0.3.1
+7fbac52a8000-7fbac52a9000 rw-p 00009000 08:20 61034                      /usr/lib/x86_64-linux-gnu/libthai.so.0.3.1
+7fbac52a9000-7fbac52ad000 r--p 00000000 08:20 42297                      /usr/lib/x86_64-linux-gnu/libresolv-2.31.so
+7fbac52ad000-7fbac52bd000 r-xp 00004000 08:20 42297                      /usr/lib/x86_64-linux-gnu/libresolv-2.31.so
+7fbac52bd000-7fbac52c1000 r--p 00014000 08:20 42297                      /usr/lib/x86_64-linux-gnu/libresolv-2.31.so
+7fbac52c1000-7fbac52c2000 r--p 00017000 08:20 42297                      /usr/lib/x86_64-linux-gnu/libresolv-2.31.so
+7fbac52c2000-7fbac52c3000 rw-p 00018000 08:20 42297                      /usr/lib/x86_64-linux-gnu/libresolv-2.31.so
+7fbac52c3000-7fbac52c5000 rw-p 00000000 00:00 0 
+7fbac52c5000-7fbac52cb000 r--p 00000000 08:20 11496                      /usr/lib/x86_64-linux-gnu/libselinux.so.1
+7fbac52cb000-7fbac52e4000 r-xp 00006000 08:20 11496                      /usr/lib/x86_64-linux-gnu/libselinux.so.1
+7fbac52e4000-7fbac52eb000 r--p 0001f000 08:20 11496                      /usr/lib/x86_64-linux-gnu/libselinux.so.1
+7fbac52eb000-7fbac52ec000 ---p 00026000 08:20 11496                      /usr/lib/x86_64-linux-gnu/libselinux.so.1
+7fbac52ec000-7fbac52ed000 r--p 00026000 08:20 11496                      /usr/lib/x86_64-linux-gnu/libselinux.so.1
+7fbac52ed000-7fbac52ee000 rw-p 00027000 08:20 11496                      /usr/lib/x86_64-linux-gnu/libselinux.so.1
+7fbac52ee000-7fbac52f0000 rw-p 00000000 00:00 0 
+7fbac52f0000-7fbac52fb000 r--p 00000000 08:20 11755                      /usr/lib/x86_64-linux-gnu/libmount.so.1.1.0
+7fbac52fb000-7fbac5339000 r-xp 0000b000 08:20 11755                      /usr/lib/x86_64-linux-gnu/libmount.so.1.1.0
+7fbac5339000-7fbac534c000 r--p 00049000 08:20 11755                      /usr/lib/x86_64-linux-gnu/libmount.so.1.1.0
+7fbac534c000-7fbac534f000 r--p 0005b000 08:20 11755                      /usr/lib/x86_64-linux-gnu/libmount.so.1.1.0
+7fbac534f000-7fbac5350000 rw-p 0005e000 08:20 11755                      /usr/lib/x86_64-linux-gnu/libmount.so.1.1.0
+7fbac5350000-7fbac535f000 r--p 00000000 08:20 74895                      /usr/lib/x86_64-linux-gnu/libatspi.so.0.0.1
+7fbac535f000-7fbac5375000 r-xp 0000f000 08:20 74895                      /usr/lib/x86_64-linux-gnu/libatspi.so.0.0.1
+7fbac5375000-7fbac5382000 r--p 00025000 08:20 74895                      /usr/lib/x86_64-linux-gnu/libatspi.so.0.0.1
+7fbac5382000-7fbac5383000 ---p 00032000 08:20 74895                      /usr/lib/x86_64-linux-gnu/libatspi.so.0.0.1
+7fbac5383000-7fbac5386000 r--p 00032000 08:20 74895                      /usr/lib/x86_64-linux-gnu/libatspi.so.0.0.1
+7fbac5386000-7fbac5387000 rw-p 00035000 08:20 74895                      /usr/lib/x86_64-linux-gnu/libatspi.so.0.0.1
+7fbac5387000-7fbac5392000 r--p 00000000 08:20 13597                      /usr/lib/x86_64-linux-gnu/libdbus-1.so.3.19.11
+7fbac5392000-7fbac53c0000 r-xp 0000b000 08:20 13597                      /usr/lib/x86_64-linux-gnu/libdbus-1.so.3.19.11
+7fbac53c0000-7fbac53d5000 r--p 00039000 08:20 13597                      /usr/lib/x86_64-linux-gnu/libdbus-1.so.3.19.11
+7fbac53d5000-7fbac53d6000 ---p 0004e000 08:20 13597                      /usr/lib/x86_64-linux-gnu/libdbus-1.so.3.19.11
+7fbac53d6000-7fbac53d7000 r--p 0004e000 08:20 13597                      /usr/lib/x86_64-linux-gnu/libdbus-1.so.3.19.11
+7fbac53d7000-7fbac53d8000 rw-p 0004f000 08:20 13597                      /usr/lib/x86_64-linux-gnu/libdbus-1.so.3.19.11
+7fbac53d8000-7fbac53dd000 r--p 00000000 08:20 60931                      /usr/lib/x86_64-linux-gnu/libxcb-render.so.0.0.0
+7fbac53dd000-7fbac53e2000 r-xp 00005000 08:20 60931                      /usr/lib/x86_64-linux-gnu/libxcb-render.so.0.0.0
+7fbac53e2000-7fbac53e4000 r--p 0000a000 08:20 60931                      /usr/lib/x86_64-linux-gnu/libxcb-render.so.0.0.0
+7fbac53e4000-7fbac53e5000 ---p 0000c000 08:20 60931                      /usr/lib/x86_64-linux-gnu/libxcb-render.so.0.0.0
+7fbac53e5000-7fbac53e6000 r--p 0000c000 08:20 60931                      /usr/lib/x86_64-linux-gnu/libxcb-render.so.0.0.0
+7fbac53e6000-7fbac53e7000 rw-p 0000d000 08:20 60931                      /usr/lib/x86_64-linux-gnu/libxcb-render.so.0.0.0
+7fbac53e7000-7fbac53f1000 r--p 00000000 08:20 36601                      /usr/lib/x86_64-linux-gnu/libpixman-1.so.0.38.4
+7fbac53f1000-7fbac5475000 r-xp 0000a000 08:20 36601                      /usr/lib/x86_64-linux-gnu/libpixman-1.so.0.38.4
+7fbac5475000-7fbac5485000 r--p 0008e000 08:20 36601                      /usr/lib/x86_64-linux-gnu/libpixman-1.so.0.38.4
+7fbac5485000-7fbac548d000 r--p 0009d000 08:20 36601                      /usr/lib/x86_64-linux-gnu/libpixman-1.so.0.38.4
+7fbac548d000-7fbac548e000 rw-p 000a5000 08:20 36601                      /usr/lib/x86_64-linux-gnu/libpixman-1.so.0.38.4
+7fbac548e000-7fbac5493000 r--p 00000000 08:20 7615                       /usr/lib/x86_64-linux-gnu/libwayland-client.so.0.3.0
+7fbac5493000-7fbac5499000 r-xp 00005000 08:20 7615                       /usr/lib/x86_64-linux-gnu/libwayland-client.so.0.3.0
+7fbac5499000-7fbac549c000 r--p 0000b000 08:20 7615                       /usr/lib/x86_64-linux-gnu/libwayland-client.so.0.3.0
+7fbac549c000-7fbac549e000 r--p 0000d000 08:20 7615                       /usr/lib/x86_64-linux-gnu/libwayland-client.so.0.3.0
+7fbac549e000-7fbac549f000 rw-p 0000f000 08:20 7615                       /usr/lib/x86_64-linux-gnu/libwayland-client.so.0.3.0
+7fbac549f000-7fbac54a0000 r--p 00000000 08:20 76573                      /usr/lib/x86_64-linux-gnu/libwayland-egl.so.1.0.0
+7fbac54a0000-7fbac54a1000 r-xp 00001000 08:20 76573                      /usr/lib/x86_64-linux-gnu/libwayland-egl.so.1.0.0
+7fbac54a1000-7fbac54a2000 r--p 00002000 08:20 76573                      /usr/lib/x86_64-linux-gnu/libwayland-egl.so.1.0.0
+7fbac54a2000-7fbac54a3000 r--p 00002000 08:20 76573                      /usr/lib/x86_64-linux-gnu/libwayland-egl.so.1.0.0
+7fbac54a3000-7fbac54a4000 rw-p 00003000 08:20 76573                      /usr/lib/x86_64-linux-gnu/libwayland-egl.so.1.0.0
+7fbac54a4000-7fbac54a6000 r--p 00000000 08:20 76560                      /usr/lib/x86_64-linux-gnu/libwayland-cursor.so.0.0.0
+7fbac54a6000-7fbac54a9000 r-xp 00002000 08:20 76560                      /usr/lib/x86_64-linux-gnu/libwayland-cursor.so.0.0.0
+7fbac54a9000-7fbac54aa000 r--p 00005000 08:20 76560                      /usr/lib/x86_64-linux-gnu/libwayland-cursor.so.0.0.0
+7fbac54aa000-7fbac54ab000 r--p 00005000 08:20 76560                      /usr/lib/x86_64-linux-gnu/libwayland-cursor.so.0.0.0
+7fbac54ab000-7fbac54af000 rw-p 00006000 08:20 76560                      /usr/lib/x86_64-linux-gnu/libwayland-cursor.so.0.0.0
+7fbac54af000-7fbac54b3000 r--p 00000000 08:20 76598                      /usr/lib/x86_64-linux-gnu/libxkbcommon.so.0.0.0
+7fbac54b3000-7fbac54cf000 r-xp 00004000 08:20 76598                      /usr/lib/x86_64-linux-gnu/libxkbcommon.so.0.0.0
+7fbac54cf000-7fbac54ee000 r--p 00020000 08:20 76598                      /usr/lib/x86_64-linux-gnu/libxkbcommon.so.0.0.0
+7fbac54ee000-7fbac54f0000 r--p 0003e000 08:20 76598                      /usr/lib/x86_64-linux-gnu/libxkbcommon.so.0.0.0
+7fbac54f0000-7fbac54f1000 rw-p 00040000 08:20 76598                      /usr/lib/x86_64-linux-gnu/libxkbcommon.so.0.0.0
+7fbac54f1000-7fbac54f3000 r--p 00000000 08:20 11055                      /usr/lib/x86_64-linux-gnu/libXrandr.so.2.2.0
+7fbac54f3000-7fbac54fa000 r-xp 00002000 08:20 11055                      /usr/lib/x86_64-linux-gnu/libXrandr.so.2.2.0
+7fbac54fa000-7fbac54fc000 r--p 00009000 08:20 11055                      /usr/lib/x86_64-linux-gnu/libXrandr.so.2.2.0
+7fbac54fc000-7fbac54fd000 r--p 0000a000 08:20 11055                      /usr/lib/x86_64-linux-gnu/libXrandr.so.2.2.0
+7fbac54fd000-7fbac54fe000 rw-p 0000b000 08:20 11055                      /usr/lib/x86_64-linux-gnu/libXrandr.so.2.2.0
+7fbac54fe000-7fbac5505000 r--p 00000000 08:20 11207                      /usr/lib/x86_64-linux-gnu/libfontconfig.so.1.12.0
+7fbac5505000-7fbac552a000 r-xp 00007000 08:20 11207                      /usr/lib/x86_64-linux-gnu/libfontconfig.so.1.12.0
+7fbac552a000-7fbac5542000 r--p 0002c000 08:20 11207                      /usr/lib/x86_64-linux-gnu/libfontconfig.so.1.12.0
+7fbac5542000-7fbac5544000 r--p 00043000 08:20 11207                      /usr/lib/x86_64-linux-gnu/libfontconfig.so.1.12.0
+7fbac5544000-7fbac5545000 rw-p 00045000 08:20 11207                      /usr/lib/x86_64-linux-gnu/libfontconfig.so.1.12.0
+7fbac5545000-7fbac5553000 r--p 00000000 08:20 10058                      /usr/lib/x86_64-linux-gnu/libgobject-2.0.so.0.6400.6
+7fbac5553000-7fbac5589000 r-xp 0000e000 08:20 10058                      /usr/lib/x86_64-linux-gnu/libgobject-2.0.so.0.6400.6
+7fbac5589000-7fbac55a1000 r--p 00044000 08:20 10058                      /usr/lib/x86_64-linux-gnu/libgobject-2.0.so.0.6400.6
+7fbac55a1000-7fbac55a4000 r--p 0005b000 08:20 10058                      /usr/lib/x86_64-linux-gnu/libgobject-2.0.so.0.6400.6
+7fbac55a4000-7fbac55a5000 rw-p 0005e000 08:20 10058                      /usr/lib/x86_64-linux-gnu/libgobject-2.0.so.0.6400.6
+7fbac55a5000-7fbac55b4000 r--p 00000000 08:20 61047                      /usr/lib/x86_64-linux-gnu/libpango-1.0.so.0.4400.7
+7fbac55b4000-7fbac55d9000 r-xp 0000f000 08:20 61047                      /usr/lib/x86_64-linux-gnu/libpango-1.0.so.0.4400.7
+7fbac55d9000-7fbac55f0000 r--p 00034000 08:20 61047                      /usr/lib/x86_64-linux-gnu/libpango-1.0.so.0.4400.7
+7fbac55f0000-7fbac55f3000 r--p 0004a000 08:20 61047                      /usr/lib/x86_64-linux-gnu/libpango-1.0.so.0.4400.7
+7fbac55f3000-7fbac55f4000 rw-p 0004d000 08:20 61047                      /usr/lib/x86_64-linux-gnu/libpango-1.0.so.0.4400.7
+7fbac55f4000-7fbac55fb000 r--p 00000000 08:20 61063                      /usr/lib/x86_64-linux-gnu/libpangoft2-1.0.so.0.4400.7
+7fbac55fb000-7fbac5606000 r-xp 00007000 08:20 61063                      /usr/lib/x86_64-linux-gnu/libpangoft2-1.0.so.0.4400.7
+7fbac5606000-7fbac560a000 r--p 00012000 08:20 61063                      /usr/lib/x86_64-linux-gnu/libpangoft2-1.0.so.0.4400.7
+7fbac560a000-7fbac560b000 ---p 00016000 08:20 61063                      /usr/lib/x86_64-linux-gnu/libpangoft2-1.0.so.0.4400.7
+7fbac560b000-7fbac560c000 r--p 00016000 08:20 61063                      /usr/lib/x86_64-linux-gnu/libpangoft2-1.0.so.0.4400.7
+7fbac560c000-7fbac560d000 rw-p 00017000 08:20 61063                      /usr/lib/x86_64-linux-gnu/libpangoft2-1.0.so.0.4400.7
+7fbac560d000-7fbac5645000 r--p 00000000 08:20 10051                      /usr/lib/x86_64-linux-gnu/libgio-2.0.so.0.6400.6
+7fbac5645000-7fbac5758000 r-xp 00038000 08:20 10051                      /usr/lib/x86_64-linux-gnu/libgio-2.0.so.0.6400.6
+7fbac5758000-7fbac57e2000 r--p 0014b000 08:20 10051                      /usr/lib/x86_64-linux-gnu/libgio-2.0.so.0.6400.6
+7fbac57e2000-7fbac57eb000 r--p 001d4000 08:20 10051                      /usr/lib/x86_64-linux-gnu/libgio-2.0.so.0.6400.6
+7fbac57eb000-7fbac57ec000 rw-p 001dd000 08:20 10051                      /usr/lib/x86_64-linux-gnu/libgio-2.0.so.0.6400.6
+7fbac57ec000-7fbac57ee000 rw-p 00000000 00:00 0 
+7fbac57ee000-7fbac57f0000 r--p 00000000 08:20 17702                      /usr/lib/x86_64-linux-gnu/libfribidi.so.0.4.0
+7fbac57f0000-7fbac57f4000 r-xp 00002000 08:20 17702                      /usr/lib/x86_64-linux-gnu/libfribidi.so.0.4.0
+7fbac57f4000-7fbac5809000 r--p 00006000 08:20 17702                      /usr/lib/x86_64-linux-gnu/libfribidi.so.0.4.0
+7fbac5809000-7fbac580a000 r--p 0001a000 08:20 17702                      /usr/lib/x86_64-linux-gnu/libfribidi.so.0.4.0
+7fbac580a000-7fbac580b000 rw-p 0001b000 08:20 17702                      /usr/lib/x86_64-linux-gnu/libfribidi.so.0.4.0
+7fbac580b000-7fbac586b000 r--p 00000000 08:20 76520                      /usr/lib/x86_64-linux-gnu/libepoxy.so.0.0.0
+7fbac586b000-7fbac58d1000 r-xp 00060000 08:20 76520                      /usr/lib/x86_64-linux-gnu/libepoxy.so.0.0.0
+7fbac58d1000-7fbac592e000 r--p 000c6000 08:20 76520                      /usr/lib/x86_64-linux-gnu/libepoxy.so.0.0.0
+7fbac592e000-7fbac592f000 ---p 00123000 08:20 76520                      /usr/lib/x86_64-linux-gnu/libepoxy.so.0.0.0
+7fbac592f000-7fbac5937000 r--p 00123000 08:20 76520                      /usr/lib/x86_64-linux-gnu/libepoxy.so.0.0.0
+7fbac5937000-7fbac593e000 rw-p 0012b000 08:20 76520                      /usr/lib/x86_64-linux-gnu/libepoxy.so.0.0.0
+7fbac593e000-7fbac594a000 r--p 00000000 08:20 76492                      /usr/lib/x86_64-linux-gnu/libatk-bridge-2.0.so.0.0.0
+7fbac594a000-7fbac5963000 r-xp 0000c000 08:20 76492                      /usr/lib/x86_64-linux-gnu/libatk-bridge-2.0.so.0.0.0
+7fbac5963000-7fbac5971000 r--p 00025000 08:20 76492                      /usr/lib/x86_64-linux-gnu/libatk-bridge-2.0.so.0.0.0
+7fbac5971000-7fbac5972000 ---p 00033000 08:20 76492                      /usr/lib/x86_64-linux-gnu/libatk-bridge-2.0.so.0.0.0
+7fbac5972000-7fbac5973000 r--p 00033000 08:20 76492                      /usr/lib/x86_64-linux-gnu/libatk-bridge-2.0.so.0.0.0
+7fbac5973000-7fbac5974000 rw-p 00034000 08:20 76492                      /usr/lib/x86_64-linux-gnu/libatk-bridge-2.0.so.0.0.0
+7fbac5974000-7fbac5975000 rw-p 00000000 00:00 0 
+7fbac5975000-7fbac5980000 r--p 00000000 08:20 76479                      /usr/lib/x86_64-linux-gnu/libatk-1.0.so.0.23510.1
+7fbac5980000-7fbac598f000 r-xp 0000b000 08:20 76479                      /usr/lib/x86_64-linux-gnu/libatk-1.0.so.0.23510.1
+7fbac598f000-7fbac599b000 r--p 0001a000 08:20 76479                      /usr/lib/x86_64-linux-gnu/libatk-1.0.so.0.23510.1
+7fbac599b000-7fbac599e000 r--p 00025000 08:20 76479                      /usr/lib/x86_64-linux-gnu/libatk-1.0.so.0.23510.1
+7fbac599e000-7fbac599f000 rw-p 00028000 08:20 76479                      /usr/lib/x86_64-linux-gnu/libatk-1.0.so.0.23510.1
+7fbac599f000-7fbac59a5000 r--p 00000000 08:20 60885                      /usr/lib/x86_64-linux-gnu/libgdk_pixbuf-2.0.so.0.4000.0
+7fbac59a5000-7fbac59bc000 r-xp 00006000 08:20 60885                      /usr/lib/x86_64-linux-gnu/libgdk_pixbuf-2.0.so.0.4000.0
+7fbac59bc000-7fbac59c5000 r--p 0001d000 08:20 60885                      /usr/lib/x86_64-linux-gnu/libgdk_pixbuf-2.0.so.0.4000.0
+7fbac59c5000-7fbac59c6000 r--p 00025000 08:20 60885                      /usr/lib/x86_64-linux-gnu/libgdk_pixbuf-2.0.so.0.4000.0
+7fbac59c6000-7fbac59c7000 rw-p 00026000 08:20 60885                      /usr/lib/x86_64-linux-gnu/libgdk_pixbuf-2.0.so.0.4000.0
+7fbac59c7000-7fbac59d9000 r--p 00000000 08:20 60944                      /usr/lib/x86_64-linux-gnu/libcairo.so.2.11600.0
+7fbac59d9000-7fbac5aa8000 r-xp 00012000 08:20 60944                      /usr/lib/x86_64-linux-gnu/libcairo.so.2.11600.0
+7fbac5aa8000-7fbac5ae4000 r--p 000e1000 08:20 60944                      /usr/lib/x86_64-linux-gnu/libcairo.so.2.11600.0
+7fbac5ae4000-7fbac5ae8000 r--p 0011c000 08:20 60944                      /usr/lib/x86_64-linux-gnu/libcairo.so.2.11600.0
+7fbac5ae8000-7fbac5ae9000 rw-p 00120000 08:20 60944                      /usr/lib/x86_64-linux-gnu/libcairo.so.2.11600.0
+7fbac5ae9000-7fbac5aea000 rw-p 00000000 00:00 0 
+7fbac5aea000-7fbac5b14000 r--p 00000000 08:20 76663                      /usr/lib/x86_64-linux-gnu/libgdk-3.so.0.2404.16
+7fbac5b14000-7fbac5b95000 r-xp 0002a000 08:20 76663                      /usr/lib/x86_64-linux-gnu/libgdk-3.so.0.2404.16
+7fbac5b95000-7fbac5be4000 r--p 000ab000 08:20 76663                      /usr/lib/x86_64-linux-gnu/libgdk-3.so.0.2404.16
+7fbac5be4000-7fbac5bed000 r--p 000f9000 08:20 76663                      /usr/lib/x86_64-linux-gnu/libgdk-3.so.0.2404.16
+7fbac5bed000-7fbac5bef000 rw-p 00102000 08:20 76663                      /usr/lib/x86_64-linux-gnu/libgdk-3.so.0.2404.16
+7fbac5bef000-7fbac5c74000 r--p 00000000 08:20 76666                      /usr/lib/x86_64-linux-gnu/libgtk-3.so.0.2404.16
+7fbac5c74000-7fbac5fe3000 r-xp 00085000 08:20 76666                      /usr/lib/x86_64-linux-gnu/libgtk-3.so.0.2404.16
+7fbac5fe3000-7fbac6387000 r--p 003f4000 08:20 76666                      /usr/lib/x86_64-linux-gnu/libgtk-3.so.0.2404.16
+7fbac6387000-7fbac6398000 r--p 00797000 08:20 76666                      /usr/lib/x86_64-linux-gnu/libgtk-3.so.0.2404.16
+7fbac6398000-7fbac639a000 rw-p 007a8000 08:20 76666                      /usr/lib/x86_64-linux-gnu/libgtk-3.so.0.2404.16
+7fbac639a000-7fbac63a0000 rw-p 00000000 00:00 0 
+7fbac63a0000-7fbac63a1000 r-xp 00000000 08:20 112423                     /home/kevin/.openjfx/cache/17/libglass.so
+7fbac63a1000-7fbac65a1000 ---p 00001000 08:20 112423                     /home/kevin/.openjfx/cache/17/libglass.so
+7fbac65a1000-7fbac65a2000 r--p 00001000 08:20 112423                     /home/kevin/.openjfx/cache/17/libglass.so
+7fbac65a2000-7fbac65a3000 rw-p 00002000 08:20 112423                     /home/kevin/.openjfx/cache/17/libglass.so
+7fbac65a3000-7fbac65b1000 r-xp 00000000 08:20 112422                     /home/kevin/.openjfx/cache/17/libprism_sw.so
+7fbac65b1000-7fbac67b1000 ---p 0000e000 08:20 112422                     /home/kevin/.openjfx/cache/17/libprism_sw.so
+7fbac67b1000-7fbac67b2000 r--p 0000e000 08:20 112422                     /home/kevin/.openjfx/cache/17/libprism_sw.so
+7fbac67b2000-7fbac67b3000 rw-p 0000f000 08:20 112422                     /home/kevin/.openjfx/cache/17/libprism_sw.so
+7fbac68b3000-7fbac68b4000 rw-s 00000000 00:01 2                          /SYSV00000000 (deleted)
+7fbac68b4000-7fbac68b5000 rwxp 00000000 00:00 0 
+7fbac68b7000-7fbac68b8000 r--p 00000000 08:20 11035                      /usr/lib/x86_64-linux-gnu/libXdamage.so.1.1.0
+7fbac68b8000-7fbac68b9000 r-xp 00001000 08:20 11035                      /usr/lib/x86_64-linux-gnu/libXdamage.so.1.1.0
+7fbac68b9000-7fbac68ba000 r--p 00002000 08:20 11035                      /usr/lib/x86_64-linux-gnu/libXdamage.so.1.1.0
+7fbac68ba000-7fbac68bb000 r--p 00002000 08:20 11035                      /usr/lib/x86_64-linux-gnu/libXdamage.so.1.1.0
+7fbac68bb000-7fbac68bc000 rw-p 00003000 08:20 11035                      /usr/lib/x86_64-linux-gnu/libXdamage.so.1.1.0
+7fbac68bc000-7fbac68bd000 r--p 00000000 08:20 11033                      /usr/lib/x86_64-linux-gnu/libXcomposite.so.1.0.0
+7fbac68bd000-7fbac68be000 r-xp 00001000 08:20 11033                      /usr/lib/x86_64-linux-gnu/libXcomposite.so.1.0.0
+7fbac68be000-7fbac68bf000 r--p 00002000 08:20 11033                      /usr/lib/x86_64-linux-gnu/libXcomposite.so.1.0.0
+7fbac68bf000-7fbac68c0000 r--p 00002000 08:20 11033                      /usr/lib/x86_64-linux-gnu/libXcomposite.so.1.0.0
+7fbac68c0000-7fbac68c1000 rw-p 00003000 08:20 11033                      /usr/lib/x86_64-linux-gnu/libXcomposite.so.1.0.0
+7fbac68c1000-7fbac68c5000 r--p 00000000 08:20 60960                      /usr/lib/x86_64-linux-gnu/libcairo-gobject.so.2.11600.0
+7fbac68c5000-7fbac68c7000 r-xp 00004000 08:20 60960                      /usr/lib/x86_64-linux-gnu/libcairo-gobject.so.2.11600.0
+7fbac68c7000-7fbac68c9000 r--p 00006000 08:20 60960                      /usr/lib/x86_64-linux-gnu/libcairo-gobject.so.2.11600.0
+7fbac68c9000-7fbac68ca000 ---p 00008000 08:20 60960                      /usr/lib/x86_64-linux-gnu/libcairo-gobject.so.2.11600.0
+7fbac68ca000-7fbac68cc000 r--p 00008000 08:20 60960                      /usr/lib/x86_64-linux-gnu/libcairo-gobject.so.2.11600.0
+7fbac68cc000-7fbac68cd000 rw-p 0000a000 08:20 60960                      /usr/lib/x86_64-linux-gnu/libcairo-gobject.so.2.11600.0
+7fbac68cd000-7fbac68d2000 r--p 00000000 08:20 61076                      /usr/lib/x86_64-linux-gnu/libpangocairo-1.0.so.0.4400.7
+7fbac68d2000-7fbac68da000 r-xp 00005000 08:20 61076                      /usr/lib/x86_64-linux-gnu/libpangocairo-1.0.so.0.4400.7
+7fbac68da000-7fbac68dd000 r--p 0000d000 08:20 61076                      /usr/lib/x86_64-linux-gnu/libpangocairo-1.0.so.0.4400.7
+7fbac68dd000-7fbac68de000 r--p 0000f000 08:20 61076                      /usr/lib/x86_64-linux-gnu/libpangocairo-1.0.so.0.4400.7
+7fbac68de000-7fbac68df000 rw-p 00010000 08:20 61076                      /usr/lib/x86_64-linux-gnu/libpangocairo-1.0.so.0.4400.7
+7fbac68df000-7fbac68e0000 r--p 00000000 08:20 10057                      /usr/lib/x86_64-linux-gnu/libgmodule-2.0.so.0.6400.6
+7fbac68e0000-7fbac68e2000 r-xp 00001000 08:20 10057                      /usr/lib/x86_64-linux-gnu/libgmodule-2.0.so.0.6400.6
+7fbac68e2000-7fbac68e3000 r--p 00003000 08:20 10057                      /usr/lib/x86_64-linux-gnu/libgmodule-2.0.so.0.6400.6
+7fbac68e3000-7fbac68e4000 r--p 00003000 08:20 10057                      /usr/lib/x86_64-linux-gnu/libgmodule-2.0.so.0.6400.6
+7fbac68e4000-7fbac68e5000 rw-p 00004000 08:20 10057                      /usr/lib/x86_64-linux-gnu/libgmodule-2.0.so.0.6400.6
+7fbac77ff000-7fbac7800000 ---p 00000000 00:00 0 
+7fbac7800000-7fbac8000000 rw-p 00000000 00:00 0 
+7fbac8000000-7fbac802a000 rw-p 00000000 00:00 0 
+7fbac802a000-7fbacc000000 ---p 00000000 00:00 0 
+7fbacc090000-7fbacc091000 ---p 00000000 00:00 0 
+7fbacc091000-7fbacc891000 rw-p 00000000 00:00 0 
+7fbacc891000-7fbacc892000 ---p 00000000 00:00 0 
+7fbacc892000-7fbacd092000 rw-p 00000000 00:00 0 
+7fbacd092000-7fbacd093000 ---p 00000000 00:00 0 
+7fbacd093000-7fbacd893000 rw-p 00000000 00:00 0 
+7fbacd893000-7fbacec82000 r--p 00000000 00:1c 3377699720975221           /usr/lib/wsl/drivers/nvlti.inf_amd64_a3be7e3b09033125/libnvwgf2umx.so
+7fbacec82000-7fbad08c6000 r-xp 013ef000 00:1c 3377699720975221           /usr/lib/wsl/drivers/nvlti.inf_amd64_a3be7e3b09033125/libnvwgf2umx.so
+7fbad08c6000-7fbad09d0000 r--p 03033000 00:1c 3377699720975221           /usr/lib/wsl/drivers/nvlti.inf_amd64_a3be7e3b09033125/libnvwgf2umx.so
+7fbad09d0000-7fbad27f9000 rw-p 0313d000 00:1c 3377699720975221           /usr/lib/wsl/drivers/nvlti.inf_amd64_a3be7e3b09033125/libnvwgf2umx.so
+7fbad27f9000-7fbad284a000 rw-p 00000000 00:00 0 
+7fbad284a000-7fbad7a6b000 r-xp 00000000 08:20 7181                       /usr/lib/x86_64-linux-gnu/libLLVM-12.so.1
+7fbad7a6b000-7fbad7f84000 r--p 05220000 08:20 7181                       /usr/lib/x86_64-linux-gnu/libLLVM-12.so.1
+7fbad7f84000-7fbad7f8b000 rw-p 05739000 08:20 7181                       /usr/lib/x86_64-linux-gnu/libLLVM-12.so.1
+7fbad7f8b000-7fbad8000000 rw-p 00000000 00:00 0 
+7fbad8000000-7fbad823b000 rw-p 00000000 00:00 0 
+7fbad823b000-7fbadc000000 ---p 00000000 00:00 0 
+7fbadc000000-7fbadf960000 rw-p 00000000 00:00 0 
+7fbadf960000-7fbae0000000 ---p 00000000 00:00 0 
+7fbae0000000-7fbae0021000 rw-p 00000000 00:00 0 
+7fbae0021000-7fbae4000000 ---p 00000000 00:00 0 
+7fbae4000000-7fbae4021000 rw-p 00000000 00:00 0 
+7fbae4021000-7fbae8000000 ---p 00000000 00:00 0 
+7fbae8000000-7fbae8021000 rw-p 00000000 00:00 0 
+7fbae8021000-7fbaec000000 ---p 00000000 00:00 0 
+7fbaec000000-7fbaec021000 rw-p 00000000 00:00 0 
+7fbaec021000-7fbaf0000000 ---p 00000000 00:00 0 
+7fbaf0000000-7fbaf0021000 rw-p 00000000 00:00 0 
+7fbaf0021000-7fbaf4000000 ---p 00000000 00:00 0 
+7fbaf4000000-7fbaf4021000 rw-p 00000000 00:00 0 
+7fbaf4021000-7fbaf8000000 ---p 00000000 00:00 0 
+7fbaf8000000-7fbaf827d000 rw-p 00000000 00:00 0 
+7fbaf827d000-7fbafc000000 ---p 00000000 00:00 0 
+7fbafc000000-7fbafc2bc000 rw-p 00000000 00:00 0 
+7fbafc2bc000-7fbb00000000 ---p 00000000 00:00 0 
+7fbb00000000-7fbb0022e000 rw-p 00000000 00:00 0 
+7fbb0022e000-7fbb04000000 ---p 00000000 00:00 0 
+7fbb04000000-7fbb05659000 rw-p 00000000 00:00 0 
+7fbb05659000-7fbb08000000 ---p 00000000 00:00 0 
+7fbb08000000-7fbb08163000 rw-p 00000000 00:00 0 
+7fbb08163000-7fbb0c000000 ---p 00000000 00:00 0 
+7fbb0c000000-7fbb0c0bf000 rw-p 00000000 00:00 0 
+7fbb0c0bf000-7fbb10000000 ---p 00000000 00:00 0 
+7fbb10000000-7fbb10021000 rw-p 00000000 00:00 0 
+7fbb10021000-7fbb14000000 ---p 00000000 00:00 0 
+7fbb14000000-7fbb14bbc000 rw-p 00000000 00:00 0 
+7fbb14bbc000-7fbb18000000 ---p 00000000 00:00 0 
+7fbb18000000-7fbb183d6000 rw-p 00000000 00:00 0 
+7fbb183d6000-7fbb1c000000 ---p 00000000 00:00 0 
+7fbb1c000000-7fbb1c031000 rw-p 00000000 00:00 0 
+7fbb1c031000-7fbb20000000 ---p 00000000 00:00 0 
+7fbb20000000-7fbb20021000 rw-p 00000000 00:00 0 
+7fbb20021000-7fbb24000000 ---p 00000000 00:00 0 
+7fbb24000000-7fbb256fc000 rw-p 00000000 00:00 0 
+7fbb256fc000-7fbb28000000 ---p 00000000 00:00 0 
+7fbb28000000-7fbb28021000 rw-p 00000000 00:00 0 
+7fbb28021000-7fbb2c000000 ---p 00000000 00:00 0 
+7fbb2c000000-7fbb2c021000 rw-p 00000000 00:00 0 
+7fbb2c021000-7fbb30000000 ---p 00000000 00:00 0 
+7fbb30000000-7fbb30021000 rw-p 00000000 00:00 0 
+7fbb30021000-7fbb34000000 ---p 00000000 00:00 0 
+7fbb34000000-7fbb34021000 rw-p 00000000 00:00 0 
+7fbb34021000-7fbb38000000 ---p 00000000 00:00 0 
+7fbb38000000-7fbb38021000 rw-p 00000000 00:00 0 
+7fbb38021000-7fbb3c000000 ---p 00000000 00:00 0 
+7fbb3c55e000-7fbb3c55f000 ---p 00000000 00:00 0 
+7fbb3c55f000-7fbb3cd5f000 rw-p 00000000 00:00 0 
+7fbb3d475000-7fbb3d60b000 r--p 00000000 08:20 7104                       /usr/lib/x86_64-linux-gnu/dri/swrast_dri.so
+7fbb3d60b000-7fbb3e6b6000 r-xp 00196000 08:20 7104                       /usr/lib/x86_64-linux-gnu/dri/swrast_dri.so
+7fbb3e6b6000-7fbb3eb7c000 r--p 01241000 08:20 7104                       /usr/lib/x86_64-linux-gnu/dri/swrast_dri.so
+7fbb3eb7c000-7fbb3ecaa000 r--p 01706000 08:20 7104                       /usr/lib/x86_64-linux-gnu/dri/swrast_dri.so
+7fbb3ecaa000-7fbb3ede2000 rw-p 01834000 08:20 7104                       /usr/lib/x86_64-linux-gnu/dri/swrast_dri.so
+7fbb3ede2000-7fbb3f000000 rw-p 00000000 00:00 0 
+7fbb3f000000-7fbb3fbeb000 rw-p 00001000 08:20 29428                      /usr/lib/jvm/java-17-openjdk-amd64/lib/server/classes.jsa
+7fbb3fbeb000-7fbb40000000 ---p 00000000 00:00 0 
+7fbb40000000-7fbb40040000 rw-p 00000000 00:00 0 
+7fbb40040000-7fbb40180000 rw-p 00000000 00:00 0 
+7fbb40180000-7fbb40320000 rw-p 00000000 00:00 0 
+7fbb40320000-7fbb40340000 ---p 00000000 00:00 0 
+7fbb40340000-7fbb40350000 rw-p 00000000 00:00 0 
+7fbb40350000-7fbb80000000 ---p 00000000 00:00 0 
+7fbb80000000-7fbb80021000 rw-p 00000000 00:00 0 
+7fbb80021000-7fbb84000000 ---p 00000000 00:00 0 
+7fbb84000000-7fbb84400000 rw-p 00000000 00:00 0 
+7fbb84400000-7fbb84900000 rw-p 00000000 00:00 0 
+7fbb84900000-7fbb84a00000 rw-p 00000000 00:00 0 
+7fbb84a00000-7fbb84b00000 rw-p 00000000 00:00 0 
+7fbb84b00000-7fbb84c00000 rw-p 00000000 00:00 0 
+7fbb84c00000-7fbb85100000 rw-p 00000000 00:00 0 
+7fbb85100000-7fbb85200000 rw-p 00000000 00:00 0 
+7fbb85200000-7fbb85400000 rw-p 00000000 00:00 0 
+7fbb85400000-7fbb85440000 rw-p 00000000 00:00 0 
+7fbb85440000-7fbb85500000 ---p 00000000 00:00 0 
+7fbb85500000-7fbb85540000 rw-p 00000000 00:00 0 
+7fbb85540000-7fbb88000000 ---p 00000000 00:00 0 
+7fbb88000000-7fbb88021000 rw-p 00000000 00:00 0 
+7fbb88021000-7fbb8c000000 ---p 00000000 00:00 0 
+7fbb8c20b000-7fbb8c24f000 r--p 00000000 00:1e 15762598695917898          /usr/lib/wsl/lib/libd3d12.so
+7fbb8c24f000-7fbb8c2c8000 r-xp 00043000 00:1e 15762598695917898          /usr/lib/wsl/lib/libd3d12.so
+7fbb8c2c8000-7fbb8c2d0000 r--p 000bb000 00:1e 15762598695917898          /usr/lib/wsl/lib/libd3d12.so
+7fbb8c2d0000-7fbb8c2d2000 rw-p 000c2000 00:1e 15762598695917898          /usr/lib/wsl/lib/libd3d12.so
+7fbb8c2d2000-7fbb8c2d5000 rw-p 00000000 00:00 0 
+7fbb8c2d5000-7fbb8c318000 r--p 00000000 00:1e 10414574138415492          /usr/lib/wsl/lib/libdxcore.so
+7fbb8c318000-7fbb8c399000 r-xp 00042000 00:1e 10414574138415492          /usr/lib/wsl/lib/libdxcore.so
+7fbb8c399000-7fbb8c3a1000 r--p 000c2000 00:1e 10414574138415492          /usr/lib/wsl/lib/libdxcore.so
+7fbb8c3a1000-7fbb8c3a3000 rw-p 000c9000 00:1e 10414574138415492          /usr/lib/wsl/lib/libdxcore.so
+7fbb8c3a3000-7fbb8c3a6000 rw-p 00000000 00:00 0 
+7fbb8c3a6000-7fbb8c3b4000 r--p 00000000 08:20 11911                      /usr/lib/x86_64-linux-gnu/libtinfo.so.6.2
+7fbb8c3b4000-7fbb8c3c3000 r-xp 0000e000 08:20 11911                      /usr/lib/x86_64-linux-gnu/libtinfo.so.6.2
+7fbb8c3c3000-7fbb8c3d1000 r--p 0001d000 08:20 11911                      /usr/lib/x86_64-linux-gnu/libtinfo.so.6.2
+7fbb8c3d1000-7fbb8c3d5000 r--p 0002a000 08:20 11911                      /usr/lib/x86_64-linux-gnu/libtinfo.so.6.2
+7fbb8c3d5000-7fbb8c3d6000 rw-p 0002e000 08:20 11911                      /usr/lib/x86_64-linux-gnu/libtinfo.so.6.2
+7fbb8c3d6000-7fbb8c3de000 r--p 00000000 08:20 11177                      /usr/lib/x86_64-linux-gnu/libedit.so.2.0.63
+7fbb8c3de000-7fbb8c3f9000 r-xp 00008000 08:20 11177                      /usr/lib/x86_64-linux-gnu/libedit.so.2.0.63
+7fbb8c3f9000-7fbb8c407000 r--p 00023000 08:20 11177                      /usr/lib/x86_64-linux-gnu/libedit.so.2.0.63
+7fbb8c407000-7fbb8c409000 r--p 00030000 08:20 11177                      /usr/lib/x86_64-linux-gnu/libedit.so.2.0.63
+7fbb8c409000-7fbb8c40a000 rw-p 00032000 08:20 11177                      /usr/lib/x86_64-linux-gnu/libedit.so.2.0.63
+7fbb8c40a000-7fbb8c40e000 rw-p 00000000 00:00 0 
+7fbb8c40e000-7fbb8c410000 r--p 00000000 08:20 11201                      /usr/lib/x86_64-linux-gnu/libffi.so.7.1.0
+7fbb8c410000-7fbb8c416000 r-xp 00002000 08:20 11201                      /usr/lib/x86_64-linux-gnu/libffi.so.7.1.0
+7fbb8c416000-7fbb8c417000 r--p 00008000 08:20 11201                      /usr/lib/x86_64-linux-gnu/libffi.so.7.1.0
+7fbb8c417000-7fbb8c418000 ---p 00009000 08:20 11201                      /usr/lib/x86_64-linux-gnu/libffi.so.7.1.0
+7fbb8c418000-7fbb8c419000 r--p 00009000 08:20 11201                      /usr/lib/x86_64-linux-gnu/libffi.so.7.1.0
+7fbb8c419000-7fbb8c41a000 rw-p 0000a000 08:20 11201                      /usr/lib/x86_64-linux-gnu/libffi.so.7.1.0
+7fbb8c41a000-7fbb8c429000 r--p 00000000 08:20 11603                      /usr/lib/x86_64-linux-gnu/libvulkan.so.1.2.131
+7fbb8c429000-7fbb8c45b000 r-xp 0000f000 08:20 11603                      /usr/lib/x86_64-linux-gnu/libvulkan.so.1.2.131
+7fbb8c45b000-7fbb8c46e000 r--p 00041000 08:20 11603                      /usr/lib/x86_64-linux-gnu/libvulkan.so.1.2.131
+7fbb8c46e000-7fbb8c46f000 r--p 00053000 08:20 11603                      /usr/lib/x86_64-linux-gnu/libvulkan.so.1.2.131
+7fbb8c46f000-7fbb8c470000 rw-p 00054000 08:20 11603                      /usr/lib/x86_64-linux-gnu/libvulkan.so.1.2.131
+7fbb8c470000-7fbb8c472000 r--p 00000000 08:20 525                        /usr/lib/x86_64-linux-gnu/libdrm_nouveau.so.2.0.0
+7fbb8c472000-7fbb8c477000 r-xp 00002000 08:20 525                        /usr/lib/x86_64-linux-gnu/libdrm_nouveau.so.2.0.0
+7fbb8c477000-7fbb8c479000 r--p 00007000 08:20 525                        /usr/lib/x86_64-linux-gnu/libdrm_nouveau.so.2.0.0
+7fbb8c479000-7fbb8c47a000 r--p 00008000 08:20 525                        /usr/lib/x86_64-linux-gnu/libdrm_nouveau.so.2.0.0
+7fbb8c47a000-7fbb8c47b000 rw-p 00009000 08:20 525                        /usr/lib/x86_64-linux-gnu/libdrm_nouveau.so.2.0.0
+7fbb8c47b000-7fbb8c47e000 r--p 00000000 08:20 6959                       /usr/lib/x86_64-linux-gnu/libdrm_amdgpu.so.1.0.0
+7fbb8c47e000-7fbb8c483000 r-xp 00003000 08:20 6959                       /usr/lib/x86_64-linux-gnu/libdrm_amdgpu.so.1.0.0
+7fbb8c483000-7fbb8c485000 r--p 00008000 08:20 6959                       /usr/lib/x86_64-linux-gnu/libdrm_amdgpu.so.1.0.0
+7fbb8c485000-7fbb8c486000 r--p 00009000 08:20 6959                       /usr/lib/x86_64-linux-gnu/libdrm_amdgpu.so.1.0.0
+7fbb8c486000-7fbb8c487000 rw-p 0000a000 08:20 6959                       /usr/lib/x86_64-linux-gnu/libdrm_amdgpu.so.1.0.0
+7fbb8c487000-7fbb8c48a000 r--p 00000000 08:20 11182                      /usr/lib/x86_64-linux-gnu/libelf-0.176.so
+7fbb8c48a000-7fbb8c49c000 r-xp 00003000 08:20 11182                      /usr/lib/x86_64-linux-gnu/libelf-0.176.so
+7fbb8c49c000-7fbb8c4a1000 r--p 00015000 08:20 11182                      /usr/lib/x86_64-linux-gnu/libelf-0.176.so
+7fbb8c4a1000-7fbb8c4a2000 r--p 00019000 08:20 11182                      /usr/lib/x86_64-linux-gnu/libelf-0.176.so
+7fbb8c4a2000-7fbb8c4a3000 rw-p 0001a000 08:20 11182                      /usr/lib/x86_64-linux-gnu/libelf-0.176.so
+7fbb8c4a3000-7fbb8c4a5000 r--p 00000000 08:20 2633                       /usr/lib/x86_64-linux-gnu/libdrm_radeon.so.1.0.1
+7fbb8c4a5000-7fbb8c4ac000 r-xp 00002000 08:20 2633                       /usr/lib/x86_64-linux-gnu/libdrm_radeon.so.1.0.1
+7fbb8c4ac000-7fbb8c4b0000 r--p 00009000 08:20 2633                       /usr/lib/x86_64-linux-gnu/libdrm_radeon.so.1.0.1
+7fbb8c4b0000-7fbb8c4b1000 r--p 0000c000 08:20 2633                       /usr/lib/x86_64-linux-gnu/libdrm_radeon.so.1.0.1
+7fbb8c4b1000-7fbb8c4b2000 rw-p 0000d000 08:20 2633                       /usr/lib/x86_64-linux-gnu/libdrm_radeon.so.1.0.1
+7fbb8c4b2000-7fbb8c4b5000 r--p 00000000 08:20 7274                       /usr/lib/x86_64-linux-gnu/libsensors.so.5.0.0
+7fbb8c4b5000-7fbb8c4bc000 r-xp 00003000 08:20 7274                       /usr/lib/x86_64-linux-gnu/libsensors.so.5.0.0
+7fbb8c4bc000-7fbb8c4c1000 r--p 0000a000 08:20 7274                       /usr/lib/x86_64-linux-gnu/libsensors.so.5.0.0
+7fbb8c4c1000-7fbb8c4c2000 r--p 0000e000 08:20 7274                       /usr/lib/x86_64-linux-gnu/libsensors.so.5.0.0
+7fbb8c4c2000-7fbb8c4c3000 rw-p 0000f000 08:20 7274                       /usr/lib/x86_64-linux-gnu/libsensors.so.5.0.0
+7fbb8c4c3000-7fbb8c4c7000 r--p 00000000 08:20 10564                      /usr/lib/x86_64-linux-gnu/libzstd.so.1.4.4
+7fbb8c4c7000-7fbb8c559000 r-xp 00004000 08:20 10564                      /usr/lib/x86_64-linux-gnu/libzstd.so.1.4.4
+7fbb8c559000-7fbb8c56a000 r--p 00096000 08:20 10564                      /usr/lib/x86_64-linux-gnu/libzstd.so.1.4.4
+7fbb8c56a000-7fbb8c56b000 r--p 000a6000 08:20 10564                      /usr/lib/x86_64-linux-gnu/libzstd.so.1.4.4
+7fbb8c56b000-7fbb8c56c000 rw-p 000a7000 08:20 10564                      /usr/lib/x86_64-linux-gnu/libzstd.so.1.4.4
+7fbb8c56c000-7fbb8c56f000 r--p 00000000 08:20 7017                       /usr/lib/x86_64-linux-gnu/libxcb-xfixes.so.0.0.0
+7fbb8c56f000-7fbb8c572000 r-xp 00003000 08:20 7017                       /usr/lib/x86_64-linux-gnu/libxcb-xfixes.so.0.0.0
+7fbb8c572000-7fbb8c573000 r--p 00006000 08:20 7017                       /usr/lib/x86_64-linux-gnu/libxcb-xfixes.so.0.0.0
+7fbb8c573000-7fbb8c574000 ---p 00007000 08:20 7017                       /usr/lib/x86_64-linux-gnu/libxcb-xfixes.so.0.0.0
+7fbb8c574000-7fbb8c575000 r--p 00007000 08:20 7017                       /usr/lib/x86_64-linux-gnu/libxcb-xfixes.so.0.0.0
+7fbb8c575000-7fbb8c576000 rw-p 00008000 08:20 7017                       /usr/lib/x86_64-linux-gnu/libxcb-xfixes.so.0.0.0
+7fbb8c576000-7fbb8c577000 r-xp 00000000 08:20 11639                      /usr/lib/x86_64-linux-gnu/libxshmfence.so.1.0.0
+7fbb8c577000-7fbb8c776000 ---p 00001000 08:20 11639                      /usr/lib/x86_64-linux-gnu/libxshmfence.so.1.0.0
+7fbb8c776000-7fbb8c777000 r--p 00000000 08:20 11639                      /usr/lib/x86_64-linux-gnu/libxshmfence.so.1.0.0
+7fbb8c777000-7fbb8c778000 rw-p 00001000 08:20 11639                      /usr/lib/x86_64-linux-gnu/libxshmfence.so.1.0.0
+7fbb8c778000-7fbb8c77b000 r--p 00000000 08:20 11625                      /usr/lib/x86_64-linux-gnu/libxcb-sync.so.1.0.0
+7fbb8c77b000-7fbb8c77e000 r-xp 00003000 08:20 11625                      /usr/lib/x86_64-linux-gnu/libxcb-sync.so.1.0.0
+7fbb8c77e000-7fbb8c77f000 r--p 00006000 08:20 11625                      /usr/lib/x86_64-linux-gnu/libxcb-sync.so.1.0.0
+7fbb8c77f000-7fbb8c780000 ---p 00007000 08:20 11625                      /usr/lib/x86_64-linux-gnu/libxcb-sync.so.1.0.0
+7fbb8c780000-7fbb8c781000 r--p 00007000 08:20 11625                      /usr/lib/x86_64-linux-gnu/libxcb-sync.so.1.0.0
+7fbb8c781000-7fbb8c782000 rw-p 00008000 08:20 11625                      /usr/lib/x86_64-linux-gnu/libxcb-sync.so.1.0.0
+7fbb8c782000-7fbb8c783000 r--p 00000000 08:20 11619                      /usr/lib/x86_64-linux-gnu/libxcb-present.so.0.0.0
+7fbb8c783000-7fbb8c784000 r-xp 00001000 08:20 11619                      /usr/lib/x86_64-linux-gnu/libxcb-present.so.0.0.0
+7fbb8c784000-7fbb8c785000 r--p 00002000 08:20 11619                      /usr/lib/x86_64-linux-gnu/libxcb-present.so.0.0.0
+7fbb8c785000-7fbb8c786000 r--p 00002000 08:20 11619                      /usr/lib/x86_64-linux-gnu/libxcb-present.so.0.0.0
+7fbb8c786000-7fbb8c787000 rw-p 00003000 08:20 11619                      /usr/lib/x86_64-linux-gnu/libxcb-present.so.0.0.0
+7fbb8c787000-7fbb8c789000 r--p 00000000 08:20 11615                      /usr/lib/x86_64-linux-gnu/libxcb-dri3.so.0.0.0
+7fbb8c789000-7fbb8c78a000 r-xp 00002000 08:20 11615                      /usr/lib/x86_64-linux-gnu/libxcb-dri3.so.0.0.0
+7fbb8c78a000-7fbb8c78b000 r--p 00003000 08:20 11615                      /usr/lib/x86_64-linux-gnu/libxcb-dri3.so.0.0.0
+7fbb8c78b000-7fbb8c78c000 r--p 00003000 08:20 11615                      /usr/lib/x86_64-linux-gnu/libxcb-dri3.so.0.0.0
+7fbb8c78c000-7fbb8c78d000 rw-p 00004000 08:20 11615                      /usr/lib/x86_64-linux-gnu/libxcb-dri3.so.0.0.0
+7fbb8c78d000-7fbb8c791000 r--p 00000000 08:20 13771                      /usr/lib/x86_64-linux-gnu/libexpat.so.1.6.11
+7fbb8c791000-7fbb8c7ad000 r-xp 00004000 08:20 13771                      /usr/lib/x86_64-linux-gnu/libexpat.so.1.6.11
+7fbb8c7ad000-7fbb8c7b7000 r--p 00020000 08:20 13771                      /usr/lib/x86_64-linux-gnu/libexpat.so.1.6.11
+7fbb8c7b7000-7fbb8c7b8000 ---p 0002a000 08:20 13771                      /usr/lib/x86_64-linux-gnu/libexpat.so.1.6.11
+7fbb8c7b8000-7fbb8c7ba000 r--p 0002a000 08:20 13771                      /usr/lib/x86_64-linux-gnu/libexpat.so.1.6.11
+7fbb8c7ba000-7fbb8c7bb000 rw-p 0002c000 08:20 13771                      /usr/lib/x86_64-linux-gnu/libexpat.so.1.6.11
+7fbb8c7bb000-7fbb8c7bc000 r--p 00000000 08:20 6938                       /usr/lib/x86_64-linux-gnu/libxcb-shm.so.0.0.0
+7fbb8c7bc000-7fbb8c7bd000 r-xp 00001000 08:20 6938                       /usr/lib/x86_64-linux-gnu/libxcb-shm.so.0.0.0
+7fbb8c7bd000-7fbb8c7be000 r--p 00002000 08:20 6938                       /usr/lib/x86_64-linux-gnu/libxcb-shm.so.0.0.0
+7fbb8c7be000-7fbb8c7bf000 r--p 00002000 08:20 6938                       /usr/lib/x86_64-linux-gnu/libxcb-shm.so.0.0.0
+7fbb8c7bf000-7fbb8c7c0000 rw-p 00003000 08:20 6938                       /usr/lib/x86_64-linux-gnu/libxcb-shm.so.0.0.0
+7fbb8c7c0000-7fbb8c7c1000 r--p 00000000 08:20 11067                      /usr/lib/x86_64-linux-gnu/libXxf86vm.so.1.0.0
+7fbb8c7c1000-7fbb8c7c4000 r-xp 00001000 08:20 11067                      /usr/lib/x86_64-linux-gnu/libXxf86vm.so.1.0.0
+7fbb8c7c4000-7fbb8c7c5000 r--p 00004000 08:20 11067                      /usr/lib/x86_64-linux-gnu/libXxf86vm.so.1.0.0
+7fbb8c7c5000-7fbb8c7c6000 r--p 00004000 08:20 11067                      /usr/lib/x86_64-linux-gnu/libXxf86vm.so.1.0.0
+7fbb8c7c6000-7fbb8c7c7000 rw-p 00005000 08:20 11067                      /usr/lib/x86_64-linux-gnu/libXxf86vm.so.1.0.0
+7fbb8c7c7000-7fbb8c7c9000 r--p 00000000 08:20 11613                      /usr/lib/x86_64-linux-gnu/libxcb-dri2.so.0.0.0
+7fbb8c7c9000-7fbb8c7cb000 r-xp 00002000 08:20 11613                      /usr/lib/x86_64-linux-gnu/libxcb-dri2.so.0.0.0
+7fbb8c7cb000-7fbb8c7cc000 r--p 00004000 08:20 11613                      /usr/lib/x86_64-linux-gnu/libxcb-dri2.so.0.0.0
+7fbb8c7cc000-7fbb8c7cd000 r--p 00004000 08:20 11613                      /usr/lib/x86_64-linux-gnu/libxcb-dri2.so.0.0.0
+7fbb8c7cd000-7fbb8c7ce000 rw-p 00005000 08:20 11613                      /usr/lib/x86_64-linux-gnu/libxcb-dri2.so.0.0.0
+7fbb8c7ce000-7fbb8c7cf000 r--p 00000000 08:20 48903                      /usr/lib/x86_64-linux-gnu/libX11-xcb.so.1.0.0
+7fbb8c7cf000-7fbb8c7d0000 r-xp 00001000 08:20 48903                      /usr/lib/x86_64-linux-gnu/libX11-xcb.so.1.0.0
+7fbb8c7d0000-7fbb8c7d1000 r--p 00002000 08:20 48903                      /usr/lib/x86_64-linux-gnu/libX11-xcb.so.1.0.0
+7fbb8c7d1000-7fbb8c7d2000 r--p 00002000 08:20 48903                      /usr/lib/x86_64-linux-gnu/libX11-xcb.so.1.0.0
+7fbb8c7d2000-7fbb8c7d3000 rw-p 00003000 08:20 48903                      /usr/lib/x86_64-linux-gnu/libX11-xcb.so.1.0.0
+7fbb8c7d3000-7fbb8c7de000 r--p 00000000 08:20 11617                      /usr/lib/x86_64-linux-gnu/libxcb-glx.so.0.0.0
+7fbb8c7de000-7fbb8c7e7000 r-xp 0000b000 08:20 11617                      /usr/lib/x86_64-linux-gnu/libxcb-glx.so.0.0.0
+7fbb8c7e7000-7fbb8c7ec000 r--p 00014000 08:20 11617                      /usr/lib/x86_64-linux-gnu/libxcb-glx.so.0.0.0
+7fbb8c7ec000-7fbb8c7ed000 ---p 00019000 08:20 11617                      /usr/lib/x86_64-linux-gnu/libxcb-glx.so.0.0.0
+7fbb8c7ed000-7fbb8c7ef000 r--p 00019000 08:20 11617                      /usr/lib/x86_64-linux-gnu/libxcb-glx.so.0.0.0
+7fbb8c7ef000-7fbb8c7f0000 rw-p 0001b000 08:20 11617                      /usr/lib/x86_64-linux-gnu/libxcb-glx.so.0.0.0
+7fbb8c7f0000-7fbb8c7f5000 r--p 00000000 08:20 19124                      /usr/lib/x86_64-linux-gnu/libdrm.so.2.4.0
+7fbb8c7f5000-7fbb8c800000 r-xp 00005000 08:20 19124                      /usr/lib/x86_64-linux-gnu/libdrm.so.2.4.0
+7fbb8c800000-7fbb8c804000 r--p 00010000 08:20 19124                      /usr/lib/x86_64-linux-gnu/libdrm.so.2.4.0
+7fbb8c804000-7fbb8c805000 r--p 00013000 08:20 19124                      /usr/lib/x86_64-linux-gnu/libdrm.so.2.4.0
+7fbb8c805000-7fbb8c806000 rw-p 00014000 08:20 19124                      /usr/lib/x86_64-linux-gnu/libdrm.so.2.4.0
+7fbb8c806000-7fbb8c813000 r--p 00000000 08:20 7129                       /usr/lib/x86_64-linux-gnu/libglapi.so.0.0.0
+7fbb8c813000-7fbb8c821000 r-xp 0000d000 08:20 7129                       /usr/lib/x86_64-linux-gnu/libglapi.so.0.0.0
+7fbb8c821000-7fbb8c83a000 r--p 0001b000 08:20 7129                       /usr/lib/x86_64-linux-gnu/libglapi.so.0.0.0
+7fbb8c83a000-7fbb8c83b000 ---p 00034000 08:20 7129                       /usr/lib/x86_64-linux-gnu/libglapi.so.0.0.0
+7fbb8c83b000-7fbb8c83f000 r--p 00034000 08:20 7129                       /usr/lib/x86_64-linux-gnu/libglapi.so.0.0.0
+7fbb8c83f000-7fbb8c840000 rw-p 00038000 08:20 7129                       /usr/lib/x86_64-linux-gnu/libglapi.so.0.0.0
+7fbb8c840000-7fbb8c841000 rw-p 00000000 00:00 0 
+7fbb8c841000-7fbb8c85a000 r--p 00000000 08:20 7052                       /usr/lib/x86_64-linux-gnu/libGLX_mesa.so.0.0.0
+7fbb8c85a000-7fbb8c89e000 r-xp 00019000 08:20 7052                       /usr/lib/x86_64-linux-gnu/libGLX_mesa.so.0.0.0
+7fbb8c89e000-7fbb8c8b5000 r--p 0005d000 08:20 7052                       /usr/lib/x86_64-linux-gnu/libGLX_mesa.so.0.0.0
+7fbb8c8b5000-7fbb8c8b8000 r--p 00073000 08:20 7052                       /usr/lib/x86_64-linux-gnu/libGLX_mesa.so.0.0.0
+7fbb8c8b8000-7fbb8c8b9000 rw-p 00076000 08:20 7052                       /usr/lib/x86_64-linux-gnu/libGLX_mesa.so.0.0.0
+7fbb8c8b9000-7fbb8c8ba000 rw-p 00000000 00:00 0 
+7fbb8c8ba000-7fbb8c8bd000 r--p 00000000 08:20 3717                       /usr/lib/x86_64-linux-gnu/libGLX.so.0.0.0
+7fbb8c8bd000-7fbb8c8d8000 r-xp 00003000 08:20 3717                       /usr/lib/x86_64-linux-gnu/libGLX.so.0.0.0
+7fbb8c8d8000-7fbb8c8dc000 r--p 0001e000 08:20 3717                       /usr/lib/x86_64-linux-gnu/libGLX.so.0.0.0
+7fbb8c8dc000-7fbb8c8dd000 r--p 00021000 08:20 3717                       /usr/lib/x86_64-linux-gnu/libGLX.so.0.0.0
+7fbb8c8dd000-7fbb8c8de000 rw-p 00022000 08:20 3717                       /usr/lib/x86_64-linux-gnu/libGLX.so.0.0.0
+7fbb8c8de000-7fbb8c8ee000 rw-p 00000000 00:00 0 
+7fbb8c8ee000-7fbb8c92e000 r--p 00000000 08:20 3793                       /usr/lib/x86_64-linux-gnu/libGLdispatch.so.0.0.0
+7fbb8c92e000-7fbb8c96d000 r-xp 00040000 08:20 3793                       /usr/lib/x86_64-linux-gnu/libGLdispatch.so.0.0.0
+7fbb8c96d000-7fbb8c981000 r--p 0007f000 08:20 3793                       /usr/lib/x86_64-linux-gnu/libGLdispatch.so.0.0.0
+7fbb8c981000-7fbb8c99d000 r--p 00092000 08:20 3793                       /usr/lib/x86_64-linux-gnu/libGLdispatch.so.0.0.0
+7fbb8c99d000-7fbb8c99e000 rw-p 000ae000 08:20 3793                       /usr/lib/x86_64-linux-gnu/libGLdispatch.so.0.0.0
+7fbb8c99e000-7fbb8c9a6000 rw-p 00000000 00:00 0 
+7fbb8c9a6000-7fbb8c9e9000 r--p 00000000 08:20 3647                       /usr/lib/x86_64-linux-gnu/libGL.so.1.7.0
+7fbb8c9e9000-7fbb8ca09000 r-xp 00043000 08:20 3647                       /usr/lib/x86_64-linux-gnu/libGL.so.1.7.0
+7fbb8ca09000-7fbb8ca1e000 r--p 00063000 08:20 3647                       /usr/lib/x86_64-linux-gnu/libGL.so.1.7.0
+7fbb8ca1e000-7fbb8ca2c000 r--p 00077000 08:20 3647                       /usr/lib/x86_64-linux-gnu/libGL.so.1.7.0
+7fbb8ca2c000-7fbb8ca2d000 rw-p 00085000 08:20 3647                       /usr/lib/x86_64-linux-gnu/libGL.so.1.7.0
+7fbb8ca2d000-7fbb8ca2e000 rw-p 00000000 00:00 0 
+7fbb8ca2e000-7fbb8ca3a000 r-xp 00000000 08:20 112420                     /home/kevin/.openjfx/cache/17/libprism_es2.so
+7fbb8ca3a000-7fbb8cc39000 ---p 0000c000 08:20 112420                     /home/kevin/.openjfx/cache/17/libprism_es2.so
+7fbb8cc39000-7fbb8cc3a000 r--p 0000b000 08:20 112420                     /home/kevin/.openjfx/cache/17/libprism_es2.so
+7fbb8cc3a000-7fbb8cc3b000 rw-p 0000c000 08:20 112420                     /home/kevin/.openjfx/cache/17/libprism_es2.so
+7fbb8cc3b000-7fbb8cc3f000 ---p 00000000 00:00 0 
+7fbb8cc3f000-7fbb8cd3c000 rw-p 00000000 00:00 0 
+7fbb8cd3c000-7fbb8cd40000 ---p 00000000 00:00 0 
+7fbb8cd40000-7fbb8ce3d000 rw-p 00000000 00:00 0 
+7fbb8ce3d000-7fbb8ce41000 ---p 00000000 00:00 0 
+7fbb8ce41000-7fbb8cf3e000 rw-p 00000000 00:00 0 
+7fbb8cf3e000-7fbb8cf42000 ---p 00000000 00:00 0 
+7fbb8cf42000-7fbb8d03f000 rw-p 00000000 00:00 0 
+7fbb8d03f000-7fbb8d043000 ---p 00000000 00:00 0 
+7fbb8d043000-7fbb8d140000 rw-p 00000000 00:00 0 
+7fbb8d140000-7fbb8d144000 ---p 00000000 00:00 0 
+7fbb8d144000-7fbb8d241000 rw-p 00000000 00:00 0 
+7fbb8d241000-7fbb8d243000 r--p 00000000 08:20 11041                      /usr/lib/x86_64-linux-gnu/libXfixes.so.3.1.0
+7fbb8d243000-7fbb8d246000 r-xp 00002000 08:20 11041                      /usr/lib/x86_64-linux-gnu/libXfixes.so.3.1.0
+7fbb8d246000-7fbb8d247000 r--p 00005000 08:20 11041                      /usr/lib/x86_64-linux-gnu/libXfixes.so.3.1.0
+7fbb8d247000-7fbb8d248000 r--p 00005000 08:20 11041                      /usr/lib/x86_64-linux-gnu/libXfixes.so.3.1.0
+7fbb8d248000-7fbb8d249000 rw-p 00006000 08:20 11041                      /usr/lib/x86_64-linux-gnu/libXfixes.so.3.1.0
+7fbb8d249000-7fbb8d24b000 r--p 00000000 08:20 10093                      /usr/lib/x86_64-linux-gnu/libpcre.so.3.13.3
+7fbb8d24b000-7fbb8d29c000 r-xp 00002000 08:20 10093                      /usr/lib/x86_64-linux-gnu/libpcre.so.3.13.3
+7fbb8d29c000-7fbb8d2ba000 r--p 00053000 08:20 10093                      /usr/lib/x86_64-linux-gnu/libpcre.so.3.13.3
+7fbb8d2ba000-7fbb8d2bb000 r--p 00070000 08:20 10093                      /usr/lib/x86_64-linux-gnu/libpcre.so.3.13.3
+7fbb8d2bb000-7fbb8d2bc000 rw-p 00071000 08:20 10093                      /usr/lib/x86_64-linux-gnu/libpcre.so.3.13.3
+7fbb8d2bc000-7fbb8d2c1000 r--p 00000000 08:20 11460                      /usr/lib/x86_64-linux-gnu/libpng16.so.16.37.0
+7fbb8d2c1000-7fbb8d2e6000 r-xp 00005000 08:20 11460                      /usr/lib/x86_64-linux-gnu/libpng16.so.16.37.0
+7fbb8d2e6000-7fbb8d2f2000 r--p 0002a000 08:20 11460                      /usr/lib/x86_64-linux-gnu/libpng16.so.16.37.0
+7fbb8d2f2000-7fbb8d2f3000 r--p 00035000 08:20 11460                      /usr/lib/x86_64-linux-gnu/libpng16.so.16.37.0
+7fbb8d2f3000-7fbb8d2f4000 rw-p 00036000 08:20 11460                      /usr/lib/x86_64-linux-gnu/libpng16.so.16.37.0
+7fbb8d2f4000-7fbb8d2f7000 r--p 00000000 08:20 49893                      /usr/lib/x86_64-linux-gnu/libgraphite2.so.3.2.1
+7fbb8d2f7000-7fbb8d319000 r-xp 00003000 08:20 49893                      /usr/lib/x86_64-linux-gnu/libgraphite2.so.3.2.1
+7fbb8d319000-7fbb8d31e000 r--p 00025000 08:20 49893                      /usr/lib/x86_64-linux-gnu/libgraphite2.so.3.2.1
+7fbb8d31e000-7fbb8d320000 r--p 00029000 08:20 49893                      /usr/lib/x86_64-linux-gnu/libgraphite2.so.3.2.1
+7fbb8d320000-7fbb8d321000 rw-p 0002b000 08:20 49893                      /usr/lib/x86_64-linux-gnu/libgraphite2.so.3.2.1
+7fbb8d321000-7fbb8d33d000 r--p 00000000 08:20 10054                      /usr/lib/x86_64-linux-gnu/libglib-2.0.so.0.6400.6
+7fbb8d33d000-7fbb8d3c2000 r-xp 0001c000 08:20 10054                      /usr/lib/x86_64-linux-gnu/libglib-2.0.so.0.6400.6
+7fbb8d3c2000-7fbb8d448000 r--p 000a1000 08:20 10054                      /usr/lib/x86_64-linux-gnu/libglib-2.0.so.0.6400.6
+7fbb8d448000-7fbb8d449000 r--p 00126000 08:20 10054                      /usr/lib/x86_64-linux-gnu/libglib-2.0.so.0.6400.6
+7fbb8d449000-7fbb8d44a000 rw-p 00127000 08:20 10054                      /usr/lib/x86_64-linux-gnu/libglib-2.0.so.0.6400.6
+7fbb8d44a000-7fbb8d44b000 rw-p 00000000 00:00 0 
+7fbb8d44b000-7fbb8d457000 r--p 00000000 08:20 29069                      /usr/lib/x86_64-linux-gnu/libfreetype.so.6.17.1
+7fbb8d457000-7fbb8d4d7000 r-xp 0000c000 08:20 29069                      /usr/lib/x86_64-linux-gnu/libfreetype.so.6.17.1
+7fbb8d4d7000-7fbb8d501000 r--p 0008c000 08:20 29069                      /usr/lib/x86_64-linux-gnu/libfreetype.so.6.17.1
+7fbb8d501000-7fbb8d502000 ---p 000b6000 08:20 29069                      /usr/lib/x86_64-linux-gnu/libfreetype.so.6.17.1
+7fbb8d502000-7fbb8d509000 r--p 000b6000 08:20 29069                      /usr/lib/x86_64-linux-gnu/libfreetype.so.6.17.1
+7fbb8d509000-7fbb8d50a000 rw-p 000bd000 08:20 29069                      /usr/lib/x86_64-linux-gnu/libfreetype.so.6.17.1
+7fbb8d50a000-7fbb8d513000 r--p 00000000 08:20 54034                      /usr/lib/x86_64-linux-gnu/libharfbuzz.so.0.20600.4
+7fbb8d513000-7fbb8d5da000 r-xp 00009000 08:20 54034                      /usr/lib/x86_64-linux-gnu/libharfbuzz.so.0.20600.4
+7fbb8d5da000-7fbb8d60b000 r--p 000d0000 08:20 54034                      /usr/lib/x86_64-linux-gnu/libharfbuzz.so.0.20600.4
+7fbb8d60b000-7fbb8d60c000 ---p 00101000 08:20 54034                      /usr/lib/x86_64-linux-gnu/libharfbuzz.so.0.20600.4
+7fbb8d60c000-7fbb8d60d000 r--p 00101000 08:20 54034                      /usr/lib/x86_64-linux-gnu/libharfbuzz.so.0.20600.4
+7fbb8d60d000-7fbb8d60e000 rw-p 00102000 08:20 54034                      /usr/lib/x86_64-linux-gnu/libharfbuzz.so.0.20600.4
+7fbb8d61f000-7fbb8d623000 r--p 00000000 08:20 11112                      /usr/lib/x86_64-linux-gnu/libbsd.so.0.10.0
+7fbb8d623000-7fbb8d632000 r-xp 00004000 08:20 11112                      /usr/lib/x86_64-linux-gnu/libbsd.so.0.10.0
+7fbb8d632000-7fbb8d635000 r--p 00013000 08:20 11112                      /usr/lib/x86_64-linux-gnu/libbsd.so.0.10.0
+7fbb8d635000-7fbb8d636000 ---p 00016000 08:20 11112                      /usr/lib/x86_64-linux-gnu/libbsd.so.0.10.0
+7fbb8d636000-7fbb8d637000 r--p 00016000 08:20 11112                      /usr/lib/x86_64-linux-gnu/libbsd.so.0.10.0
+7fbb8d637000-7fbb8d638000 rw-p 00017000 08:20 11112                      /usr/lib/x86_64-linux-gnu/libbsd.so.0.10.0
+7fbb8d638000-7fbb8d639000 rw-p 00000000 00:00 0 
+7fbb8d639000-7fbb8d644000 r--p 00000000 08:20 11627                      /usr/lib/x86_64-linux-gnu/libxcb.so.1.1.0
+7fbb8d644000-7fbb8d658000 r-xp 0000b000 08:20 11627                      /usr/lib/x86_64-linux-gnu/libxcb.so.1.1.0
+7fbb8d658000-7fbb8d661000 r--p 0001f000 08:20 11627                      /usr/lib/x86_64-linux-gnu/libxcb.so.1.1.0
+7fbb8d661000-7fbb8d662000 r--p 00027000 08:20 11627                      /usr/lib/x86_64-linux-gnu/libxcb.so.1.1.0
+7fbb8d662000-7fbb8d663000 rw-p 00028000 08:20 11627                      /usr/lib/x86_64-linux-gnu/libxcb.so.1.1.0
+7fbb8d663000-7fbb8d668000 r-xp 00000000 08:20 11061                      /usr/lib/x86_64-linux-gnu/libXtst.so.6.1.0
+7fbb8d668000-7fbb8d867000 ---p 00005000 08:20 11061                      /usr/lib/x86_64-linux-gnu/libXtst.so.6.1.0
+7fbb8d867000-7fbb8d868000 r--p 00004000 08:20 11061                      /usr/lib/x86_64-linux-gnu/libXtst.so.6.1.0
+7fbb8d868000-7fbb8d869000 rw-p 00005000 08:20 11061                      /usr/lib/x86_64-linux-gnu/libXtst.so.6.1.0
+7fbb8d869000-7fbb8d872000 r-xp 00000000 08:20 11057                      /usr/lib/x86_64-linux-gnu/libXrender.so.1.3.0
+7fbb8d872000-7fbb8da71000 ---p 00009000 08:20 11057                      /usr/lib/x86_64-linux-gnu/libXrender.so.1.3.0
+7fbb8da71000-7fbb8da72000 r--p 00008000 08:20 11057                      /usr/lib/x86_64-linux-gnu/libXrender.so.1.3.0
+7fbb8da72000-7fbb8da73000 rw-p 00009000 08:20 11057                      /usr/lib/x86_64-linux-gnu/libXrender.so.1.3.0
+7fbb8da73000-7fbb8da8b000 r--p 00000000 08:20 19866                      /usr/lib/x86_64-linux-gnu/libX11.so.6.3.0
+7fbb8da8b000-7fbb8db16000 r-xp 00018000 08:20 19866                      /usr/lib/x86_64-linux-gnu/libX11.so.6.3.0
+7fbb8db16000-7fbb8dbaa000 r--p 000a3000 08:20 19866                      /usr/lib/x86_64-linux-gnu/libX11.so.6.3.0
+7fbb8dbaa000-7fbb8dbab000 ---p 00137000 08:20 19866                      /usr/lib/x86_64-linux-gnu/libX11.so.6.3.0
+7fbb8dbab000-7fbb8dbac000 r--p 00137000 08:20 19866                      /usr/lib/x86_64-linux-gnu/libX11.so.6.3.0
+7fbb8dbac000-7fbb8dbb0000 rw-p 00138000 08:20 19866                      /usr/lib/x86_64-linux-gnu/libX11.so.6.3.0
+7fbb8dbb0000-7fbb8dbbe000 r--p 00000000 08:20 29048                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libawt_xawt.so
+7fbb8dbbe000-7fbb8dbfb000 r-xp 0000e000 08:20 29048                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libawt_xawt.so
+7fbb8dbfb000-7fbb8dc0c000 r--p 0004b000 08:20 29048                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libawt_xawt.so
+7fbb8dc0c000-7fbb8dc0d000 ---p 0005c000 08:20 29048                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libawt_xawt.so
+7fbb8dc0d000-7fbb8dc0e000 r--p 0005c000 08:20 29048                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libawt_xawt.so
+7fbb8dc0e000-7fbb8dc10000 rw-p 0005d000 08:20 29048                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libawt_xawt.so
+7fbb8dc10000-7fbb8dc12000 rw-p 00000000 00:00 0 
+7fbb8dc12000-7fbb8dc3c000 r--p 00000000 08:20 29145                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libawt.so
+7fbb8dc3c000-7fbb8dcbe000 r-xp 0002a000 08:20 29145                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libawt.so
+7fbb8dcbe000-7fbb8dccb000 r--p 000ac000 08:20 29145                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libawt.so
+7fbb8dccb000-7fbb8dccc000 r--p 000b8000 08:20 29145                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libawt.so
+7fbb8dccc000-7fbb8dcd7000 rw-p 000b9000 08:20 29145                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libawt.so
+7fbb8dcd7000-7fbb8dcfc000 rw-p 00000000 00:00 0 
+7fbb8dcfc000-7fbb8dcfd000 ---p 00000000 00:00 0 
+7fbb8dcfd000-7fbb8ddfe000 rw-p 00000000 00:00 0 
+7fbb8ddfe000-7fbb8de02000 ---p 00000000 00:00 0 
+7fbb8de02000-7fbb8deff000 rw-p 00000000 00:00 0 
+7fbb8df04000-7fbb8df08000 rw-p 00000000 00:00 0 
+7fbb8df0c000-7fbb8df10000 rw-p 00000000 00:00 0 
+7fbb8df14000-7fbb8df18000 rw-p 00000000 00:00 0 
+7fbb8df1c000-7fbb8df20000 rw-p 00000000 00:00 0 
+7fbb8df24000-7fbb8df28000 rw-p 00000000 00:00 0 
+7fbb8df2c000-7fbb8df30000 rw-p 00000000 00:00 0 
+7fbb8df31000-7fbb8df40000 rw-p 00000000 00:00 0 
+7fbb8df44000-7fbb8df48000 rw-p 00000000 00:00 0 
+7fbb8df4c000-7fbb8df50000 rw-p 00000000 00:00 0 
+7fbb8df54000-7fbb8df58000 rw-p 00000000 00:00 0 
+7fbb8df5c000-7fbb8df60000 rw-p 00000000 00:00 0 
+7fbb8df64000-7fbb8df68000 rw-p 00000000 00:00 0 
+7fbb8df6c000-7fbb8df70000 rw-p 00000000 00:00 0 
+7fbb8df74000-7fbb8df78000 rw-p 00000000 00:00 0 
+7fbb8df7c000-7fbb8df80000 rw-p 00000000 00:00 0 
+7fbb8df84000-7fbb8df88000 rw-p 00000000 00:00 0 
+7fbb8df89000-7fbb8df91000 rw-p 00000000 00:00 0 
+7fbb8df91000-7fbb8df95000 ---p 00000000 00:00 0 
+7fbb8df95000-7fbb8dfb3000 rw-p 00000000 00:00 0 
+7fbb8dfb6000-7fbb8dff8000 rw-p 00000000 00:00 0 
+7fbb8dff8000-7fbb8dffc000 rw-p 00000000 00:00 0 
+7fbb8dffd000-7fbb8e000000 rw-p 00000000 00:00 0 
+7fbb8e000000-7fbb90000000 rw-p 00000000 00:00 0 
+7fbb90000000-7fbb90021000 rw-p 00000000 00:00 0 
+7fbb90021000-7fbb94000000 ---p 00000000 00:00 0 
+7fbb94000000-7fbb94021000 rw-p 00000000 00:00 0 
+7fbb94021000-7fbb98000000 ---p 00000000 00:00 0 
+7fbb98000000-7fbb98021000 rw-p 00000000 00:00 0 
+7fbb98021000-7fbb9c000000 ---p 00000000 00:00 0 
+7fbb9c000000-7fbb9c003000 r--p 00000000 08:20 76585                      /usr/lib/x86_64-linux-gnu/libXcursor.so.1.0.2
+7fbb9c003000-7fbb9c009000 r-xp 00003000 08:20 76585                      /usr/lib/x86_64-linux-gnu/libXcursor.so.1.0.2
+7fbb9c009000-7fbb9c00b000 r--p 00009000 08:20 76585                      /usr/lib/x86_64-linux-gnu/libXcursor.so.1.0.2
+7fbb9c00b000-7fbb9c00c000 r--p 0000a000 08:20 76585                      /usr/lib/x86_64-linux-gnu/libXcursor.so.1.0.2
+7fbb9c00c000-7fbb9c00d000 rw-p 0000b000 08:20 76585                      /usr/lib/x86_64-linux-gnu/libXcursor.so.1.0.2
+7fbb9c00d000-7fbb9c00f000 r--p 00000000 08:20 11037                      /usr/lib/x86_64-linux-gnu/libXdmcp.so.6.0.0
+7fbb9c00f000-7fbb9c011000 r-xp 00002000 08:20 11037                      /usr/lib/x86_64-linux-gnu/libXdmcp.so.6.0.0
+7fbb9c011000-7fbb9c013000 r--p 00004000 08:20 11037                      /usr/lib/x86_64-linux-gnu/libXdmcp.so.6.0.0
+7fbb9c013000-7fbb9c014000 r--p 00005000 08:20 11037                      /usr/lib/x86_64-linux-gnu/libXdmcp.so.6.0.0
+7fbb9c014000-7fbb9c015000 rw-p 00006000 08:20 11037                      /usr/lib/x86_64-linux-gnu/libXdmcp.so.6.0.0
+7fbb9c015000-7fbb9c017000 r--p 00000000 08:20 11045                      /usr/lib/x86_64-linux-gnu/libXi.so.6.1.0
+7fbb9c017000-7fbb9c022000 r-xp 00002000 08:20 11045                      /usr/lib/x86_64-linux-gnu/libXi.so.6.1.0
+7fbb9c022000-7fbb9c025000 r--p 0000d000 08:20 11045                      /usr/lib/x86_64-linux-gnu/libXi.so.6.1.0
+7fbb9c025000-7fbb9c026000 r--p 0000f000 08:20 11045                      /usr/lib/x86_64-linux-gnu/libXi.so.6.1.0
+7fbb9c026000-7fbb9c027000 rw-p 00010000 08:20 11045                      /usr/lib/x86_64-linux-gnu/libXi.so.6.1.0
+7fbb9c027000-7fbb9c02b000 r--p 00000000 08:20 11039                      /usr/lib/x86_64-linux-gnu/libXext.so.6.4.0
+7fbb9c02b000-7fbb9c036000 r-xp 00004000 08:20 11039                      /usr/lib/x86_64-linux-gnu/libXext.so.6.4.0
+7fbb9c036000-7fbb9c03a000 r--p 0000f000 08:20 11039                      /usr/lib/x86_64-linux-gnu/libXext.so.6.4.0
+7fbb9c03a000-7fbb9c03b000 r--p 00012000 08:20 11039                      /usr/lib/x86_64-linux-gnu/libXext.so.6.4.0
+7fbb9c03b000-7fbb9c03c000 rw-p 00013000 08:20 11039                      /usr/lib/x86_64-linux-gnu/libXext.so.6.4.0
+7fbb9c03e000-7fbb9c041000 r--p 00000000 08:20 29150                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libfontmanager.so
+7fbb9c041000-7fbb9c049000 r-xp 00003000 08:20 29150                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libfontmanager.so
+7fbb9c049000-7fbb9c04b000 r--p 0000b000 08:20 29150                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libfontmanager.so
+7fbb9c04b000-7fbb9c04c000 r--p 0000c000 08:20 29150                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libfontmanager.so
+7fbb9c04c000-7fbb9c04d000 rw-p 0000d000 08:20 29150                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libfontmanager.so
+7fbb9c04d000-7fbb9c051000 ---p 00000000 00:00 0 
+7fbb9c051000-7fbb9c14e000 rw-p 00000000 00:00 0 
+7fbb9c14e000-7fbb9c152000 ---p 00000000 00:00 0 
+7fbb9c152000-7fbb9c24f000 rw-p 00000000 00:00 0 
+7fbb9c24f000-7fbb9c253000 ---p 00000000 00:00 0 
+7fbb9c253000-7fbb9c350000 rw-p 00000000 00:00 0 
+7fbb9c350000-7fbb9c354000 ---p 00000000 00:00 0 
+7fbb9c354000-7fbb9c451000 rw-p 00000000 00:00 0 
+7fbb9c451000-7fbb9c455000 ---p 00000000 00:00 0 
+7fbb9c455000-7fbb9c552000 rw-p 00000000 00:00 0 
+7fbb9c552000-7fbb9c556000 ---p 00000000 00:00 0 
+7fbb9c556000-7fbb9c653000 rw-p 00000000 00:00 0 
+7fbb9c653000-7fbb9c655000 r--p 00000000 08:20 29426                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libzip.so
+7fbb9c655000-7fbb9c65a000 r-xp 00002000 08:20 29426                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libzip.so
+7fbb9c65a000-7fbb9c65c000 r--p 00007000 08:20 29426                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libzip.so
+7fbb9c65c000-7fbb9c65d000 r--p 00008000 08:20 29426                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libzip.so
+7fbb9c65d000-7fbb9c65e000 rw-p 00009000 08:20 29426                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libzip.so
+7fbb9c65e000-7fbb9c662000 ---p 00000000 00:00 0 
+7fbb9c662000-7fbb9c790000 rw-p 00000000 00:00 0 
+7fbb9c790000-7fbb9c794000 r--p 00000000 08:20 29344                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libnet.so
+7fbb9c794000-7fbb9c7a2000 r-xp 00004000 08:20 29344                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libnet.so
+7fbb9c7a2000-7fbb9c7a6000 r--p 00012000 08:20 29344                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libnet.so
+7fbb9c7a6000-7fbb9c7a7000 r--p 00015000 08:20 29344                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libnet.so
+7fbb9c7a7000-7fbb9c7a8000 rw-p 00016000 08:20 29344                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libnet.so
+7fbb9c7a8000-7fbb9c7ac000 ---p 00000000 00:00 0 
+7fbb9c7ac000-7fbb9c8a9000 rw-p 00000000 00:00 0 
+7fbb9c8a9000-7fbb9c8ad000 ---p 00000000 00:00 0 
+7fbb9c8ad000-7fbb9c9aa000 rw-p 00000000 00:00 0 
+7fbb9c9aa000-7fbb9c9ae000 ---p 00000000 00:00 0 
+7fbb9c9ae000-7fbb9caab000 rw-p 00000000 00:00 0 
+7fbb9caab000-7fbb9caaf000 ---p 00000000 00:00 0 
+7fbb9caaf000-7fbb9cbac000 rw-p 00000000 00:00 0 
+7fbb9cbac000-7fbb9cbb0000 ---p 00000000 00:00 0 
+7fbb9cbb0000-7fbb9ccad000 rw-p 00000000 00:00 0 
+7fbb9ccad000-7fbb9ccb1000 ---p 00000000 00:00 0 
+7fbb9ccb1000-7fbb9cdae000 rw-p 00000000 00:00 0 
+7fbb9cdae000-7fbb9cf21000 r--p 00000000 08:20 20355                      /usr/lib/locale/C.UTF-8/LC_COLLATE
+7fbb9cf21000-7fbb9d207000 r--p 00000000 08:20 5026                       /usr/lib/locale/locale-archive
+7fbb9d207000-7fbb9d20b000 ---p 00000000 00:00 0 
+7fbb9d20b000-7fbb9d308000 rw-p 00000000 00:00 0 
+7fbb9d308000-7fbb9d30c000 ---p 00000000 00:00 0 
+7fbb9d30c000-7fbb9d409000 rw-p 00000000 00:00 0 
+7fbb9d409000-7fbb9d40a000 ---p 00000000 00:00 0 
+7fbb9d40a000-7fbb9d50b000 rw-p 00000000 00:00 0 
+7fbb9d50b000-7fbb9d510000 r--p 00000000 08:20 29295                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libjsvml.so
+7fbb9d510000-7fbb9d551000 r-xp 00005000 08:20 29295                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libjsvml.so
+7fbb9d551000-7fbb9d5da000 r--p 00046000 08:20 29295                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libjsvml.so
+7fbb9d5da000-7fbb9d5db000 r--p 000ce000 08:20 29295                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libjsvml.so
+7fbb9d5db000-7fbb9d5dc000 rw-p 000cf000 08:20 29295                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libjsvml.so
+7fbb9d5dc000-7fbb9d6f9000 rw-p 00000000 00:00 0 
+7fbb9d6f9000-7fbb9d6fa000 r--p 00000000 08:20 11028                      /usr/lib/x86_64-linux-gnu/libXau.so.6.0.0
+7fbb9d6fa000-7fbb9d6fc000 r-xp 00001000 08:20 11028                      /usr/lib/x86_64-linux-gnu/libXau.so.6.0.0
+7fbb9d6fc000-7fbb9d6fd000 r--p 00003000 08:20 11028                      /usr/lib/x86_64-linux-gnu/libXau.so.6.0.0
+7fbb9d6fd000-7fbb9d6fe000 r--p 00003000 08:20 11028                      /usr/lib/x86_64-linux-gnu/libXau.so.6.0.0
+7fbb9d6fe000-7fbb9d6ff000 rw-p 00004000 08:20 11028                      /usr/lib/x86_64-linux-gnu/libXau.so.6.0.0
+7fbb9d6ff000-7fbb9d731000 r--p 00000000 08:20 20356                      /usr/lib/locale/C.UTF-8/LC_CTYPE
+7fbb9d731000-7fbb9d732000 ---p 00000000 00:00 0 
+7fbb9d732000-7fbb9d833000 rw-p 00000000 00:00 0 
+7fbb9d833000-7fbb9d834000 ---p 00000000 00:00 0 
+7fbb9d834000-7fbb9dba5000 rw-p 00000000 00:00 0 
+7fbb9dba5000-7fbb9dc5d000 ---p 00000000 00:00 0 
+7fbb9dc5d000-7fbb9dc85000 rw-p 00000000 00:00 0 
+7fbb9dc85000-7fbb9dd15000 ---p 00000000 00:00 0 
+7fbb9dd15000-7fbb9dd1d000 rw-p 00000000 00:00 0 
+7fbb9dd1d000-7fbba175d000 ---p 00000000 00:00 0 
+7fbba175d000-7fbba19dd000 rw-p 00000000 00:00 0 
+7fbba19dd000-7fbba1a95000 ---p 00000000 00:00 0 
+7fbba1a95000-7fbba1abd000 rw-p 00000000 00:00 0 
+7fbba1abd000-7fbba1b4d000 ---p 00000000 00:00 0 
+7fbba1b4d000-7fbba1b55000 rw-p 00000000 00:00 0 
+7fbba1b55000-7fbba5595000 ---p 00000000 00:00 0 
+7fbba5595000-7fbba55a5000 rw-p 00000000 00:00 0 
+7fbba55a5000-7fbba63b5000 rwxp 00000000 00:00 0 
+7fbba63b5000-7fbbaca04000 ---p 00000000 00:00 0 
+7fbbaca04000-7fbbacd44000 rwxp 00000000 00:00 0 
+7fbbacd44000-7fbbad145000 ---p 00000000 00:00 0 
+7fbbad145000-7fbbad675000 rwxp 00000000 00:00 0 
+7fbbad675000-7fbbb45a5000 ---p 00000000 00:00 0 
+7fbbb45a5000-7fbbbc000000 r--s 00000000 08:20 29427                      /usr/lib/jvm/java-17-openjdk-amd64/lib/modules
+7fbbbc000000-7fbbbc353000 rw-p 00000000 00:00 0 
+7fbbbc353000-7fbbc0000000 ---p 00000000 00:00 0 
+7fbbc0000000-7fbbc0001000 r--p 00000000 08:20 11047                      /usr/lib/x86_64-linux-gnu/libXinerama.so.1.0.0
+7fbbc0001000-7fbbc0002000 r-xp 00001000 08:20 11047                      /usr/lib/x86_64-linux-gnu/libXinerama.so.1.0.0
+7fbbc0002000-7fbbc0003000 r--p 00002000 08:20 11047                      /usr/lib/x86_64-linux-gnu/libXinerama.so.1.0.0
+7fbbc0003000-7fbbc0004000 r--p 00002000 08:20 11047                      /usr/lib/x86_64-linux-gnu/libXinerama.so.1.0.0
+7fbbc0004000-7fbbc0005000 rw-p 00003000 08:20 11047                      /usr/lib/x86_64-linux-gnu/libXinerama.so.1.0.0
+7fbbc0005000-7fbbc000b000 r--p 00000000 08:20 29419                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libnio.so
+7fbbc000b000-7fbbc0014000 r-xp 00006000 08:20 29419                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libnio.so
+7fbbc0014000-7fbbc0018000 r--p 0000f000 08:20 29419                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libnio.so
+7fbbc0018000-7fbbc0019000 ---p 00013000 08:20 29419                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libnio.so
+7fbbc0019000-7fbbc001a000 r--p 00013000 08:20 29419                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libnio.so
+7fbbc001a000-7fbbc001b000 rw-p 00014000 08:20 29419                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libnio.so
+7fbbc001b000-7fbbc001c000 r--p 00000000 08:20 20362                      /usr/lib/locale/C.UTF-8/LC_NUMERIC
+7fbbc001c000-7fbbc001d000 r--p 00000000 08:20 20365                      /usr/lib/locale/C.UTF-8/LC_TIME
+7fbbc001d000-7fbbc0d2a000 rw-p 00000000 00:00 0 
+7fbbc0d2a000-7fbbc0d2b000 ---p 00000000 00:00 0 
+7fbbc0d2b000-7fbbc0e2c000 rw-p 00000000 00:00 0 
+7fbbc0e2c000-7fbbc0e2d000 ---p 00000000 00:00 0 
+7fbbc0e2d000-7fbbc0f2e000 rw-p 00000000 00:00 0 
+7fbbc0f2e000-7fbbc0f2f000 ---p 00000000 00:00 0 
+7fbbc0f2f000-7fbbc113d000 rw-p 00000000 00:00 0 
+7fbbc113d000-7fbbc1154000 ---p 00000000 00:00 0 
+7fbbc1154000-7fbbc1159000 rw-p 00000000 00:00 0 
+7fbbc1159000-7fbbc116b000 ---p 00000000 00:00 0 
+7fbbc116b000-7fbbc116c000 rw-p 00000000 00:00 0 
+7fbbc116c000-7fbbc18b4000 ---p 00000000 00:00 0 
+7fbbc18b4000-7fbbc1904000 rw-p 00000000 00:00 0 
+7fbbc1904000-7fbbc191b000 ---p 00000000 00:00 0 
+7fbbc191b000-7fbbc1920000 rw-p 00000000 00:00 0 
+7fbbc1920000-7fbbc1932000 ---p 00000000 00:00 0 
+7fbbc1932000-7fbbc1933000 rw-p 00000000 00:00 0 
+7fbbc1933000-7fbbc207b000 ---p 00000000 00:00 0 
+7fbbc207b000-7fbbc20cb000 rw-p 00000000 00:00 0 
+7fbbc20cb000-7fbbc20e2000 ---p 00000000 00:00 0 
+7fbbc20e2000-7fbbc20e7000 rw-p 00000000 00:00 0 
+7fbbc20e7000-7fbbc20f9000 ---p 00000000 00:00 0 
+7fbbc20f9000-7fbbc20fa000 rw-p 00000000 00:00 0 
+7fbbc20fa000-7fbbc2842000 ---p 00000000 00:00 0 
+7fbbc2842000-7fbbc355c000 rw-p 00000000 00:00 0 
+7fbbc355c000-7fbbc363a000 ---p 00000000 00:00 0 
+7fbbc363a000-7fbbc3657000 rw-p 00000000 00:00 0 
+7fbbc3657000-7fbbc3723000 ---p 00000000 00:00 0 
+7fbbc3723000-7fbbc372a000 rw-p 00000000 00:00 0 
+7fbbc372a000-7fbbc3732000 ---p 00000000 00:00 0 
+7fbbc3732000-7fbbc373e000 r--p 00000000 08:20 29157                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libjava.so
+7fbbc373e000-7fbbc3751000 r-xp 0000c000 08:20 29157                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libjava.so
+7fbbc3751000-7fbbc3757000 r--p 0001f000 08:20 29157                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libjava.so
+7fbbc3757000-7fbbc3758000 ---p 00025000 08:20 29157                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libjava.so
+7fbbc3758000-7fbbc3759000 r--p 00025000 08:20 29157                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libjava.so
+7fbbc3759000-7fbbc375a000 rw-p 00026000 08:20 29157                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libjava.so
+7fbbc375a000-7fbbc375b000 rw-p 00000000 00:00 0 
+7fbbc375b000-7fbbc375e000 r--p 00000000 08:20 42242                      /usr/lib/x86_64-linux-gnu/libnss_files-2.31.so
+7fbbc375e000-7fbbc3765000 r-xp 00003000 08:20 42242                      /usr/lib/x86_64-linux-gnu/libnss_files-2.31.so
+7fbbc3765000-7fbbc3767000 r--p 0000a000 08:20 42242                      /usr/lib/x86_64-linux-gnu/libnss_files-2.31.so
+7fbbc3767000-7fbbc3768000 r--p 0000b000 08:20 42242                      /usr/lib/x86_64-linux-gnu/libnss_files-2.31.so
+7fbbc3768000-7fbbc3769000 rw-p 0000c000 08:20 42242                      /usr/lib/x86_64-linux-gnu/libnss_files-2.31.so
+7fbbc3769000-7fbbc376f000 rw-p 00000000 00:00 0 
+7fbbc376f000-7fbbc3770000 r--p 00000000 08:20 20360                      /usr/lib/locale/C.UTF-8/LC_MONETARY
+7fbbc3770000-7fbbc3771000 r--p 00000000 08:20 20359                      /usr/lib/locale/C.UTF-8/LC_MESSAGES/SYS_LC_MESSAGES
+7fbbc3771000-7fbbc3778000 r--s 00000000 08:20 42892                      /usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache
+7fbbc3778000-7fbbc3780000 rw-s 00000000 08:20 323760                     /tmp/hsperfdata_kevin/798 (deleted)
+7fbbc3780000-7fbbc3784000 ---p 00000000 00:00 0 
+7fbbc3784000-7fbbc3881000 rw-p 00000000 00:00 0 
+7fbbc3881000-7fbbc3884000 r--p 00000000 08:20 4968                       /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7fbbc3884000-7fbbc3896000 r-xp 00003000 08:20 4968                       /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7fbbc3896000-7fbbc389a000 r--p 00015000 08:20 4968                       /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7fbbc389a000-7fbbc389b000 r--p 00018000 08:20 4968                       /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7fbbc389b000-7fbbc389c000 rw-p 00019000 08:20 4968                       /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7fbbc389c000-7fbbc38a9000 r--p 00000000 08:20 38546                      /usr/lib/x86_64-linux-gnu/libm-2.31.so
+7fbbc38a9000-7fbbc3950000 r-xp 0000d000 08:20 38546                      /usr/lib/x86_64-linux-gnu/libm-2.31.so
+7fbbc3950000-7fbbc39e9000 r--p 000b4000 08:20 38546                      /usr/lib/x86_64-linux-gnu/libm-2.31.so
+7fbbc39e9000-7fbbc39ea000 r--p 0014c000 08:20 38546                      /usr/lib/x86_64-linux-gnu/libm-2.31.so
+7fbbc39ea000-7fbbc39eb000 rw-p 0014d000 08:20 38546                      /usr/lib/x86_64-linux-gnu/libm-2.31.so
+7fbbc39eb000-7fbbc3a81000 r--p 00000000 08:20 10783                      /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.28
+7fbbc3a81000-7fbbc3b72000 r-xp 00096000 08:20 10783                      /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.28
+7fbbc3b72000-7fbbc3bbb000 r--p 00187000 08:20 10783                      /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.28
+7fbbc3bbb000-7fbbc3bbc000 ---p 001d0000 08:20 10783                      /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.28
+7fbbc3bbc000-7fbbc3bc7000 r--p 001d0000 08:20 10783                      /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.28
+7fbbc3bc7000-7fbbc3bca000 rw-p 001db000 08:20 10783                      /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.28
+7fbbc3bca000-7fbbc3bcd000 rw-p 00000000 00:00 0 
+7fbbc3bcd000-7fbbc3bcf000 r--p 00000000 08:20 42298                      /usr/lib/x86_64-linux-gnu/librt-2.31.so
+7fbbc3bcf000-7fbbc3bd3000 r-xp 00002000 08:20 42298                      /usr/lib/x86_64-linux-gnu/librt-2.31.so
+7fbbc3bd3000-7fbbc3bd5000 r--p 00006000 08:20 42298                      /usr/lib/x86_64-linux-gnu/librt-2.31.so
+7fbbc3bd5000-7fbbc3bd6000 r--p 00007000 08:20 42298                      /usr/lib/x86_64-linux-gnu/librt-2.31.so
+7fbbc3bd6000-7fbbc3bd7000 rw-p 00008000 08:20 42298                      /usr/lib/x86_64-linux-gnu/librt-2.31.so
+7fbbc3bd7000-7fbbc3e28000 r--p 00000000 08:20 29432                      /usr/lib/jvm/java-17-openjdk-amd64/lib/server/libjvm.so
+7fbbc3e28000-7fbbc4bbe000 r-xp 00251000 08:20 29432                      /usr/lib/jvm/java-17-openjdk-amd64/lib/server/libjvm.so
+7fbbc4bbe000-7fbbc4e45000 r--p 00fe7000 08:20 29432                      /usr/lib/jvm/java-17-openjdk-amd64/lib/server/libjvm.so
+7fbbc4e45000-7fbbc4e46000 ---p 0126e000 08:20 29432                      /usr/lib/jvm/java-17-openjdk-amd64/lib/server/libjvm.so
+7fbbc4e46000-7fbbc4efe000 r--p 0126e000 08:20 29432                      /usr/lib/jvm/java-17-openjdk-amd64/lib/server/libjvm.so
+7fbbc4efe000-7fbbc4f33000 rw-p 01326000 08:20 29432                      /usr/lib/jvm/java-17-openjdk-amd64/lib/server/libjvm.so
+7fbbc4f33000-7fbbc4f8f000 rw-p 00000000 00:00 0 
+7fbbc4f8f000-7fbbc4fb1000 r--p 00000000 08:20 37898                      /usr/lib/x86_64-linux-gnu/libc-2.31.so
+7fbbc4fb1000-7fbbc5129000 r-xp 00022000 08:20 37898                      /usr/lib/x86_64-linux-gnu/libc-2.31.so
+7fbbc5129000-7fbbc5177000 r--p 0019a000 08:20 37898                      /usr/lib/x86_64-linux-gnu/libc-2.31.so
+7fbbc5177000-7fbbc517b000 r--p 001e7000 08:20 37898                      /usr/lib/x86_64-linux-gnu/libc-2.31.so
+7fbbc517b000-7fbbc517d000 rw-p 001eb000 08:20 37898                      /usr/lib/x86_64-linux-gnu/libc-2.31.so
+7fbbc517d000-7fbbc5181000 rw-p 00000000 00:00 0 
+7fbbc5181000-7fbbc5182000 r--p 00000000 08:20 38545                      /usr/lib/x86_64-linux-gnu/libdl-2.31.so
+7fbbc5182000-7fbbc5184000 r-xp 00001000 08:20 38545                      /usr/lib/x86_64-linux-gnu/libdl-2.31.so
+7fbbc5184000-7fbbc5185000 r--p 00003000 08:20 38545                      /usr/lib/x86_64-linux-gnu/libdl-2.31.so
+7fbbc5185000-7fbbc5186000 r--p 00003000 08:20 38545                      /usr/lib/x86_64-linux-gnu/libdl-2.31.so
+7fbbc5186000-7fbbc5187000 rw-p 00004000 08:20 38545                      /usr/lib/x86_64-linux-gnu/libdl-2.31.so
+7fbbc5187000-7fbbc518d000 r--p 00000000 08:20 42283                      /usr/lib/x86_64-linux-gnu/libpthread-2.31.so
+7fbbc518d000-7fbbc519e000 r-xp 00006000 08:20 42283                      /usr/lib/x86_64-linux-gnu/libpthread-2.31.so
+7fbbc519e000-7fbbc51a4000 r--p 00017000 08:20 42283                      /usr/lib/x86_64-linux-gnu/libpthread-2.31.so
+7fbbc51a4000-7fbbc51a5000 r--p 0001c000 08:20 42283                      /usr/lib/x86_64-linux-gnu/libpthread-2.31.so
+7fbbc51a5000-7fbbc51a6000 rw-p 0001d000 08:20 42283                      /usr/lib/x86_64-linux-gnu/libpthread-2.31.so
+7fbbc51a6000-7fbbc51aa000 rw-p 00000000 00:00 0 
+7fbbc51aa000-7fbbc51ac000 r--p 00000000 08:20 29290                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libjli.so
+7fbbc51ac000-7fbbc51b6000 r-xp 00002000 08:20 29290                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libjli.so
+7fbbc51b6000-7fbbc51b9000 r--p 0000c000 08:20 29290                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libjli.so
+7fbbc51b9000-7fbbc51ba000 ---p 0000f000 08:20 29290                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libjli.so
+7fbbc51ba000-7fbbc51bb000 r--p 0000f000 08:20 29290                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libjli.so
+7fbbc51bb000-7fbbc51bc000 rw-p 00010000 08:20 29290                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libjli.so
+7fbbc51bc000-7fbbc51be000 r--p 00000000 08:20 75608                      /usr/lib/x86_64-linux-gnu/libz.so.1.2.11
+7fbbc51be000-7fbbc51cf000 r-xp 00002000 08:20 75608                      /usr/lib/x86_64-linux-gnu/libz.so.1.2.11
+7fbbc51cf000-7fbbc51d5000 r--p 00013000 08:20 75608                      /usr/lib/x86_64-linux-gnu/libz.so.1.2.11
+7fbbc51d5000-7fbbc51d6000 ---p 00019000 08:20 75608                      /usr/lib/x86_64-linux-gnu/libz.so.1.2.11
+7fbbc51d6000-7fbbc51d7000 r--p 00019000 08:20 75608                      /usr/lib/x86_64-linux-gnu/libz.so.1.2.11
+7fbbc51d7000-7fbbc51d8000 rw-p 0001a000 08:20 75608                      /usr/lib/x86_64-linux-gnu/libz.so.1.2.11
+7fbbc51d8000-7fbbc51da000 rw-p 00000000 00:00 0 
+7fbbc51da000-7fbbc51db000 r--p 00000000 08:20 20363                      /usr/lib/locale/C.UTF-8/LC_PAPER
+7fbbc51db000-7fbbc51dc000 r--p 00000000 08:20 20361                      /usr/lib/locale/C.UTF-8/LC_NAME
+7fbbc51dc000-7fbbc51dd000 r--p 00000000 08:20 20354                      /usr/lib/locale/C.UTF-8/LC_ADDRESS
+7fbbc51dd000-7fbbc51de000 r--p 00000000 08:20 20364                      /usr/lib/locale/C.UTF-8/LC_TELEPHONE
+7fbbc51de000-7fbbc51df000 r--p 00000000 08:20 20358                      /usr/lib/locale/C.UTF-8/LC_MEASUREMENT
+7fbbc51df000-7fbbc51e0000 r--p 00000000 08:20 20357                      /usr/lib/locale/C.UTF-8/LC_IDENTIFICATION
+7fbbc51e0000-7fbbc51e1000 ---p 00000000 00:00 0 
+7fbbc51e1000-7fbbc51e2000 r--p 00000000 00:00 0 
+7fbbc51e2000-7fbbc51e4000 r--p 00000000 08:20 29161                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libjimage.so
+7fbbc51e4000-7fbbc51e7000 r-xp 00002000 08:20 29161                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libjimage.so
+7fbbc51e7000-7fbbc51e8000 r--p 00005000 08:20 29161                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libjimage.so
+7fbbc51e8000-7fbbc51e9000 ---p 00006000 08:20 29161                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libjimage.so
+7fbbc51e9000-7fbbc51ea000 r--p 00006000 08:20 29161                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libjimage.so
+7fbbc51ea000-7fbbc51eb000 rw-p 00007000 08:20 29161                      /usr/lib/jvm/java-17-openjdk-amd64/lib/libjimage.so
+7fbbc51eb000-7fbbc51ec000 r--p 00000000 08:20 36813                      /usr/lib/x86_64-linux-gnu/ld-2.31.so
+7fbbc51ec000-7fbbc520f000 r-xp 00001000 08:20 36813                      /usr/lib/x86_64-linux-gnu/ld-2.31.so
+7fbbc520f000-7fbbc5217000 r--p 00024000 08:20 36813                      /usr/lib/x86_64-linux-gnu/ld-2.31.so
+7fbbc5217000-7fbbc5218000 ---p 00000000 00:00 0 
+7fbbc5218000-7fbbc5219000 r--p 0002c000 08:20 36813                      /usr/lib/x86_64-linux-gnu/ld-2.31.so
+7fbbc5219000-7fbbc521a000 rw-p 0002d000 08:20 36813                      /usr/lib/x86_64-linux-gnu/ld-2.31.so
+7fbbc521a000-7fbbc521b000 rw-p 00000000 00:00 0 
+7ffe147bb000-7ffe147dd000 rw-p 00000000 00:00 0                          [stack]
+7ffe147f0000-7ffe147f4000 r--p 00000000 00:00 0                          [vvar]
+7ffe147f4000-7ffe147f6000 r-xp 00000000 00:00 0                          [vdso]
+
+
+VM Arguments:
+jvm_args: --add-modules=javafx.controls,javafx.fxml,javafx.web --module-path=/home/kevin/.gradle/caches/modules-2/files-2.1/org.openjfx/javafx-fxml/17/a6f029f4fab0f01f00a838de1e65e20c6a92f02/javafx-fxml-17-linux.jar:/home/kevin/.gradle/caches/modules-2/files-2.1/org.openjfx/javafx-web/17/bbd71beaf561b72f0d3eb6268d3114573b7799c3/javafx-web-17-linux.jar:/home/kevin/.gradle/caches/modules-2/files-2.1/org.openjfx/javafx-controls/17/851a1896fbd8548fb3671aa689b305b2cfad956a/javafx-controls-17-linux.jar:/home/kevin/.gradle/caches/modules-2/files-2.1/org.openjfx/javafx-media/17/e3bb829ce1447a37a8b0b669a446e0414e54e5c7/javafx-media-17-linux.jar:/home/kevin/.gradle/caches/modules-2/files-2.1/org.openjfx/javafx-graphics/17/88dc59568c14ec37ea1c42b3ba472d78b4b1030a/javafx-graphics-17-linux.jar:/home/kevin/.gradle/caches/modules-2/files-2.1/org.openjfx/javafx-base/17/476c7640c2320244d3156edbbc19a7eda275c1ed/javafx-base-17-linux.jar -Dfile.encoding=UTF-8 -Duser.country -Duser.language=en -Duser.variant 
+java_command: up.visulog.cli.CLILauncher
+java_class_path (initial): /home/kevin/Projets/visulog/cli/build/classes/java/main:/home/kevin/Projets/visulog/cli/build/resources/main:/home/kevin/Projets/visulog/ui/build/libs/ui.jar:/home/kevin/Projets/visulog/analyzer/build/libs/analyzer.jar:/home/kevin/Projets/visulog/config/build/libs/config.jar:/home/kevin/Projets/visulog/gitrawdata/build/libs/gitrawdata.jar
+Launcher Type: SUN_STANDARD
+
+[Global flags]
+     intx CICompilerCount                          = 12                                        {product} {ergonomic}
+     uint ConcGCThreads                            = 3                                         {product} {ergonomic}
+     uint G1ConcRefinementThreads                  = 13                                        {product} {ergonomic}
+   size_t G1HeapRegionSize                         = 2097152                                   {product} {ergonomic}
+    uintx GCDrainStackTargetSize                   = 64                                        {product} {ergonomic}
+   size_t InitialHeapSize                          = 262144000                                 {product} {ergonomic}
+   size_t MarkStackSize                            = 4194304                                   {product} {ergonomic}
+   size_t MaxHeapSize                              = 4175429632                                {product} {ergonomic}
+   size_t MaxNewSize                               = 2503999488                                {product} {ergonomic}
+   size_t MinHeapDeltaBytes                        = 2097152                                   {product} {ergonomic}
+   size_t MinHeapSize                              = 8388608                                   {product} {ergonomic}
+    uintx NonNMethodCodeHeapSize                   = 7602480                                {pd product} {ergonomic}
+    uintx NonProfiledCodeHeapSize                  = 122027880                              {pd product} {ergonomic}
+    uintx ProfiledCodeHeapSize                     = 122027880                              {pd product} {ergonomic}
+    uintx ReservedCodeCacheSize                    = 251658240                              {pd product} {ergonomic}
+     bool SegmentedCodeCache                       = true                                      {product} {ergonomic}
+   size_t SoftMaxHeapSize                          = 4175429632                             {manageable} {ergonomic}
+     bool UseCompressedClassPointers               = true                           {product lp64_product} {ergonomic}
+     bool UseCompressedOops                        = true                           {product lp64_product} {ergonomic}
+     bool UseG1GC                                  = true                                      {product} {ergonomic}
+
+Logging:
+Log output configuration:
+ #0: stdout all=off uptime,level,tags
+ #1: stderr all=off uptime,level,tags
+
+Environment Variables:
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Program Files/Microsoft SQL Server/150/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/:/mnt/c/Program Files/CMake/bin:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/dotnet/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/Git/cmd:/mnt/c/Users/ktalp/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/ktalp/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Program Files/JetBrains/PyCharm 2022.1.3/bin:/mnt/c/Program Files/JetBrains/IntelliJ IDEA 2022.1.3/bin:/mnt/c/Users/ktalp/.dotnet/tools:/snap/bin
+SHELL=/bin/bash
+DISPLAY=:0
+HOSTTYPE=x86_64
+LANG=C.UTF-8
+TERM=xterm-256color
+
+Active Locale:
+LC_ALL=C.UTF-8
+LC_COLLATE=C.UTF-8
+LC_CTYPE=C.UTF-8
+LC_MESSAGES=C.UTF-8
+LC_MONETARY=C.UTF-8
+LC_NUMERIC=C.UTF-8
+LC_TIME=C.UTF-8
+
+Signal Handlers:
+   SIGSEGV: crash_handler in libjvm.so, mask=11100100010111111101111111111110, flags=SA_RESTART|SA_SIGINFO, unblocked
+    SIGBUS: crash_handler in libjvm.so, mask=11100100010111111101111111111110, flags=SA_RESTART|SA_SIGINFO, unblocked
+    SIGFPE: crash_handler in libjvm.so, mask=11100100010111111101111111111110, flags=SA_RESTART|SA_SIGINFO, unblocked
+   SIGPIPE: SIG_IGN, mask=00000000000010000000000000000000, flags=SA_RESTART, blocked
+  *** Handler was modified!
+  *** Expected: 0x00007fbbbc0029e0, mask=00001011000100000000000000011100, flags=SA_RESTART|SA_SIGINFO
+   SIGXFSZ: javaSignalHandler in libjvm.so, mask=11100100010111111101111111111110, flags=SA_RESTART|SA_SIGINFO, blocked
+  *** Handler was modified!
+  *** Expected: 0x00007fbbbc0047c0, mask=00001011000100000000000000011100, flags=SA_RESTART|SA_SIGINFO
+    SIGILL: crash_handler in libjvm.so, mask=11100100010111111101111111111110, flags=SA_RESTART|SA_SIGINFO, unblocked
+   SIGUSR2: SR_handler in libjvm.so, mask=00100000000000000000000000000000, flags=SA_RESTART|SA_SIGINFO, blocked
+  *** Handler was modified!
+  *** Expected: 0x00007fbbbc004720, mask=00001011000100000000000000011100, flags=SA_RESTART|SA_SIGINFO
+    SIGHUP: UserHandler in libjvm.so, mask=11100100010111111101111111111110, flags=SA_RESTART|SA_SIGINFO, blocked
+    SIGINT: UserHandler in libjvm.so, mask=11100100010111111101111111111110, flags=SA_RESTART|SA_SIGINFO, blocked
+   SIGTERM: UserHandler in libjvm.so, mask=11100100010111111101111111111110, flags=SA_RESTART|SA_SIGINFO, blocked
+   SIGQUIT: UserHandler in libjvm.so, mask=11100100010111111101111111111110, flags=SA_RESTART|SA_SIGINFO, blocked
+   SIGTRAP: crash_handler in libjvm.so, mask=11100100010111111101111111111110, flags=SA_RESTART|SA_SIGINFO, unblocked
+
+
+---------------  S Y S T E M  ---------------
+
+OS:
+DISTRIB_ID=Ubuntu
+DISTRIB_RELEASE=20.04
+DISTRIB_CODENAME=focal
+DISTRIB_DESCRIPTION="Ubuntu 20.04.6 LTS"
+uname: Linux 5.15.90.1-microsoft-standard-WSL2 #1 SMP Fri Jan 27 02:56:13 UTC 2023 x86_64
+OS uptime: 0 days 0:06 hours
+libc: glibc 2.31 NPTL 2.31 
+rlimit (soft/hard): STACK 8192k/infinity , CORE 0k/infinity , NPROC 63663/63663 , NOFILE 1048576/1048576 , AS infinity/infinity , CPU infinity/infinity , DATA infinity/infinity , FSIZE infinity/infinity , MEMLOCK 65536k/65536k
+load average: 0.12 0.15 0.07
+
+/proc/meminfo:
+MemTotal:       16304408 kB
+MemFree:        13541016 kB
+MemAvailable:   14187948 kB
+Buffers:           68020 kB
+Cached:           848636 kB
+SwapCached:            0 kB
+Active:           331352 kB
+Inactive:        2070032 kB
+Active(anon):       1828 kB
+Inactive(anon):  1524276 kB
+Active(file):     329524 kB
+Inactive(file):   545756 kB
+Unevictable:           0 kB
+Mlocked:               0 kB
+SwapTotal:       4194304 kB
+SwapFree:        4194304 kB
+Dirty:                60 kB
+Writeback:             0 kB
+AnonPages:       1478756 kB
+Mapped:           217816 kB
+Shmem:             41052 kB
+KReclaimable:      39924 kB
+Slab:              93704 kB
+SReclaimable:      39924 kB
+SUnreclaim:        53780 kB
+KernelStack:        8736 kB
+PageTables:         8104 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:    12346508 kB
+Committed_AS:    2668744 kB
+VmallocTotal:   34359738367 kB
+VmallocUsed:       29588 kB
+VmallocChunk:          0 kB
+Percpu:             4352 kB
+AnonHugePages:    626688 kB
+ShmemHugePages:        0 kB
+ShmemPmdMapped:        0 kB
+FileHugePages:         0 kB
+FilePmdMapped:         0 kB
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+Hugetlb:               0 kB
+DirectMap4k:       19456 kB
+DirectMap2M:     4098048 kB
+DirectMap1G:    22020096 kB
+
+/sys/kernel/mm/transparent_hugepage/enabled: [always] madvise never
+/sys/kernel/mm/transparent_hugepage/defrag (defrag/compaction efforts parameter): always defer defer+madvise [madvise] never
+
+Process Memory:
+Virtual Size: 95639264K (peak: 126644272K)
+Resident Set Size: 638544K (peak: 638544K) (anon: 482888K, file: 125892K, shmem: 29764K)
+Swapped out: 0K
+C-Heap outstanding allocations: 72527K, retained: 185528K
+glibc malloc tunables: (default)
+
+/proc/sys/kernel/threads-max (system-wide limit on the number of threads): 127327
+/proc/sys/vm/max_map_count (maximum number of memory map areas a process may have): 65530
+/proc/sys/kernel/pid_max (system-wide limit on number of process identifiers): 32768
+
+container (cgroup) information:
+container_type: cgroupv1
+cpu_cpuset_cpus: 0-15
+cpu_memory_nodes: 0
+active_processor_count: 16
+cpu_quota: no quota
+cpu_period: 100000
+cpu_shares: no shares
+memory_limit_in_bytes: unlimited
+memory_and_swap_limit_in_bytes: unlimited
+memory_soft_limit_in_bytes: unlimited
+memory_usage_in_bytes: 2395548 k
+memory_max_usage_in_bytes: unlimited
+kernel_memory_usage_in_bytes: unlimited
+kernel_memory_max_usage_in_bytes: unlimited
+kernel_memory_limit_in_bytes: unlimited
+maximum number of tasks: not supported
+current number of tasks: not supported
+
+Hyper-V virtualization detected
+Steal ticks since vm start: 0
+Steal ticks percentage since vm start:  0.000
+
+CPU: total 16 (initial active 16) (16 cores per cpu, 2 threads per core) family 25 model 80 stepping 0 microcode 0xffffffff, cx8, cmov, fxsr, ht, mmx, 3dnowpref, sse, sse2, sse3, ssse3, sse4a, sse4.1, sse4.2, popcnt, lzcnt, tsc, tscinvbit, avx, avx2, aes, erms, clmul, bmi1, bmi2, adx, sha, fma, vzeroupper, clflush, clflushopt, hv
+CPU Model and flags from /proc/cpuinfo:
+model name	: AMD Ryzen 7 5800H with Radeon Graphics
+flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl tsc_reliable nonstop_tsc cpuid extd_apicid pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold v_vmsave_vmload umip vaes vpclmulqdq rdpid fsrm
+
+Online cpus: 0-15
+Offline cpus: 
+BIOS frequency limitation: <Not Available>
+Frequency switch latency (ns): <Not Available>
+Available cpu frequencies: <Not Available>
+Current governor: <Not Available>
+Core performance/turbo boost: <Not Available>
+
+Memory: 4k page, physical 16304408k(13541016k free), swap 4194304k(4194304k free)
+Page Sizes: 4k
+
+vm_info: OpenJDK 64-Bit Server VM (17.0.8+7-Ubuntu-120.04.2) for linux-amd64 JRE (17.0.8+7-Ubuntu-120.04.2), built on Jul 27 2023 00:28:30 by "buildd" with gcc 9.4.0
+
+END.
